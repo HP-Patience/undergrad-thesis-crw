@@ -50,9 +50,12 @@ def predict(model, tok, df, bs=128):
     return np.concatenate(out)
 
 
-def run(model_name, seed, epochs, lr, bs, patience, tag=""):
+def run(model_name, seed, epochs, lr, bs, patience, tag="", train_size=0):
     set_seed(seed)
     tr, va, te = load_split("train"), load_split("val"), load_split("test")
+    if train_size:
+        tr = tr.sample(n=train_size, random_state=seed).reset_index(drop=True)
+        tag += f"_n{train_size}"
     tok = AutoTokenizer.from_pretrained(model_name)
     model = AutoModelForSequenceClassification.from_pretrained(model_name, num_labels=3).cuda()
     opt = torch.optim.AdamW(model.parameters(), lr=lr, weight_decay=0.01)
@@ -81,7 +84,7 @@ def run(model_name, seed, epochs, lr, bs, patience, tag=""):
     probs = predict(model, tok, te)
     short = model_name.split("/")[-1]
     res = save_run(f"{short}{tag}_s{seed}", te, probs, {
-        "base_model": model_name, "seed": seed, "lr": lr, "batch_size": bs,
+        "train_size": len(tr), "base_model": model_name, "seed": seed, "lr": lr, "batch_size": bs,
         "best_val_macro_f1": round(best, 4), "epochs_run": ep + 1,
         "train_seconds": round(time.time() - t0, 1)})
     print(f"[{short} seed={seed}] test acc={res['accuracy']} macro-F1={res['macro_f1']}", flush=True)
@@ -97,9 +100,10 @@ def main():
     ap.add_argument("--bs", type=int, default=32)
     ap.add_argument("--patience", type=int, default=2)
     ap.add_argument("--tag", default="", help="结果文件名后缀，如 _raw")
+    ap.add_argument("--train-size", type=int, default=0)
     a = ap.parse_args()
     for s in a.seeds:
-        run(a.model, s, a.epochs, a.lr, a.bs, a.patience, a.tag)
+        run(a.model, s, a.epochs, a.lr, a.bs, a.patience, a.tag, a.train_size)
 
 
 if __name__ == "__main__":

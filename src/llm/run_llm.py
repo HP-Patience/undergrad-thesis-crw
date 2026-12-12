@@ -200,7 +200,7 @@ def main():
     ap.add_argument("--bs", type=int, default=16, help="有效批大小")
     ap.add_argument("--micro-bs", type=int, default=16)
     ap.add_argument("--eval-bs", type=int, default=32)
-    ap.add_argument("--train-size", type=int, default=0, help="只用前 N 条训练样本（0 = 全部）")
+    ap.add_argument("--train-size", type=int, default=0, help="按种子无放回抽取 N 条训练样本（0 = 全部）")
     ap.add_argument("--load-4bit", action="store_true", help="4-bit 量化加载（QLoRA）")
     ap.add_argument("--limit", type=int, default=0, help="调试：只评估前 N 条测试样本")
     ap.add_argument("--tag", default="", help="结果文件名后缀")
@@ -224,9 +224,11 @@ def main():
     name = Path(a.model).name
     t0 = time.time()
     tok, model = load_model(a.model, a.load_4bit)
+    print("base_parameters", sum(p.numel() for p in model.parameters()))
     ids = label_token_ids(tok)
     print(f"[{name}] 标签词 token id：{dict(zip(LABEL_WORDS, ids))}", flush=True)
-    print("提示示例：\n" + render(tok, build_messages(te.iloc[0]["text"])), flush=True)
+    if not os.getenv("FINFE_INDEX_ONLY"):
+        print("提示示例：\n" + render(tok, build_messages(te.iloc[0]["text"])), flush=True)
 
     extra = {"base_model": name, "mode": a.mode, "seed": a.seed, "load_4bit": a.load_4bit}
     shots = None

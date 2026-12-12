@@ -35,6 +35,9 @@ def save_run(name: str, test_df: pd.DataFrame, probs: np.ndarray, extra: dict | 
     METRIC_DIR.mkdir(parents=True, exist_ok=True)
     pred = probs.argmax(1)
     out = test_df[["text", "label"]].copy()
+    if os.getenv("FINFE_INDEX_ONLY") == "1":
+        out = out.drop(columns="text")
+        out.insert(0, "test_row", np.arange(len(out)))
     out["pred"] = pred
     for i in range(3):
         out[f"p{i}"] = probs[:, i]  # 保留输入浮点精度；历史 CSV 不在此回填
