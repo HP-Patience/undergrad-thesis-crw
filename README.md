@@ -4,7 +4,7 @@
 
 远程仓库：[HP-Patience/undergrad-thesis-crw](https://github.com/HP-Patience/undergrad-thesis-crw)（公开）。
 
-2026-12-13 双人首轮编码：307 条中一致 190 条，117 条待裁决。见正文 4.9 节和 `outputs/analysis/extension/coding_results.json`。
+2026-12-13 双人编码：307 条中一致 190 条，分歧 117 条。分别报告两套完整分类与卡方检验，保留分歧，不设作者裁决。见正文 4.9 节和 `outputs/analysis/extension/coding_results.json`。
 
 2026-12-12 补充核验：三模型各 1713 条零样本类别均未改变；Qwen3 未截断 NLL 2.8567，折外 0.7963。详见 `outputs/analysis/extension/precision.json`。七档 42 组已完成，训练种子检验与测试行区间分别报告，未识别唯一临界点。
 论文与实验快照见 [Releases](https://github.com/Celyn-number3/undergrad-thesis-crw/releases)；环境、模型、数据、Release 和备份说明见 [复现与资产说明](docs/reproducibility.md)。
