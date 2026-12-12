@@ -487,7 +487,7 @@ Qwen3 零样本在按类别校准时出现明显过度覆盖，目标 90\% 时�
 
 \FloatBarrier\subsection{真实预测的错误结构与案例}
 
-\subsubsection{类条件混淆与模型互补性}
+\subsubsection{各模型的情感混淆情况}
 
 图~\ref{fig:4-5} 的三组预测与同一 1713 条测试文本和标签逐行对齐；混淆矩阵按观测类别归一化，单元格同时保留样本数。观测标签不是经本研究重新核定的金标准。
 
@@ -524,8 +524,6 @@ TF-IDF+LR、RoBERTa、Qwen3 LoRA 分别错误 455、333、307 条，其中涉及
 
 Qwen3 的中性召回率为 273/438=62.3\%，高于 RoBERTa 的 252/438=57.5\%，但仍低于其消极召回率 85.7\% 与积极召回率 90.7\%。Qwen3 将 103 条中性样本判为积极、62 条判为消极，说明总体增益没有消除中性边界问题。两个模型消极行的汇总计数完全相同，不表示逐条预测也相同。
 
-逐条配对后，Qwen3 修正了 RoBERTa 的 123 条错误，同时在 RoBERTa 正确的样本上新增 97 条错误，两者共同错误 210 条。净少错 26 条并不意味着在所有文本上单向改进；这些计数是第 4.2 节统计比较的可解释补充，而不是新的显著性证明。
-
 \subsubsection{三类情感的误判方向与错误率}
 
 对消极评论，模型将 31 条判为中性、35 条判为积极。对积极评论，模型将 22 条判为消极、54 条判为中性。结合中性评论的两个误判方向，六类合计 307 条。表~\ref{tab:4-17} 按各类评论总数计算错误率，比较的是同一情感类别内判错的比例。
@@ -550,9 +548,9 @@ Qwen3 的中性召回率为 273/438=62.3\%，高于 RoBERTa 的 252/438=57.5\%�
 
 中性评论的错误率为 37.67\%，高于消极评论的 14.32\% 和积极评论的 9.34\%。情感类别与预测正误的关联检验得到 \(\chi^{2}\)(2) = 160.998，p 小于 0.001，Cramér V 为 0.307。中性误判单元格的调整标准化残差为 12.49，经三类 Holm 校正后 p 仍小于 0.001。在当前测试集内，中性评论是优先复核的对象。
 
-\subsubsection{双人编码的一致性与分歧}
+\subsubsection{两种模型的逐条预测差异}
 
-表~\ref{tab:4-18} 比较两位标注者对同一批误判评论的判断。语言现象本身可以重叠。例如，否定结构可能与股市行话并存。单选规则使每条评论只计入一类，因此频数表示主要特征被选中的次数，并不表示所有相关词语的出现次数。
+Qwen3 LoRA 比 RoBERTa 少判错 26 条。为了判断这一差距集中在哪类评论，表~\ref{tab:4-18} 按观测情感列出两种模型对同一条评论的判断结果。
 
 \begin{table}[htbp]
 \centering
@@ -560,28 +558,23 @@ Qwen3 的中性召回率为 273/438=62.3\%，高于 RoBERTa 的 252/438=57.5\%�
 \setlength{\tabcolsep}{3pt}
 \renewcommand{\arraystretch}{1.16}
 \setstretch{1.0}\fontsize{10.5}{13.5}\selectfont
-\caption{两位标注者对同一批 307 条误判评论的分类}\label{tab:4-18}
-\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr 0.220000\linewidth-2.640000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.140000\linewidth-1.680000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.150000\linewidth-1.800000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.140000\linewidth-1.680000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.150000\linewidth-1.800000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.200000\linewidth-2.400000\tabcolsep\relax}}
+\caption{Qwen3 LoRA 与 RoBERTa 的配对结果（种子 42，单位：条）}\label{tab:4-18}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr 0.140000\linewidth-1.680000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.140000\linewidth-1.680000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.180000\linewidth-2.160000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.210000\linewidth-2.520000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.140000\linewidth-1.680000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.190000\linewidth-2.280000\tabcolsep\relax}}
 \toprule
-\textbf{主要特征} & \textbf{甲（条）} & \textbf{甲占比} & \textbf{乙（条）} & \textbf{乙占比} & \textbf{同选（条）} \\
+\textbf{观测情感} & \textbf{两者都对} & \textbf{仅 Qwen3 对} & \textbf{仅 RoBERTa 对} & \textbf{两者都错} & \textbf{净增正确数} \\
 \midrule
-反讽 & 22 & 7.17\% & 19 & 6.19\% & 13 \\
-否定 & 17 & 5.54\% & 63 & 20.52\% & 16 \\
-专业术语 & 150 & 48.86\% & 91 & 29.64\% & 84 \\
-中性模糊 & 38 & 12.38\% & 47 & 15.31\% & 24 \\
-其他 & 80 & 26.06\% & 87 & 28.34\% & 53 \\
+消极 & 367 & 28 & 28 & 38 & 0 \\
+中性 & 216 & 57 & 36 & 129 & 21 \\
+积极 & 700 & 38 & 33 & 43 & 5 \\
+合计 & 1283 & 123 & 97 & 210 & 26 \\
 \bottomrule\end{tabular}
-\par\vspace{3pt}{\fontsize{10}{12.5}\selectfont 注：两列占比的分母各为 307。同选指双方把同一条评论归入该行类别，未将分歧项指定给任一方。\par}
+\par\vspace{3pt}{\fontsize{10}{12.5}\selectfont 注：净增正确数以 RoBERTa 为参照。前四个计数列互斥，其和为该行的样本总数。\par}
 \end{minipage}
 \end{table}
 
-两人对 190 条评论的判断相同，一致率为 61.89\%（95\% 区间 56.35\% 至 67.43\%），Cohen \(\kappa\) 为 0.4895（95\% 区间 0.4199 至 0.5577）。在 117 条分歧中，73 条有一人选择专业术语，其中 28 条另一人选择否定。甲将 48.86\% 的评论归为专业术语，乙的比例为 29.64\%。两人对否定的判断也有较大差异，分别占 5.54\% 和 20.52\%。这说明各类占比受判读方式影响，不能据某一人的结果断言专业术语是误判的主要原因。
+在 438 条中性评论中，只有 Qwen3 判对的有 57 条，只有 RoBERTa 判对的有 36 条，前者净多判对 21 条。积极评论贡献了其余 5 条。两种模型虽然都判错了 66 条消极评论，但只有 38 条共同判错，另有各自判对而对方判错的 28 条。由此可见，错误总数相同也可能对应不同的误判样本。
 
-\subsubsection{误判文本特征与观测情感的关联}
-
-两份交叉表的最小期望数分别为 3.65 和 4.08。甲的 Pearson \(\chi^{2}\) 为 4.286，置换 p 为 0.8387，Holm 校正后为 0.8387，Cramér V 为 0.084。乙的 Pearson \(\chi^{2}\) 为 9.178，置换 p 为 0.3315，校正后为 0.6629，Cramér V 为 0.122。两份编码均未检出五类主要特征与观测情感的显著关联。两次检验使用同一批评论，不能视为独立重复验证，也不足以认定各类特征的分布相同。
-
-表~\ref{tab:4-17} 的分析包括所有测试评论，本节只分析误判评论。中性评论更容易被判错，并不意味着在已判错的评论里，某一种语言特征一定更常见。由于未对预测正确的评论进行同样编码，不能据此估计含反讽或专业术语的评论有多大概率被判错。
+总体上，Qwen3 在 RoBERTa 判错的评论中判对 123 条，同时在 RoBERTa 判对的评论中判错 97 条。上述差异描述的是这一次训练的结果。第 4.2 节的配对检验经多重校正后未检出显著优势，因此不能据此断言 Qwen3 在新样本上稳定占优。
 
 \subsubsection{固定规则抽取的真实案例}
 
@@ -615,9 +608,7 @@ Qwen3 的中性召回率为 273/438=62.3\%，高于 RoBERTa 的 252/438=57.5\%�
 
 \textbf{短文本中的评价对象与金融语境不足。} 第 300 行列举出版社后说``唉可惜''，三个模型均判中性而观测为消极。第 897 行的``感谢''表达在缺少上下文时可能难以区分真诚赞许与其他语用，Qwen3 判中性，另两模型判积极。本文只指出可观察的文本特征，不把可能解释写成已验证机制。
 
-以上案例按误分类方向分层，不能代表全部错误的语言类型分布，更不能计算``反讽导致多少错误''。它们与混淆矩阵共同支持的较弱结论是：中性边界、混合态度及上下文不足值得优先复核；不能由个案推出模型知识不足或标注噪声是主要原因。
-
-\textbf{词面特征的探索性检验。} 对上述 307 条错误，按否定词优先、交易术语次之、其余兜底的互斥规则，分别得到 109、19、179 条。将词面分组与观测标签交叉，最小期望数为 4.08；按固定边际置换标签 50000 次，Pearson \(\chi^{2}\) 为 10.433，置换 p 为 0.0310，Cramér V 为 0.130。词表为事后制定，样本只包含错误，不能据此认定否定或术语导致误判。该三类词表检验不同于上述五类人工语义判断，二者的分组依据和检验假设不同。
+这六条评论分别对应六种误判方向。它们展示了同一句话中评价对象、价格预期和实际态度可能并不一致。仅凭预测结果无法判断模型依赖了哪些词，也不能据此认定原始标签有误。
 
 \FloatBarrier\subsection{训练样本量与模型规模}
 

@@ -50,9 +50,12 @@ for elem in list(src._element.body)[list(src._element.body).index(start):-1]:
     body.insert(-1,el)
 chap=next(p for p in d.paragraphs if p.text.startswith('第1章'))
 chap.paragraph_format.page_break_before=False
-for paragraph in d.paragraphs:
-    if paragraph.text.startswith('4.9.3 '):
-        paragraph.paragraph_format.page_break_before=True
+# Keep the six short examples together with the explanatory note.
+for table in d.tables:
+    if table.cell(0, 0).text == '行号' and table.cell(0, 2).text == '原始文本':
+        for row in table.rows[:-1]:
+            for cell in row.cells:
+                cell.paragraphs[-1].paragraph_format.keep_with_next = True
 ref=False
 for p in d.paragraphs+ [p for t in d.tables for row in t.rows for c in row.cells for p in c.paragraphs]:
     if p.text=='参考文献':ref=True

@@ -4,7 +4,7 @@
 
 远程仓库：[HP-Patience/undergrad-thesis-crw](https://github.com/HP-Patience/undergrad-thesis-crw)（公开）。
 
-2026-12-13 双人编码：307 条中一致 190 条，分歧 117 条。分别报告两套完整分类与卡方检验，保留分歧，不设作者裁决。见正文 4.9 节和 `outputs/analysis/extension/coding_results.json`。
+2026-12-13 导师审阅稿：任务书第二部分（一）第 6 条的建议文本见 [任务书修订建议稿](docs/任务书修订建议稿.docx)。论文第 4.9 节按此建议比较情感类别错误率、误判方向及两模型配对差异。正式任务书原件保留，调整待导师确认。
 
 2026-12-12 补充核验：三模型各 1713 条零样本类别均未改变；Qwen3 未截断 NLL 2.8567，折外 0.7963。详见 `outputs/analysis/extension/precision.json`。七档 42 组已完成，训练种子检验与测试行区间分别报告，未识别唯一临界点。
 论文与实验快照见 [Releases](https://github.com/Celyn-number3/undergrad-thesis-crw/releases)；环境、模型、数据、Release 和备份说明见 [复现与资产说明](docs/reproducibility.md)。
@@ -106,4 +106,4 @@ python -m src.analysis.probability_precision
 
 历史开题和选题方案保留为过程记录；当前执行范围以正式任务书及 NEXT_TASKS.md 为准。
 
-当前审阅件：`outputs/final/论文初稿_模板就地填充_基于LoRA微调的大语言模型中文金融情感分类研究.docx` 及同名 PDF。复现附录、致谢、错误编码规则、高精度重推、七档学习曲线和同系列 QLoRA 资源消融已加入。100、250、500、1000、2000、4000、8802 条已完成 BERT/Qwen3 两模型三种子对照；同系列 QLoRA 单次资源消融也已完成。尚非已签署终稿。
+当前审阅件：`outputs/final/论文初稿_模板就地填充_基于LoRA微调的大语言模型中文金融情感分类研究.docx` 及同名 PDF。复现附录、致谢、情感误判对照、高精度重推、七档学习曲线和同系列 QLoRA 资源消融已加入。100、250、500、1000、2000、4000、8802 条已完成 BERT/Qwen3 两模型三种子对照；同系列 QLoRA 单次资源消融也已完成。尚非已签署终稿。

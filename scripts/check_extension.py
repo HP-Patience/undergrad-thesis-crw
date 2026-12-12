@@ -69,26 +69,26 @@ for number in (1,2):
         else:expected=[fmt(k+'F1') for k in ('消极','中性','积极')]
         assert values==expected,(number,key,values,expected)
     assert seen==set(main) and len(rows_for(number))==len(main)
-counts=json.loads((out/'coding_counts.json').read_text(encoding='utf8'))
-first=json.loads((out/'coding_results.json').read_text(encoding='utf8'))
-err=first['error_by_sentiment']
-for i,(name,row) in enumerate(zip(counts['labels'],rows_for(17),strict=True)):
-    lo,hi=err['wilson95'][i]
-    assert row==[name,str(err['counts'][i]),str(err['table'][i][0]),f"{err['rates'][i]:.2%}",f'{lo:.2%} 至 {hi:.2%}']
-for i,(name,row) in enumerate(zip(counts['types'],rows_for(18),strict=True)):
-    expected=[name]
-    for t in counts['by_sentiment']:
-        number=sum(t[i])
-        expected.extend([str(number),f'{number/307:.2%}'])
-    assert row==expected+[str(counts['coder_matrix'][i][i])]
-section=text.split('### 4.9.3 ')[1].split('### 4.9.5 ')[0]
-assert f"{first['matches']} 条评论的判断相同" in section and f"{first['conflicts']} 条分歧" in section
-assert f"{first['agreement']:.2%}" in section and f"κ 为 {first['kappa']:.4f}" in section
-assert "Holm 校正后" in section
-section=section.replace("Holm 校正后", "校正后")
-for who,res in zip('甲乙',first['coder_by_sentiment'],strict=True):
-    assert (f"{who}的 Pearson χ² 为 {res['chi2']:.3f}，置换 p 为 {res['p']:.4f}，"
-            f"校正后为 {res['p_holm_two_coders']:.4f}，Cramér V 为 {res['V']:.3f}") in section
+paired=json.loads((out/'paired_errors.json').read_text(encoding='utf8'))
+for name,digest in paired['input_sha256'].items():
+    assert hashlib.sha256((Path('outputs/predictions')/name).read_bytes()).hexdigest()==digest
+for record,row in zip(paired['rows'],rows_for(17),strict=True):
+    lo,hi=record['wilson95']
+    assert row==[record['label'],str(record['n']),str(record['errors']),f"{record['rate']:.2%}",f'{lo:.2%} 至 {hi:.2%}']
+columns=['both_right','qwen_only','roberta_only','both_wrong','net_gain']
+expected=[]
+for record in paired['rows']:
+    assert sum(record[k] for k in columns[:4])==record['n']
+    assert record['roberta_only']+record['both_wrong']==record['errors']
+    assert record['net_gain']==record['qwen_only']-record['roberta_only']
+    expected.append([record['label'],*(str(record[k]) for k in columns)])
+expected.append(['合计',*(str(sum(row[k] for row in paired['rows'])) for k in columns)])
+assert rows_for(18)==expected
+with (out.parent/'mcnemar.csv').open(encoding='utf-8-sig', newline='') as f:
+    comparison,=[row for row in csv.reader(f) if row[:2]==['RoBERTa','Qwen3-8B LoRA']]
+assert expected[-1][2:4]==comparison[2:4][::-1]
+assert f"χ²({paired['df']}) = {paired['chi2']:.3f}" in text and f"Cramér V 为 {paired['V']:.3f}" in text
+assert not any(phrase in md for phrase in ['双人编码','两位标注者','coding_counts.json','词面特征的探索性检验','五类主要特征'])
 curve=json.loads((out.parent/'sample_size_repeated.json').read_text())
 assert not curve['missing'] and len(curve['summary'])==14
 for i,(row,n) in enumerate(zip(rows_for(20),curve['sizes'],strict=True)):
