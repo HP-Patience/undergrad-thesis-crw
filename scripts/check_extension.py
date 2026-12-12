@@ -31,7 +31,7 @@ anchors={e.get(qn('w:name')) for e in root.xpath('.//w:bookmarkStart')}
 links=[e.get(qn('w:anchor')) for e in root.xpath('.//w:hyperlink[@w:anchor]')]
 assert set(links)<=anchors,set(links)-anchors
 assert all('Ref'+str(n) in anchors for n,_ in refs)
-assert len(root.xpath('.//m:oMath'))==17 and len(d.tables)==26 and len(d.sections)==4
+assert len(root.xpath('.//m:oMath'))==17 and len(d.tables)==28 and len(d.sections)==4
 assert not re.search('此处插入|待填|模板保留节点|张三三|李四四|TODO|21212345678|xxx',''.join(root.xpath('.//w:t/text()')),re.I)
 assert all(f'[{n}] {cite}' in [p.text for p in d.paragraphs] for n,cite in refs)
 cells=0
@@ -69,9 +69,29 @@ for number in (1,2):
         else:expected=[fmt(k+'F1') for k in ('消极','中性','积极')]
         assert values==expected,(number,key,values,expected)
     assert seen==set(main) and len(rows_for(number))==len(main)
+counts=json.loads((out/'coding_counts.json').read_text(encoding='utf8'))
+first=json.loads((out/'coding_results.json').read_text(encoding='utf8'))
+err=first['error_by_sentiment']
+for i,(name,row) in enumerate(zip(counts['labels'],rows_for(17),strict=True)):
+    lo,hi=err['wilson95'][i]
+    assert row==[name,str(err['counts'][i]),str(err['table'][i][0]),f"{err['rates'][i]:.2%}",f'{lo:.2%} 至 {hi:.2%}']
+for i,(name,row) in enumerate(zip(counts['types'],rows_for(18),strict=True)):
+    expected=[name]
+    for t in counts['by_sentiment']:
+        number=sum(t[i])
+        expected.extend([str(number),f'{number/307:.2%}'])
+    assert row==expected+[str(counts['coder_matrix'][i][i])]
+section=text.split('### 4.9.3 ')[1].split('### 4.9.5 ')[0]
+assert f"{first['matches']} 条评论的判断相同" in section and f"{first['conflicts']} 条分歧" in section
+assert f"{first['agreement']:.2%}" in section and f"κ 为 {first['kappa']:.4f}" in section
+assert "Holm 校正后" in section
+section=section.replace("Holm 校正后", "校正后")
+for who,res in zip('甲乙',first['coder_by_sentiment'],strict=True):
+    assert (f"{who}的 Pearson χ² 为 {res['chi2']:.3f}，置换 p 为 {res['p']:.4f}，"
+            f"校正后为 {res['p_holm_two_coders']:.4f}，Cramér V 为 {res['V']:.3f}") in section
 curve=json.loads((out.parent/'sample_size_repeated.json').read_text())
 assert not curve['missing'] and len(curve['summary'])==14
-for i,(row,n) in enumerate(zip(rows_for(18),curve['sizes'],strict=True)):
+for i,(row,n) in enumerate(zip(rows_for(20),curve['sizes'],strict=True)):
     expected=[str(n)]
     for model in ['bert-base-chinese','Qwen3-8B_lora_r16']:
         r,=[r for r in curve['summary'] if r['n']==n and r['model']==model]
@@ -79,10 +99,10 @@ for i,(row,n) in enumerate(zip(rows_for(18),curve['sizes'],strict=True)):
         expected.append(f"{r['mean']:.4f} ± {r['std']:.4f}")
     expected.extend([f"{curve['difference'][i]:.4f}",f"{curve['lower'][i]:.4f} 至 {curve['upper'][i]:.4f}",f"{curve['holm'][i]:.4f}"])
     assert row==expected,(n,row,expected)
-for row,m in zip(rows_for(19),json.loads((out/'scale.json').read_text(encoding='utf8')),strict=True):
+for row,m in zip(rows_for(21),json.loads((out/'scale.json').read_text(encoding='utf8')),strict=True):
     assert m==json.loads(Path('outputs/metrics',m['model']+'.json').read_text(encoding='utf8'))
     assert row==[m['base_model'].split('-')[1],str(m['trainable_params']),f"{m['macro_f1']:.4f}",f"{m['accuracy']:.4f}",f"{m['peak_gpu_gb_total']:.2f}",f"{m['seconds']:.1f}"]
 assert len(root.xpath('.//w:drawing'))==10
-report['source_checked_rows']={str(i):len(rows_for(i)) for i in (1,2,18,19)}
+report['source_checked_rows']={str(i):len(rows_for(i)) for i in (1,2,17,18,20,21)}
 print(report)
 (out/'checks.json').write_text(json.dumps(report,indent=2,ensure_ascii=False),encoding='utf8')

@@ -1,20 +1,22 @@
 {
   "references": 33,
   "links": 61,
-  "table_cells": 997,
-  "pages": 53,
+  "table_cells": 1053,
+  "pages": 55,
   "equations": 17,
   "figures": 10,
   "sections": 4,
   "hashes": {
-    "论文初稿_模板就地填充_基于LoRA微调的大语言模型中文金融情感分类研究.docx": "982ff57c132d68883288ce34f786f660a601643bce871b3f07b2ae45c973247a",
-    "论文初稿_模板就地填充_基于LoRA微调的大语言模型中文金融情感分类研究.pdf": "6f45d037ee7ae6e5be679a778f78722b2c2c717b69bafa8cdc030cd451cc9614",
-    "main.pdf": "afa707430eb7f897353d2a838606a22738b226589b0b75da4541dd0164f9fb4b"
+    "论文初稿_模板就地填充_基于LoRA微调的大语言模型中文金融情感分类研究.docx": "aa3449d78bcc737ef9cd24abed25f2698fb594c288a319f2d1141f74309009b1",
+    "论文初稿_模板就地填充_基于LoRA微调的大语言模型中文金融情感分类研究.pdf": "b58c01cef1b07a4d6002eb1032a23c6f0aa4f7780f8ea565dcf4ae53752999dc",
+    "main.pdf": "c95735d26ece40dc0d4350691a3a5ced93c2d9c4a46a545f3d2fd63dd6bf8745"
   },
   "source_checked_rows": {
     "1": 13,
     "2": 13,
-    "18": 7,
-    "19": 3
+    "17": 3,
+    "18": 5,
+    "20": 7,
+    "21": 3
   }
 }

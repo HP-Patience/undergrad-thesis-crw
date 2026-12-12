@@ -73,12 +73,12 @@ def cell(s, cite=True):
  return s
 
 def raw(s):return '\n```{=latex}\n'+s+'\n```\n'
-weights={'4-18':[.09,.21,.21,.12,.24,.13],'4-19':[.11,.20,.14,.14,.16,.25],'2-1':[.20,.23,.25,.32],'3-1':[.78,.22],'3-5':[.19,.40,.13,.28],'3-6':[.19,.65,.16],
+weights={'4-20':[.09,.21,.21,.12,.24,.13],'4-21':[.11,.20,.14,.14,.16,.25],'2-1':[.20,.23,.25,.32],'3-1':[.78,.22],'3-5':[.19,.40,.13,.28],'3-6':[.19,.65,.16],
 '4-1':[.30,.07,.20,.20,.23],'4-2':[.40,.20,.20,.20],'4-3':[.20,.20,.12,.12,.12,.12,.12],
 '4-4':[.20,.20,.12,.24,.24],'4-6':[.20,.20,.12,.14,.34],'4-7':[.30,.14,.14,.14,.14,.14],
 '4-8':[.40,.20,.20,.20],'4-9':[.28,.10,.10,.13,.13,.13,.13],
 '4-11':[.30,.10,.15,.15,.15,.15],'4-12':[.46,.54],'4-13':[.32,.12,.16,.20,.20],
-'4-14':[.32,.14,.18,.18,.18],'4-15':[.40,.30,.30],'4-16':[.29,.13,.13,.15,.15,.15],'4-17':[.08,.18,.61,.13]}
+'4-14':[.32,.14,.18,.18,.18],'4-15':[.40,.30,.30],'4-16':[.29,.13,.13,.15,.15,.15],'4-17':[.17,.15,.15,.16,.37],'4-18':[.22,.14,.15,.14,.15,.20],'4-19':[.08,.18,.61,.13]}
 stats={'headings':0,'tables':[],'figures':[],'numbered_equations':[],'unnumbered_equations':[]}
 def table(rows,cap,note=None):
  m=re.match(r'表\s+(\d+-\d+)\s+(.*)',cap);num,title=m.groups();n=len(rows[0]);w=weights.get(num,[1/n]*n);w=[x/sum(w) for x in w]
@@ -136,7 +136,7 @@ while i<len(lines):
   m=re.match(r'^\[(\d+)\]\s*(.*)',l);parts[current].append(raw(r'\bibitem['+m[1]+r']{ref'+m[1]+'} '+cell(m[2],False)))
  else:parts[current].append(text_pre(l))
  i+=1
-assert len(stats['tables'])==26 and len(stats['figures'])==10 and len(stats['numbered_equations'])==17
+assert len(stats['tables'])==28 and len(stats['figures'])==10 and len(stats['numbered_equations'])==17
 for key,body in parts.items():
  c=subprocess.run([str(pandoc),'-f','markdown+raw_tex+raw_attribute-smart','-t','latex','--wrap=none'],input='\n'.join(body).encode(),capture_output=True,timeout=30)
  assert c.returncode==0,c.stderr
@@ -144,7 +144,7 @@ for key,body in parts.items():
 # Keep the explicitly edited main.tex rather than overwriting manual layout refinements.
 template=out/'main.tex'
 assert template.exists()
-manifest={'source':str(source.relative_to(root)),'hashes_before':hashes,'template':str(template.relative_to(root)),'template_sha256':hashlib.sha256(template.read_bytes()).hexdigest(),'counts':{k:len(v) if isinstance(v,list) else v for k,v in stats.items()},'conversion_details':stats,'scope':'Editorial revision; source-synchronized 26 tables, 10 figures, 17 native equations; archived experimental results unchanged'}
+manifest={'source':str(source.relative_to(root)),'hashes_before':hashes,'template':str(template.relative_to(root)),'template_sha256':hashlib.sha256(template.read_bytes()).hexdigest(),'counts':{k:len(v) if isinstance(v,list) else v for k,v in stats.items()},'conversion_details':stats,'scope':'Editorial revision; source-synchronized 28 tables, 10 figures, 17 native equations; archived experimental results unchanged'}
 (out/'logs/conversion-check.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding='utf-8')
 assert all(hashlib.sha256(Path(root/p).read_bytes()).hexdigest()==h for p,h in hashes.items())
 print(json.dumps({'output':str(out),'counts':manifest['counts'],'protected_unchanged':True},ensure_ascii=False))

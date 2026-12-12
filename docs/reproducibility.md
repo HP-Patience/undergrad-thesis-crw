@@ -1,6 +1,6 @@
 # 复现与资产说明
 
-更新：2026-12-12。本文说明哪些内容在 Git 仓库中，哪些在 Release 或独立加密备份中，以及换电脑后如何恢复和核验。
+更新：2026-12-13。本文说明哪些内容在 Git 仓库中，哪些在 Release 或独立加密备份中，以及换电脑后如何恢复和核验。
 
 ## 1. 存放位置
 
@@ -181,3 +181,10 @@ python -m src.analysis.sample_size
 ## 10. 完成批次复核
 
 原始训练执行入口从 275df0f 起未改变，逐次记录另含当时 HEAD。新增 36 次小样本训练、2 次 QLoRA 和 3 次零样本推理。完整报告包含 82 组预测（历史 41 组），classes.csv 按运行、类别报告 P/R/F1。运行 `python -m src.analysis.sensitivity` 同时检查本地私存资产和近重复、幂律、球形性下界；干净副本恢复数据后加 `--public-only` 复核公开证据。`python -m src.analysis.sample_size` 复算 42 组，`python -m src.analysis.extension` 汇总全部预测。`python scripts/check_extension.py` 复核论文结构、表格及主表与新增统计。新 CSV 与 JSON 按原始字节校验，Git 已关闭相应文件换行转换。学习曲线按 seed 42–44 分组，历史全量未重抽。量化权重运行时的 packed 参数计数不代表原始参数规模，以模型版本和实际可训练参数为准。计时包含加载、验证和预测，不能视为纯训练时长。
+
+
+## 11. 双人首轮编码（2026-12-13）
+
+运行 `python -m src.analysis.dual_coding` 从 `outputs/analysis/extension/coding_counts.json` 和历史种子 42 预测重算 `coding_results.json`。完整测试集的错误率按观测标签计算，错误率区间采用 Wilson 法；行顺序为消极、中性、积极，列顺序为误判、正确。匿名甲乙交叉表行为甲、列为乙。两份五类表均按 types 行、labels 列。成对评论重抽等价于对 25 个联合计数按经验概率做多项抽样。置换单独对每份原判保持行列边际，以相同随机种子 20261213、50000 次和加一修正计算，Holm 家族仅为这两项检验。结果反映同批评论的首轮分类，保留全部分歧。原有词面分析和后续裁决沿用 v1 的 20261212，不替代本轮检验。
+
+首轮运行使用 Python 3.13、NumPy、SciPy、statsmodels，版本见 `coding_environment.json`。从保密原件构建另需 openpyxl；在受控副本运行 `python -m src.analysis.dual_coding --sources 甲.xlsx 乙.xlsx`（替换成实际路径），按 id 核对 v1、评论、理由及编码人。源表 SHA-256 按传入顺序记录，明细写入被忽略的 `logs/coding/first_pass.json`。匿名计数可重算表内统计，不能独立验证原件的采集过程。交回前请保留复核表中的原始编号、两个原判和理由，最终分类与裁决理由由复核人填写。

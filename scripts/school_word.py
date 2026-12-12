@@ -50,6 +50,9 @@ for elem in list(src._element.body)[list(src._element.body).index(start):-1]:
     body.insert(-1,el)
 chap=next(p for p in d.paragraphs if p.text.startswith('第1章'))
 chap.paragraph_format.page_break_before=False
+for paragraph in d.paragraphs:
+    if paragraph.text.startswith('4.9.3 '):
+        paragraph.paragraph_format.page_break_before=True
 ref=False
 for p in d.paragraphs+ [p for t in d.tables for row in t.rows for c in row.cells for p in c.paragraphs]:
     if p.text=='参考文献':ref=True
@@ -81,7 +84,7 @@ try:
     assert target.Text.strip()=='目录',repr(target.Text)
     target.End-=1
     table=doc.TablesOfContents.Add(target,True,1,3,UseHyperlinks=True)
-    doc.Repaginate();table.Update();table.Range.ParagraphFormat.SpaceAfter=0;table.Range.ParagraphFormat.SpaceBefore=0;table.Range.ParagraphFormat.LineSpacingRule=4;table.Range.ParagraphFormat.LineSpacing=15;doc.Repaginate();table.UpdatePageNumbers()
+    doc.Repaginate();table.Update();table.Range.ParagraphFormat.SpaceAfter=0;table.Range.ParagraphFormat.SpaceBefore=0;table.Range.ParagraphFormat.LineSpacingRule=4;table.Range.ParagraphFormat.LineSpacing=14;doc.Repaginate();table.UpdatePageNumbers()
     doc.Save();doc.ExportAsFixedFormat(str(path.with_suffix('.pdf').resolve()),17)
     report=dict(word=app.Version,pages=doc.ComputeStatistics(2),toc=table.Range.Paragraphs.Count,sections=doc.Sections.Count,formulas=eq)
     print({k:v for k,v in report.items() if k!='formulas'})

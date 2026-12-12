@@ -526,9 +526,9 @@ Qwen3 的中性召回率为 273/438=62.3\%，高于 RoBERTa 的 252/438=57.5\%�
 
 逐条配对后，Qwen3 修正了 RoBERTa 的 123 条错误，同时在 RoBERTa 正确的样本上新增 97 条错误，两者共同错误 210 条。净少错 26 条并不意味着在所有文本上单向改进；这些计数是第 4.2 节统计比较的可解释补充，而不是新的显著性证明。
 
-\subsubsection{固定规则抽取的真实案例}
+\subsubsection{三类情感的误判方向与错误率}
 
-表~\ref{tab:4-17} 展示第 3.7.5 节固定抽样的六条案例，完整 12 条核读材料另存 error\_cases.csv。置信度为未温度缩放的最大类别概率，按历史文件精度保留。
+对消极评论，模型将 31 条判为中性、35 条判为积极。对积极评论，模型将 22 条判为消极、54 条判为中性。结合中性评论的两个误判方向，六类合计 307 条。表~\ref{tab:4-17} 按各类评论总数计算错误率，比较的是同一情感类别内判错的比例。
 
 \begin{table}[htbp]
 \centering
@@ -536,7 +536,64 @@ Qwen3 的中性召回率为 273/438=62.3\%，高于 RoBERTa 的 252/438=57.5\%�
 \setlength{\tabcolsep}{3pt}
 \renewcommand{\arraystretch}{1.16}
 \setstretch{1.0}\fontsize{10.5}{13.5}\selectfont
-\caption{六种误分类方向的固定抽样案例}\label{tab:4-17}
+\caption{Qwen3-\allowbreak{}8B LoRA 按观测情感分组的错误率（种子 42）}\label{tab:4-17}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr 0.170000\linewidth-1.700000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.150000\linewidth-1.500000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.150000\linewidth-1.500000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.160000\linewidth-1.600000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.370000\linewidth-3.700000\tabcolsep\relax}}
+\toprule
+\textbf{观测情感} & \textbf{总条数} & \textbf{误判数} & \textbf{错误率} & \textbf{95\% 置信区间} \\
+\midrule
+消极 & 461 & 66 & 14.32\% & 11.41\% 至 17.81\% \\
+中性 & 438 & 165 & 37.67\% & 33.26\% 至 42.30\% \\
+积极 & 814 & 76 & 9.34\% & 7.52\% 至 11.53\% \\
+\bottomrule\end{tabular}
+\end{minipage}
+\end{table}
+
+中性评论的错误率为 37.67\%，高于消极评论的 14.32\% 和积极评论的 9.34\%。情感类别与预测正误的关联检验得到 \(\chi^{2}\)(2) = 160.998，p 小于 0.001，Cramér V 为 0.307。中性误判单元格的调整标准化残差为 12.49，经三类 Holm 校正后 p 仍小于 0.001。在当前测试集内，中性评论是优先复核的对象。
+
+\subsubsection{双人首轮编码与分歧}
+
+表~\ref{tab:4-18} 比较两位标注者对同一批误判评论的判断。语言现象本身可以重叠。例如，否定结构可能与股市行话并存。单选规则使每条评论只计入一类，因此频数表示主要特征被选中的次数，并不表示所有相关词语的出现次数。
+
+\begin{table}[htbp]
+\centering
+\begin{minipage}{\textwidth}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.16}
+\setstretch{1.0}\fontsize{10.5}{13.5}\selectfont
+\caption{两位标注者对 307 条误判评论的首轮分类}\label{tab:4-18}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr 0.220000\linewidth-2.640000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.140000\linewidth-1.680000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.150000\linewidth-1.800000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.140000\linewidth-1.680000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.150000\linewidth-1.800000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.200000\linewidth-2.400000\tabcolsep\relax}}
+\toprule
+\textbf{主要特征} & \textbf{甲（条）} & \textbf{甲占比} & \textbf{乙（条）} & \textbf{乙占比} & \textbf{同选（条）} \\
+\midrule
+反讽 & 22 & 7.17\% & 19 & 6.19\% & 13 \\
+否定 & 17 & 5.54\% & 63 & 20.52\% & 16 \\
+专业术语 & 150 & 48.86\% & 91 & 29.64\% & 84 \\
+中性模糊 & 38 & 12.38\% & 47 & 15.31\% & 24 \\
+其他 & 80 & 26.06\% & 87 & 28.34\% & 53 \\
+\bottomrule\end{tabular}
+\par\vspace{3pt}{\fontsize{10}{12.5}\selectfont 注：两列占比的分母各为 307。同选指双方把同一条评论归入该行类别，未将分歧项指定给任一方。\par}
+\end{minipage}
+\end{table}
+
+两人对 190 条评论的判断相同，一致率为 61.89\%（95\% 区间 56.35\% 至 67.43\%），Cohen \(\kappa\) 为 0.4895（95\% 区间 0.4199 至 0.5577）。在 117 条分歧中，73 条有一人选择专业术语，其中 28 条另一人选择否定。甲将 150 条归为专业术语，乙只将 91 条归入此类。判断差异主要集中在是否必须借助术语才能读出态度，以及否定是否改变了评价方向。
+
+\subsubsection{误判文本特征与观测情感的关联}
+
+两份交叉表的最小期望数分别为 3.65 和 4.08。甲的 Pearson \(\chi^{2}\) 为 4.286，置换 p 为 0.8387，Holm 校正后为 0.8387，Cramér V 为 0.084。乙的 Pearson \(\chi^{2}\) 为 9.178，置换 p 为 0.3315，校正后为 0.6629，Cramér V 为 0.122。按两份原判分别计算，均未检出五类主要特征与观测情感的显著关联。分歧尚未裁决，这些结果只描述两套原判。
+
+表~\ref{tab:4-17} 的分析包括所有测试评论，本节只分析误判评论。中性评论更容易被判错，并不意味着在已判错的评论里，某一种语言特征一定更常见。由于未对预测正确的评论进行同样编码，不能据此估计含反讽或专业术语的评论有多大概率被判错。
+
+\subsubsection{固定规则抽取的真实案例}
+
+表~\ref{tab:4-19} 展示第 3.7.5 节固定抽样的六条案例，完整 12 条核读材料另存 error\_cases.csv。置信度为未温度缩放的最大类别概率，按历史文件精度保留。
+
+\begin{table}[htbp]
+\centering
+\begin{minipage}{\textwidth}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.16}
+\setstretch{1.0}\fontsize{10.5}{13.5}\selectfont
+\caption{六种误分类方向的固定抽样案例}\label{tab:4-19}
 \begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr 0.080000\linewidth-0.640000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.180000\linewidth-1.440000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.610000\linewidth-4.880000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.130000\linewidth-1.040000\tabcolsep\relax}}
 \toprule
 \textbf{行号} & \textbf{观测$\to$Qwen3预测} & \textbf{原始文本} & \textbf{原始置信度} \\
@@ -560,7 +617,7 @@ Qwen3 的中性召回率为 273/438=62.3\%，高于 RoBERTa 的 252/438=57.5\%�
 
 以上案例按误分类方向分层，不能代表全部错误的语言类型分布，更不能计算``反讽导致多少错误''。它们与混淆矩阵共同支持的较弱结论是：中性边界、混合态度及上下文不足值得优先复核；不能由个案推出模型知识不足或标注噪声是主要原因。
 
-\textbf{词面特征的探索性检验。} 对上述 307 条错误，按否定词优先、交易术语次之、其余兜底的互斥规则，分别得到 109、19、179 条。将词面分组与观测标签交叉，最小期望数为 4.08；按固定边际置换标签 50000 次，Pearson \(\chi^{2}\) 为 10.433，置换 p 为 0.0310，Cramér V 为 0.130。词表为事后制定，样本只包含错误，不能据此认定否定或术语导致误判。反讽、否定、专业术语、中性模糊和其他五类语义判断仍需独立人工编码。
+\textbf{词面特征的探索性检验。} 对上述 307 条错误，按否定词优先、交易术语次之、其余兜底的互斥规则，分别得到 109、19、179 条。将词面分组与观测标签交叉，最小期望数为 4.08；按固定边际置换标签 50000 次，Pearson \(\chi^{2}\) 为 10.433，置换 p 为 0.0310，Cramér V 为 0.130。词表为事后制定，样本只包含错误，不能据此认定否定或术语导致误判。该三类词表检验不同于上述五类人工语义判断，二者的分组依据和检验假设不同。
 
 \FloatBarrier\subsection{训练样本量与模型规模}
 
@@ -574,7 +631,7 @@ Qwen3 的中性召回率为 273/438=62.3\%，高于 RoBERTa 的 252/438=57.5\%�
 \setlength{\tabcolsep}{3pt}
 \renewcommand{\arraystretch}{1.16}
 \setstretch{1.0}\fontsize{10.5}{13.5}\selectfont
-\caption{七档宏 F1、配对差与多重校正结果}\label{tab:4-18}
+\caption{七档宏 F1、配对差与多重校正结果}\label{tab:4-20}
 \begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr 0.090000\linewidth-1.080000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.210000\linewidth-2.520000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.210000\linewidth-2.520000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.120000\linewidth-1.440000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.240000\linewidth-2.880000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.130000\linewidth-1.560000\tabcolsep\relax}}
 \toprule
 \textbf{条数} & \textbf{BERT} & \textbf{Qwen3} & \textbf{差值} & \textbf{同时区间} & \textbf{Holm p} \\
@@ -595,7 +652,7 @@ Qwen3 的中性召回率为 273/438=62.3\%，高于 RoBERTa 的 252/438=57.5\%�
 \includegraphics[width=\linewidth,height=0.80\textheight,keepaspectratio]{figures/sample_size_repeated.png}
 \caption{不同训练规模的宏 F1 均值与样本标准差（横轴为对数刻度）}\label{fig:4-6}\end{figure}
 
-表~\ref{tab:4-18} 与图~\ref{fig:4-6} 显示，100 条时两者差距最大，达到 0.3757；到 1000 条降至 0.0859，全量时降至 0.0434。按七个均值对误差 1 \(-\) 宏 F1 拟合幂律，在双对数坐标上对各档等权回归，BERT 与 Qwen3 的斜率分别为 \(-\)0.2621 和 \(-\)0.1053，原尺度拟合均方根误差为 0.0428 和 0.0050。BERT 在小样本区间对种子较敏感，幂律拟合仅描述观测区间。
+表~\ref{tab:4-20} 与图~\ref{fig:4-6} 显示，100 条时两者差距最大，达到 0.3757；到 1000 条降至 0.0859，全量时降至 0.0434。按七个均值对误差 1 \(-\) 宏 F1 拟合幂律，在双对数坐标上对各档等权回归，BERT 与 Qwen3 的斜率分别为 \(-\)0.2621 和 \(-\)0.1053，原尺度拟合均方根误差为 0.0428 和 0.0050。BERT 在小样本区间对种子较敏感，幂律拟合仅描述观测区间。
 
 以种子作为区组，模型与训练规模均为区组内因素。重复测量方差分析的模型主效应 F(1,2) = 124.598，p = 0.0079；规模主效应 F(6,12) = 66.875，p 小于 0.0001；交互效应 F(6,12) = 28.305，p 小于 0.0001，偏 η\(^{2}\) 为 0.934。仅有三个区组，嵌套抽样也使各档相关。按球形性校正系数下界 1/6 将后两项自由度降至 1 和 2，p 分别为 0.0146 和 0.0336。该探索性分析不能分离子样本构成与优化随机性的影响。
 
@@ -603,7 +660,7 @@ Qwen3 的中性召回率为 273/438=62.3\%，高于 RoBERTa 的 252/438=57.5\%�
 
 \subsubsection{同系列量化微调的资源比较}
 
-Qwen3 三个规模均使用全量训练集、同一提示、种子 42、4 位 NF4 双重量化、秩 16、学习率 0.0001、批量 16 和两轮训练。8B 沿用历史量化实验，另两组为补充实验。表~\ref{tab:4-19} 的计时从模型加载至测试推理结束，新运行还包括保存适配器的开销。显存为框架峰值分配量。
+Qwen3 三个规模均使用全量训练集、同一提示、种子 42、4 位 NF4 双重量化、秩 16、学习率 0.0001、批量 16 和两轮训练。8B 沿用历史量化实验，另两组为补充实验。表~\ref{tab:4-21} 的计时从模型加载至测试推理结束，新运行还包括保存适配器的开销。显存为框架峰值分配量。
 
 \begin{table}[htbp]
 \centering
@@ -611,7 +668,7 @@ Qwen3 三个规模均使用全量训练集、同一提示、种子 42、4 位 NF
 \setlength{\tabcolsep}{3pt}
 \renewcommand{\arraystretch}{1.16}
 \setstretch{1.0}\fontsize{10.5}{13.5}\selectfont
-\caption{Qwen3 同系列 QLoRA 单次探索}\label{tab:4-19}
+\caption{Qwen3 同系列 QLoRA 单次探索}\label{tab:4-21}
 \begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr 0.110000\linewidth-1.320000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.200000\linewidth-2.400000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.140000\linewidth-1.680000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.140000\linewidth-1.680000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.160000\linewidth-1.920000\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.250000\linewidth-3.000000\tabcolsep\relax}}
 \toprule
 \textbf{规模} & \textbf{可训练参数} & \textbf{宏 F1} & \textbf{准确率} & \textbf{峰值 GB} & \textbf{总耗时（秒）} \\
