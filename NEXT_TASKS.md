@@ -133,10 +133,10 @@ outputs/analysis/sample_size_repeated.json
 - 已完成七档各 6 次训练（36 次新增、6 次全量复用），见 `outputs/analysis/sample_size_repeated.json`；同系列三规模 QLoRA 见 `outputs/analysis/extension/scale.json`。历史单次结果保留。
 - `outputs/analysis/extension/`：assets.txt 全部 70 项通过；replay.json 隔离复算 24 项文本一致；precision.json 三模型高精度重推；draft_references.json 前 30 条映射至综述原审计，后 3 条另取原始题录，非全文论断认证；checks.json 验证 33 条、26 表、10 图、17 个公式和模板版分页。示例一词仅指少样本提示。Word 公式逐个 BuildUp 并导出，仍需签署前人工校读。
 - `docs/error-codebook.md`：307 条待独立人工编码，自动词面检验另列。P0 未收到导师意见。签名与实际完成日期由本人填写。中期检查和答辩尚未举行。
-- 远端实际推送与预检：当前凭据返回 HTTP 403，待仓库维护者提供写权限。不得强推。
+- 远端同步：HP-Patience 已完成授权，原账号的 HTTP 403 写入阻塞已解除。
 
 - 统计和资源数据：42 组、7 档配对区间全部为正，三种子 Holm 后 250、2000、8802 不显著，无法给出唯一临界点。详见正文表 4-18、4-19。
 - 中期自评、讲稿和提请导师确认事项见 `docs/defense-notes.md`。未记录任何未经确认的意见。
-- [ ] 获得写权限后普通推送 main 并核对远端 SHA。
+- [x] 论文和实验证据已普通推送至 main，GitHub API 核对提交 `b9afa03a7cec545ee334f48fff9f321c30d91cc8` 与本地一致。
 
 - 定向比对表 4-1、4-2、4-18、4-19 的 36 行，已按未舍入数值修正三处二次舍入。数字检索 883 项，Word 997 个表格单元格与总稿一致。当前校版 53 页，LaTeX 预览 49 页。
