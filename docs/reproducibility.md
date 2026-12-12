@@ -1,12 +1,12 @@
 # 复现与资产说明
 
-更新：2026-10-13。本文说明哪些内容在 Git 仓库中，哪些在 Release 或独立加密备份中，以及换电脑后如何恢复和核验。
+更新：2026-12-12。本文说明哪些内容在 Git 仓库中，哪些在 Release 或独立加密备份中，以及换电脑后如何恢复和核验。
 
 ## 1. 存放位置
 
 | 内容 | 存放位置 | 说明 |
 | --- | --- | --- |
-| 代码、论文源稿、Word/PDF、预测与分析结果 | Git 仓库 | 私有仓库 |
+| 代码、论文源稿、Word/PDF、预测与分析结果 | Git 仓库 | 公开仓库 |
 | 实验环境锁定 | `requirements-lock.txt`、`environment.yml` | conda 环境 `thesis` |
 | 工具环境锁定 | `requirements-runtime-lock.txt` 及第 3 节 | `runtime/python` 等 |
 | 数据与模型校验值 | `configs/assets-sha256.txt` | 只有 SHA-256，没有文件内容 |
@@ -89,7 +89,7 @@ sha256sum -c --ignore-missing configs/assets-sha256.txt
 
 - 处理后数据：`data/processed/finfe/` 为训练 8802、验证 979、测试 1713（`src/data/prepare_finfe.py`）；`data/processed/finfe_raw/` 为训练 14541、验证 1616、测试 2020，用于泄露对照（`src/data/prepare_raw.py`）。SHA-256 见 `configs/assets-sha256.txt`。
 - 许可：2026-10-13 检查，上游仓库没有 GitHub 可识别的许可证文件，也未见独立数据许可。因此 FinFE 数据不放入 Release，只保存在独立加密备份中；公开或分享前需要另行确认使用条件。
-- 注意：`outputs/predictions/*.csv` 含测试文本列 `text`。仓库和 Release 目前均为私有；如果以后公开或分享，应先移除或替换文本内容。
+- 注意：`outputs/predictions/*.csv` 含测试文本列 `text`。基线已公开，需由维护者核查历史版本的数据许可。新增预测改用从 0 开始的 test_row 索引，按已校验的 test.jsonl 顺序匹配，禁止提交完整数据、权重和原始日志。
 
 重建时先运行 `python src/data/download_finfe.py`，再运行两个处理脚本（用法见脚本开头说明），最后用 `sha256sum -c --ignore-missing configs/assets-sha256.txt` 核对结果。
 
@@ -154,3 +154,25 @@ git clone undergrad-thesis-crw.bundle undergrad-thesis-crw
 ## 9. Agent 配置
 
 `.claude/CLAUDE.md`（项目规则）和 `.claude/ars-install.json`（上游固定版本记录）进入仓库。`.claude/skills/` 与 `.claude/vendor/` 是 Academic Research Skills v3.23.0（提交 `d1e51716e53fc371727ea6164dd709fc8ea28c97`，CC BY-NC 4.0）的本地副本，不进入仓库；可从独立备份恢复，或按 `ars-install.json` 记录的版本重新获取。
+
+## 9. 2026-12-12 补充实验与复核
+
+使用历史 thesis 环境。先在独立目录校验 `configs/assets-sha256.txt` 的全部 70 项，不以忽略缺失文件的返回码当作成功。历史日志摘要指纹在 `outputs/analysis/extension/historical_logs.sha256`，核对对象为原机 18 个日志文件。完整备份按第 8 节恢复，历史适配器缺失。BERT 缓存使用 google-bert/bert-base-chinese 快照 8f23c25b06e129b6c986331a13d8d025a92cf0ea。新推理保留 float32，CSV 以 17 位有效数字输出；新预测用 test_row 代替文本。
+
+在项目根目录执行，重做训练请另开干净副本并预先缓存模型；如仅复算已有预测，跳过训练和下载步骤。不要在正在训练的目录并发启动第二个队列。
+
+```bash
+python scripts/replay_extension.py
+python -m src.analysis.extension
+python -m src.analysis.error_audit
+# 仅需要进行补充训练时：
+python scripts/fetch_scale.py
+python scripts/run_extension.py
+python scripts/run_scale.py
+# 只汇总已有的七档预测：
+python -m src.analysis.sample_size
+```
+
+七档训练入口版本 275df0f。`outputs/analysis/extension/<运行名>.json` 记录命令、提交、起止时间、退出状态、日志摘要和文件哈希。`logs/extension/`、`outputs/checkpoints/` 需单独私存；本轮不声称历史加密包中已有新增文件。原三轮消融不纳入两轮学习曲线。全量复用主实验，其他六档使用同种子嵌套子样本。训练重复按种子区组；测试行配对重抽 10000 次，固定三次训练，七档 Bonferroni 区间，按规模升序报告首次下界不再为正的相邻网格；若无交界则不可识别。只有三个区组，重复测量模型假设难以验证，显著性分析为探索性。
+
+文稿依次运行 `python scripts/build_draft.py`、`python scripts/md2docx.py docs/mcp-thesis-draft.md docs/thesis-draft.docx`、`python scripts/build_latex_preview.py`，在 docs/latex-preview 下 XeLaTeX 编译三遍。回根目录使用 Windows + Word 16、python-docx、pywin32 和 PyMuPDF 执行 `python scripts/school_word.py`、`python scripts/check_extension.py`、`python scripts/check_numbers.py`。学校版使用仓库 51063b2 的模板前置页，需有该 Git 对象；仅用于本项目。核对记录见 `outputs/analysis/extension/`。

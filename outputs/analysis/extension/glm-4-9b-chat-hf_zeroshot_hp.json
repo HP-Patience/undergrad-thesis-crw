@@ -1,0 +1,28 @@
+{
+  "command": [
+    "python",
+    "-u",
+    "-m",
+    "src.llm.run_llm",
+    "--model",
+    "models/glm-4-9b-chat-hf",
+    "--mode",
+    "zeroshot",
+    "--tag",
+    "_hp"
+  ],
+  "source": "275df0f91aa49840ec5062f1d6761ba22c2332d8",
+  "start": 1797074073.223493,
+  "log": "logs/extension/glm-4-9b-chat-hf_zeroshot_hp-1797074073184022400.log",
+  "exit": 0,
+  "finish": 1797074154.2459552,
+  "sha256": {
+    "outputs/predictions/glm-4-9b-chat-hf_zeroshot_hp.csv": "bbdfe5feb287a9f196cfcaaa8ed5ff48bc98c6420208bbc63e7aab408c11a728",
+    "outputs/metrics/glm-4-9b-chat-hf_zeroshot_hp.json": "da40cf770095a7736c4e0951d5e74f4e11404497b391b06a273242e2545e96c7",
+    "logs/extension/glm-4-9b-chat-hf_zeroshot_hp-1797074073184022400.log": "996b31a1c160bb2a61f0eb9ce89e12746ea6eb71ccce0018ce75c04ce64b37ce"
+  },
+  "summary": [
+    "base_parameters 9399951360",
+    "{\"model\": \"glm-4-9b-chat-hf_zeroshot_hp\", \"accuracy\": 0.6818, \"macro_f1\": 0.6613, \"per_class_f1\": {\"消极\": 0.7122, \"中性\": 0.5147, \"积极\": 0.757}, \"seconds\": 72.3}"
+  ]
+}

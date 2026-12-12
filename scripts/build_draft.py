@@ -17,11 +17,11 @@ KEYS = {
     "Holm, 1979": 32, "Guo 等, 2017": 33, "Balabanov 和 Linander, 2024": 34,
     "Chow, 1970": 35, "Geifman 和 El-Yaniv, 2017": 36,
     "Chen 等, 2023": "Chen W, Wang Q, Long Z, et al. DISC-FinLLM: A Chinese financial large language model "
-                     "based on multiple experts fine-tuning[J]. arXiv preprint arXiv:2310.15205, 2023.",
+                     "based on multiple experts fine-tuning[EB/OL]. arXiv:2310.15205, 2023.",
 }
 KEYS.update({
-    "Vovk 等, 2005": "Vovk V, Gammerman A, Shafer G. Algorithmic learning in a random world[M]. New York: Springer, 2005.",
-    "Angelopoulos 和 Bates, 2023": "Angelopoulos A N, Bates S. Conformal prediction: A gentle introduction[J]. Foundations and Trends in Machine Learning, 2023, 16(4): 494-591.",
+    "Vovk 等, 2005": "Vovk V, Gammerman A, Shafer G. Algorithmic learning in a random world[M]. New York: Springer, 2005. DOI:10.1007/b106715.",
+    "Angelopoulos 和 Bates, 2023": "Angelopoulos A N, Bates S. Conformal prediction: A gentle introduction[J]. Foundations and Trends in Machine Learning, 2023, 16(4): 494-591. DOI:10.1561/2200000101.",
 })
 NARR = {"Cui 等（2021）": "Cui 等, 2021"}  # 叙述式引用
 
@@ -56,5 +56,6 @@ refs = []
 for key, n in sorted(order.items(), key=lambda x: x[1]):
     v = KEYS[key]; refs.append(f"[{n}] " + (LIT[v] if isinstance(v, int) else v))
 text += "\n\n# 参考文献\n\n" + "\n\n".join(refs) + "\n"
+text += "\n" + io.open(D + "mcp-thesis-backmatter.md", encoding="utf-8").read()
 io.open(D + "mcp-thesis-draft.md", "w", encoding="utf-8", newline="\n").write(text)
 print(f"引用文献 {len(refs)} 篇")

@@ -1,0 +1,54 @@
+{
+  "data.prepare_finfe": {
+    "exit": 0,
+    "stdout_sha256": "cd6132fc5df2994d11045bc79d4f99aa6f64d48c09d6bebdf77a517b61285ee5"
+  },
+  "data.prepare_raw": {
+    "exit": 0,
+    "stdout_sha256": "df3ae233c2b25906673759b388f0dc57345691d6ee695b33c9a7b0b61043dd2f"
+  },
+  "analysis.stats": {
+    "exit": 0,
+    "stdout_sha256": "bdce51ca2e86af515c1aace1e8d0af11e5815e0a1c1809240d121a83361518d5"
+  },
+  "analysis.conformal": {
+    "exit": 0,
+    "stdout_sha256": "ddbdb888067b853fd1523ba68489b4bf2c9a6df9c70621a06e1f2c5bc4b39e9c"
+  },
+  "analysis.leakage": {
+    "exit": 0,
+    "stdout_sha256": "afcabb5876ff61d490da9e2e8cf46f82cdc612a7a4303d1889bca021d1c5035d"
+  },
+  "analysis.label_noise": {
+    "exit": 0,
+    "stdout_sha256": "001963ff5c104bb0a14afbf6cfd161b049f5e88dcfb024bd182e101ac5e078cf"
+  },
+  "analysis.probability_precision": {
+    "exit": 0,
+    "stdout_sha256": "417781e17f002fe15e003dfe836e7d31e2bb1f694a74d68063060b76c1d524bb"
+  },
+  "data/processed/finfe/test.jsonl": "text_equal",
+  "data/processed/finfe/train.jsonl": "text_equal",
+  "data/processed/finfe/val.jsonl": "text_equal",
+  "data/processed/finfe_raw/test.jsonl": "text_equal",
+  "data/processed/finfe_raw/train.jsonl": "text_equal",
+  "data/processed/finfe_raw/val.jsonl": "text_equal",
+  "outputs/analysis/ablation.csv": "text_equal",
+  "outputs/analysis/anova.json": "text_equal",
+  "outputs/analysis/calibration.csv": "text_equal",
+  "outputs/analysis/conformal.csv": "text_equal",
+  "outputs/analysis/conformal.json": "text_equal",
+  "outputs/analysis/conformal.md": "text_equal",
+  "outputs/analysis/label_noise.json": "text_equal",
+  "outputs/analysis/leakage.csv": "text_equal",
+  "outputs/analysis/leakage.json": "text_equal",
+  "outputs/analysis/leakage_matched.csv": "text_equal",
+  "outputs/analysis/main_results.csv": "text_equal",
+  "outputs/analysis/mcnemar.csv": "text_equal",
+  "outputs/analysis/paired_bootstrap.csv": "text_equal",
+  "outputs/analysis/probability_precision.csv": "text_equal",
+  "outputs/analysis/probability_precision.json": "text_equal",
+  "outputs/analysis/selective.csv": "text_equal",
+  "outputs/analysis/summary.md": "text_equal",
+  "outputs/eda/cleaning_report.json": "text_equal"
+}

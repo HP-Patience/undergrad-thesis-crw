@@ -1,0 +1,28 @@
+{
+  "source": "https://arxiv.org/abs/2310.15205",
+  "metadata": {
+    "citation_title": [
+      "DISC-FinLLM: A Chinese Financial Large Language Model based on Multiple Experts Fine-tuning"
+    ],
+    "citation_author": [
+      "Chen, Wei",
+      "Wang, Qiushi",
+      "Long, Zefei",
+      "Zhang, Xianyin",
+      "Lu, Zhongtian",
+      "Li, Bingxuan",
+      "Wang, Siyuan",
+      "Xu, Jiarong",
+      "Bai, Xiang",
+      "Huang, Xuanjing",
+      "Wei, Zhongyu"
+    ],
+    "citation_date": [
+      "2023/10/23"
+    ],
+    "citation_arxiv_id": [
+      "2310.15205"
+    ],
+    "citation_doi": []
+  }
+}

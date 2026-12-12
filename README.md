@@ -3,6 +3,8 @@
 > 应用统计学本科毕业论文项目
 
 远程仓库：[HP-Patience/undergrad-thesis-crw](https://github.com/HP-Patience/undergrad-thesis-crw)（公开）。
+
+2026-12-12 补充核验：三模型各 1713 条零样本类别均未改变；Qwen3 未截断 NLL 2.8567，折外 0.7963。详见 `outputs/analysis/extension/precision.json`。七档配对训练进度以 NEXT_TASKS.md 和逐次记录为准。
 论文与实验快照见 [Releases](https://github.com/Celyn-number3/undergrad-thesis-crw/releases)；环境、模型、数据、Release 和备份说明见 [复现与资产说明](docs/reproducibility.md)。
 
 ## Agent 工作入口
@@ -33,7 +35,7 @@
 
 - 模型：TF-IDF + 逻辑回归 / SVM、BERT、RoBERTa-wwm-ext；Qwen3-8B、Qwen2.5-7B、GLM-4-9B 的零/少样本及 LoRA 微调；Qwen3 QLoRA 消融
 - 统计评估：3 个训练种子、单因素 ANOVA / Welch / Tukey、McNemar + Holm、50000 次配对 Bootstrap + 十对比较的 Bonferroni 区间；未实施原计划的模型规模比较和学习曲线幂律拟合
-- 可靠性：ECE、Brier、测试分布内温度交叉拟合、选择性预测、保形预测与单元素子集准确率；历史零样本概率精度另做敏感性分析
+- 可靠性：ECE、Brier、测试分布内温度交叉拟合、选择性预测、保形预测与单元素子集准确率；三套零样本另做 float32 概率重推、五折交叉拟合和截断敏感性分析
 
 ## 实验环境
 
@@ -101,4 +103,6 @@ python -m src.analysis.label_noise
 python -m src.analysis.probability_precision
 ```
 
-历史开题和选题方案保留为过程记录；当前执行范围以正文与本 README 为准。
+历史开题和选题方案保留为过程记录；当前执行范围以正式任务书及 NEXT_TASKS.md 为准。
+
+当前审阅件：`outputs/final/论文初稿_模板就地填充_基于LoRA微调的大语言模型中文金融情感分类研究.docx` 及同名 PDF。复现附录、致谢、错误编码规则和高精度重推已加入。100、250 条三种子对照完成，其余规模见 `NEXT_TASKS.md`。尚非已签署终稿。

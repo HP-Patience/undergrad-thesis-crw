@@ -1,0 +1,22 @@
+{
+  "train": {
+    "changed": 11164,
+    "distinct_before": 11646,
+    "distinct_after": 11646
+  },
+  "eval": {
+    "changed": 1416,
+    "distinct_before": 1950,
+    "distinct_after": 1950
+  },
+  "sizes": [
+    8802,
+    979,
+    1713
+  ],
+  "overlaps": [
+    0,
+    0,
+    0
+  ]
+}

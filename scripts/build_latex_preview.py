@@ -3,7 +3,7 @@ import re, json, subprocess, hashlib, shutil, os
 root=Path.cwd()
 source=root/'docs/mcp-thesis-draft.md'
 out=root/'docs/latex-preview'
-assert (out/'logs/conversion-check.json').exists(), 'Only revise the preview created by this task'
+
 md=source.read_text(encoding='utf-8')
 # Explicit rebuild from the revised Markdown source.
 protected=[source,root/'docs/thesis-draft.docx']+[root/p for p in ['docs/mcp-thesis-abstract.md','docs/mcp-thesis-ch1.md','docs/mcp-thesis-ch2.md','docs/mcp-thesis-ch3-ch4.md','docs/mcp-thesis-ch5.md','scripts/build_draft.py','scripts/md2docx.py','scripts/check_numbers.py','docs/mcp-literature-review.md']]
@@ -98,7 +98,7 @@ parts={};current=None;lines=md.splitlines();i=0;cap=None
 while i<len(lines):
  l=lines[i]
  if l.startswith('# '):
-  title=l[2:];current='abstract-zh' if title=='摘要' else 'abstract-en' if title=='Abstract' else 'references' if title=='参考文献' else 'ch'+re.match(r'第(\d+)章',title)[1]
+  title=l[2:];current='ack' if title=='致谢' else 'appendix' if title.startswith('附录') else 'abstract-zh' if title=='摘要' else 'abstract-en' if title=='Abstract' else 'references' if title=='参考文献' else 'ch'+re.match(r'第(\d+)章',title)[1]
   parts[current]=[];stats['headings']+=1
   if current.startswith('ch'):parts[current].append(raw(r'\clearpage\section{'+re.sub(r'^第\d+章\s*','',title)+'}'))
  elif l.startswith('##'):

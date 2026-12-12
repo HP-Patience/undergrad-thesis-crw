@@ -1,0 +1,66 @@
+{
+  "source": "https://api.crossref.org/works/10.1561/2200000101",
+  "metadata": {
+    "title": [
+      "Conformal Prediction: A Gentle Introduction"
+    ],
+    "author": [
+      {
+        "given": "Anastasios N.",
+        "family": "Angelopoulos",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "University of California , ,",
+            "place": [
+              "Berkeley, USA"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stephen",
+        "family": "Bates",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of California , ,",
+            "place": [
+              "Berkeley, USA"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "publisher": "Emerald",
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          3,
+          27
+        ]
+      ]
+    },
+    "volume": "16",
+    "issue": "4",
+    "page": "494-591",
+    "DOI": "10.1561/2200000101",
+    "URL": "https://doi.org/10.1561/2200000101",
+    "container-title": [
+      "Foundations and Trends® in Machine Learning"
+    ]
+  }
+}

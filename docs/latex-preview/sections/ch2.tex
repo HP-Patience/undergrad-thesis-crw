@@ -62,7 +62,7 @@ TF-IDF 将字符片段转换为稀疏向量。本文实现使用次线性词频�
 
 \subsubsection{支持向量机}
 
-线性支持向量机（SVM）的思想是在特征空间中寻找一个超平面，使两类样本之间的间隔最大。其优化目标为：
+线性支持向量机（SVM）的思想是在特征空间中寻找一个超平面，使两类样本之间的间隔最大。下式给出标准合页损失形式；本实验的 LinearSVC 使用平方合页损失，即对式中每项 max 的结果取平方：
 
 \begin{equation}\min\;\frac12\lVert w\rVert^2+C\sum_i\max\!\left(0,1-y_i(w\cdot x_i+b)\right)\tag{2-3}\label{eq:2-3}\end{equation}
 

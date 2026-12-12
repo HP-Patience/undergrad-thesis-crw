@@ -1,0 +1,32 @@
+{
+  "command": [
+    "python",
+    "-u",
+    "-m",
+    "src.baselines.bert",
+    "--model",
+    "google-bert/bert-base-chinese",
+    "--seeds",
+    "43",
+    "--train-size",
+    "500"
+  ],
+  "source": "275df0f91aa49840ec5062f1d6761ba22c2332d8",
+  "start": 1797075529.0553827,
+  "log": "logs/extension/bert-base-chinese_n500_s43-1797075529012239100.log",
+  "exit": 0,
+  "finish": 1797075546.4673023,
+  "sha256": {
+    "outputs/predictions/bert-base-chinese_n500_s43.csv": "b7c8954c0714be5cfde475fcc490a4af07b6b8f8d4d5574c2f6ffae2296956c4",
+    "outputs/metrics/bert-base-chinese_n500_s43.json": "c19963608a224a1e0073de9959634637860ed2d1e8eb9be4cea62e56b6a7f606",
+    "logs/extension/bert-base-chinese_n500_s43-1797075529012239100.log": "240ce25b8a4a6a5b1beac209b85660aa0fb6d77cceefea20d64b515997509836"
+  },
+  "summary": [
+    "  epoch 1: val macro-F1 = 0.2538",
+    "  epoch 2: val macro-F1 = 0.4442",
+    "  epoch 3: val macro-F1 = 0.5337",
+    "  epoch 4: val macro-F1 = 0.5594",
+    "  epoch 5: val macro-F1 = 0.5588",
+    "[bert-base-chinese seed=43] test acc=0.634 macro-F1=0.5349"
+  ]
+}

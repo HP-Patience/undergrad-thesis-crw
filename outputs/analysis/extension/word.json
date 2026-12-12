@@ -1,0 +1,93 @@
+{
+  "word": "16.0",
+  "pages": 51,
+  "toc": 84,
+  "sections": 4,
+  "formulas": [
+    {
+      "number": 1,
+      "text": "tfidf\r𝑡,𝑑\r=\r1+logtf\r𝑡,𝑑\r\r\r1+log\r1+𝑁\r1+df(𝑡)\r\r",
+      "functions": 5
+    },
+    {
+      "number": 2,
+      "text": "𝑃\r𝑦=𝑘\r𝑥\r=\rexp(\r𝑤\r𝑘\r⋅𝑥+\r𝑏\r𝑘\r)\r\r𝑗\r​exp\r(\r𝑤\r𝑗\r⋅𝑥+\r𝑏\r𝑗\r)\r",
+      "functions": 4
+    },
+    {
+      "number": 3,
+      "text": "min \r1\r2\r\r\r𝑤\r\r2\r+𝐶\r𝑖\r​max\r\r0,1−\r𝑦\r𝑖\r\r𝑤⋅\r𝑥\r𝑖\r+𝑏\r\r",
+      "functions": 6
+    },
+    {
+      "number": 4,
+      "text": "Attention\r𝑄,𝐾,𝑉\r=softmax\r\r𝑄\r𝐾\r𝖳\r\r\r\r𝑑\r𝑘\r\r\r\r𝑉",
+      "functions": 5
+    },
+    {
+      "number": 5,
+      "text": "\r𝑝\r𝑘\r=\rexp(\r𝑧\r𝑘\r)\r\r𝑗\r​exp\r(\r𝑧\r𝑗\r)\r, 𝑘∈\r消极,中性,积极\r",
+      "functions": 5
+    },
+    {
+      "number": 6,
+      "text": "ℎ=\r𝑊\r0\r𝑥+Δ𝑊𝑥=\r𝑊\r0\r𝑥+\r𝛼\r𝑟\r𝐵𝐴𝑥",
+      "functions": 7
+    },
+    {
+      "number": 7,
+      "text": "\r𝑃\r𝑘\r=\r\rTP\r𝑘\r\r\rTP\r𝑘\r+\rFP\r𝑘\r\r, \r𝑅\r𝑘\r=\r\rTP\r𝑘\r\r\rTP\r𝑘\r+\rFN\r𝑘\r\r, \rF1\r𝑘\r=\r2\r𝑃\r𝑘\r\r𝑅\r𝑘\r\r\r𝑃\r𝑘\r+\r𝑅\r𝑘\r\r",
+      "functions": 11
+    },
+    {
+      "number": 8,
+      "text": "Macro-F1=\r1\r𝐾\r\r𝑘\r​\rF1\r𝑘\r\r",
+      "functions": 4
+    },
+    {
+      "number": 9,
+      "text": "𝐹=\r\r𝑖\r​\r𝑛\r𝑖\r\r(\r\r𝑦\r\r𝑖\r−\r𝑦\r\r)\r2\r/(𝑔−1)\r\r𝑖\r​\r𝑗\r​(\r\r\r𝑦\r𝑖𝑗\r−\r\r𝑦\r\r𝑖\r\r)\r2\r/(𝑁−𝑔)\r",
+      "functions": 2
+    },
+    {
+      "number": 10,
+      "text": "\r𝜒\r2\r=\r(|𝑏−𝑐|−1\r)\r2\r\r𝑏+𝑐\r",
+      "functions": 3
+    },
+    {
+      "number": 11,
+      "text": "\r\r𝑝\r\r(𝑖)\r=\rmax\r𝑗≤𝑖\r\rmin\r\r1,\r𝑚−𝑗+1\r\r𝑝\r(𝑗)\r\r\r",
+      "functions": 4
+    },
+    {
+      "number": 12,
+      "text": "ECE=\r𝑚\r​\r|\r𝐵\r𝑚\r|\r𝑛\r\r\racc\r\r𝐵\r𝑚\r\r−conf\r\r𝐵\r𝑚\r\r\r",
+      "functions": 3
+    },
+    {
+      "number": 13,
+      "text": "\r𝑝\r𝑘\r=\rexp(\r𝑧\r𝑘\r/𝑇)\r\r𝑗\r​exp\r(\r𝑧\r𝑗\r/𝑇)\r",
+      "functions": 3
+    },
+    {
+      "number": 14,
+      "text": "\r𝑞\r=𝑠 的第 \r\r𝑛+1\r\r1−𝛼\r\r 个次序统计量",
+      "functions": 5
+    },
+    {
+      "number": 15,
+      "text": "𝑃\r𝑦∈𝐶\r𝑥\r\r≥1−𝛼",
+      "functions": 3
+    },
+    {
+      "number": 16,
+      "text": "𝜅=\r\r𝑝\r𝑜\r−\r𝑝\r𝑒\r\r1−\r𝑝\r𝑒\r\r",
+      "functions": 2
+    },
+    {
+      "number": 17,
+      "text": "𝑞=\r1+\r6\r𝑝\r𝑜\r−2\r\r3\r",
+      "functions": 2
+    }
+  ]
+}

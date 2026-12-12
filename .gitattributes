@@ -3,3 +3,15 @@
 *.png binary
 *.pdf binary
 *.docx binary
+
+# Preserve exact bytes for newly hashed Windows outputs, including CSV CRLF.
+outputs/predictions/*_hp.csv -text
+outputs/predictions/*_e2.csv -text
+outputs/predictions/bert-base-chinese_n*.csv -text
+outputs/predictions/Qwen3-1.7B_lora*.csv -text
+outputs/predictions/Qwen3-4B_lora*.csv -text
+outputs/metrics/*_hp.json -text
+outputs/metrics/*_e2.json -text
+outputs/metrics/bert-base-chinese_n*.json -text
+outputs/metrics/Qwen3-1.7B_lora*.json -text
+outputs/metrics/Qwen3-4B_lora*.json -text

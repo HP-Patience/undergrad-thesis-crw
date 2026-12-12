@@ -1,0 +1,28 @@
+{
+  "command": [
+    "python",
+    "-u",
+    "-m",
+    "src.llm.run_llm",
+    "--model",
+    "models/Qwen3-8B",
+    "--mode",
+    "zeroshot",
+    "--tag",
+    "_hp"
+  ],
+  "source": "275df0f91aa49840ec5062f1d6761ba22c2332d8",
+  "start": 1797073922.568832,
+  "log": "logs/extension/Qwen3-8B_zeroshot_hp-1797073922529824500.log",
+  "exit": 0,
+  "finish": 1797074004.234861,
+  "sha256": {
+    "outputs/predictions/Qwen3-8B_zeroshot_hp.csv": "81e502a533ae7c208ac7f5b56b51c6639c95504585d1c49f444cb197390a5c0a",
+    "outputs/metrics/Qwen3-8B_zeroshot_hp.json": "181d3a09c67cdc558cc76cea1c2a87b9ef54514843ffe1c2aaee68fcf2adec75",
+    "logs/extension/Qwen3-8B_zeroshot_hp-1797073922529824500.log": "d7bcf5e203f4f87e79e13ff2000e564c554cfdee073315169711c4f156da097d"
+  },
+  "summary": [
+    "base_parameters 8190735360",
+    "{\"model\": \"Qwen3-8B_zeroshot_hp\", \"accuracy\": 0.6713, \"macro_f1\": 0.6441, \"per_class_f1\": {\"消极\": 0.7005, \"中性\": 0.4743, \"积极\": 0.7576}, \"seconds\": 69.6}"
+  ]
+}

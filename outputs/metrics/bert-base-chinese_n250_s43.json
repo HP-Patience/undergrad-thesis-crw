@@ -1,0 +1,38 @@
+{
+  "model": "bert-base-chinese_n250_s43",
+  "accuracy": 0.5476,
+  "macro_f1": 0.3844,
+  "weighted_f1": 0.4509,
+  "per_class_f1": {
+    "消极": 0.4712,
+    "中性": 0.0,
+    "积极": 0.682
+  },
+  "confusion_matrix": [
+    [
+      180,
+      1,
+      280
+    ],
+    [
+      67,
+      0,
+      371
+    ],
+    [
+      56,
+      0,
+      758
+    ]
+  ],
+  "train_size": 250,
+  "base_model": "google-bert/bert-base-chinese",
+  "seed": 43,
+  "lr": 2e-05,
+  "batch_size": 32,
+  "best_val_macro_f1": 0.4037,
+  "epochs_run": 5,
+  "train_seconds": 6.1,
+  "probability_storage": "unrounded_float_roundtrip_17g",
+  "probability_input_dtype": "float32"
+}

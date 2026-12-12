@@ -1,26 +1,14 @@
 # 摘要
 
-金融社交媒体上的投资者评论蕴含丰富的情绪信息，准确识别其情感倾向是金融舆情监测和投资者情绪研究的基础。大语言模型在文本理解上表现突出，LoRA 等参数高效微调方法使其能够在单张消费级显卡上完成微调，但其在中文金融情感分类上相对传统方法的优势是否可靠、给出的置信度能否被信任，需要在明确数据质量与评估口径后加以判断。
+本文以 FinFE 中文金融评论为对象，比较传统分类器、预训练编码器与三种大语言模型。原评估文件约 54% 的记录与训练文件重叠。去重并处理冲突后，在固定划分上，三种 LoRA 模型的三种子平均宏 F1 为 0.798～0.807，RoBERTa 为 0.778。训练重复的事后比较显著，但种子 42 的配对检验经多重校正后未证实对 RoBERTa 的优势。Qwen3 零样本准确率为 67.1%，平均置信度为 96.4%。高精度重推后，测试集内交叉拟合使其负对数似然从 2.857 降至 0.796。单次消融和内部校准结果不能保证跨来源表现。
 
-本文以中文金融社交媒体情感三分类数据集 FinFE 为对象，在单张 RTX 3090 显卡上比较了 TF-IDF 配合逻辑回归和支持向量机、BERT 与 RoBERTa-wwm-ext 微调，以及 Qwen3-8B、Qwen2.5-7B-Instruct、GLM-4-9B 三个开源大模型的零样本、少样本提示与 LoRA 微调，并从统计推断、置信度可靠性和数据质量三个角度进行分析。
-
-研究发现：（1）原始评估文件中约 54% 的记录与原始训练文件存在规范化文本重叠；本文区分训练与验证曝光，清洗后得到集合间没有完全重复文本的数据划分，并在共同未曝光样本上比较清洗策略。（2）LoRA 微调的大模型宏平均 F1 为 0.798～0.807，高于 RoBERTa 的 0.778 和 TF-IDF 的 0.70；零样本和少样本提示不及有监督微调。（3）在固定数据划分的三个训练种子中，大模型 F1 点估计均更高，多种子方差分析的事后比较显著；但种子 42 的 McNemar 检验和配对 Bootstrap 经多重比较调整后，未检出大模型相对 RoBERTa 的显著优势。（4）Qwen3 零样本平均置信度为 96.4%，准确率为 67.1%；LoRA 模型经测试分布内五折温度交叉拟合后，期望校准误差为 0.013～0.030，只回答高置信度的一半样本时准确率约为 96%。标准保形预测的整体覆盖率约为 90%，约 77%～78% 的集合为单元素，但该子集准确率为 88.7%～89.3%，不具有单独的 90% 正确率保证。（5）重复记录的配对一致率为 82.9%，82% 的冲突涉及中性类；由于缺少独立复标证据，不将噪声模型推算值解释为实测准确率上限。种子 42 的错误分析中，Qwen3 LoRA 的 307 条错误有 250 条涉及中性类；固定抽样案例用于说明边界，不作因果归因。此外，单次 4 比特 QLoRA 实验在框架记录的峰值分配显存 11.2 GB 下取得了与 16 位 LoRA 接近的效果。
-
-本文的结果表明，在评估大模型时应同时关注数据质量、统计显著性和置信度的可靠性，可为金融机构开展舆情监测时的模型选型与人机协作提供参考。
-
-**关键词：** 大语言模型；LoRA 微调；金融情感分析；统计检验；置信度校准
+**关键词：** 金融情感分析；LoRA；配对检验；置信度校准
 
 # Abstract
 
-Investor comments on financial social media contain rich sentiment information, and identifying their sentiment accurately is fundamental to financial public-opinion monitoring and investor-sentiment research. Large language models (LLMs) excel at text understanding, and parameter-efficient fine-tuning methods such as LoRA make it possible to fine-tune them on a single consumer GPU. However, whether their advantage over traditional methods in Chinese financial sentiment classification is reliable, and whether their confidence scores can be trusted, requires evaluation under explicit data-quality and statistical assumptions.
+This study compares traditional classifiers, pretrained encoders and three large language models on Chinese financial comments from FinFE. About 54% of the original evaluation records overlapped with the training file after text normalization. After removing duplicates and handling conflicting labels, the three LoRA models averaged 0.798–0.807 macro-F1 across three seeds on a fixed split, compared with 0.778 for RoBERTa. Post hoc comparisons across training runs were significant, but paired tests on seed 42 did not establish an advantage over RoBERTa after correction for multiple comparisons. Zero-shot Qwen3 achieved 67.1% accuracy with 96.4% mean confidence. Using probabilities saved at higher precision in a new inference run, cross-fitted temperature scaling reduced negative log likelihood from 2.857 to 0.796. These calibration estimates and single-run ablations are internal assessments and do not establish performance on other sources.
 
-Using FinFE, a three-class Chinese financial social-media sentiment dataset, this thesis compares TF-IDF with logistic regression and support vector machines, fine-tuned BERT and RoBERTa-wwm-ext, and zero-shot prompting, few-shot prompting and LoRA fine-tuning of three open-source LLMs (Qwen3-8B, Qwen2.5-7B-Instruct and GLM-4-9B) on a single RTX 3090 GPU. The results are analysed from three perspectives: statistical inference, confidence reliability and data quality.
-
-The main findings are as follows. (1) About 54% of the original evaluation records share normalized text with the original training file. Training exposure is distinguished from validation exposure; cleaning removes exact cross-split duplicates, and cleaning strategies are compared on shared unexposed examples. (2) LoRA-tuned LLMs achieve a macro-F1 of 0.798–0.807, compared with 0.778 for RoBERTa and about 0.70 for TF-IDF. Zero-shot and few-shot prompting perform worse than supervised fine-tuning. (3) The LLMs have higher F1 point estimates across the three training seeds on the fixed data split, with significant post-hoc comparisons in the multi-seed analysis. However, for seed 42, McNemar tests and paired bootstrap intervals do not establish a significant advantage over RoBERTa after multiplicity adjustment. (4) Zero-shot Qwen3 has a mean confidence of 96.4% but an accuracy of 67.1%. Five-fold temperature cross-fitting within the test distribution gives LoRA models an expected calibration error of 0.013–0.030; accuracy is about 96% when answering only the most confident half of the examples. Standard conformal prediction achieves about 90% overall set coverage, with 77%–78% singleton sets. Accuracy within the singleton subset is 88.7%–89.3%, not a separately guaranteed 90%. (5) Duplicate-record pairs agree on 82.9% of labels, and 82% of conflicts involve the neutral class. Without evidence of independent reannotation, a noise-model calculation is not interpreted as an empirical accuracy ceiling. For seed 42, 250 of Qwen3 LoRA’s 307 errors involve the neutral class; deterministically sampled cases illustrate boundaries without causal attribution. In one run, 4-bit QLoRA performs comparably to 16-bit LoRA, with 11.2 GB of peak framework-allocated GPU memory.
-
-These results suggest that evaluations of LLMs should jointly consider data quality, statistical significance and confidence reliability, and they provide a reference for model selection and human–machine collaboration in financial public-opinion monitoring.
-
-**Keywords:** large language models; LoRA fine-tuning; financial sentiment analysis; statistical testing; confidence calibration
+**Keywords:** financial sentiment; LoRA; paired tests; calibration
 
 # 第1章 绪论
 
@@ -135,7 +123,7 @@ TF-IDF 将字符片段转换为稀疏向量。本文实现使用次线性词频�
 
 ### 2.2.3 支持向量机
 
-线性支持向量机（SVM）的思想是在特征空间中寻找一个超平面，使两类样本之间的间隔最大。其优化目标为：
+线性支持向量机（SVM）的思想是在特征空间中寻找一个超平面，使两类样本之间的间隔最大。下式给出标准合页损失形式；本实验的 LinearSVC 使用平方合页损失，即对式中每项 max 的结果取平方：
 
 　　min (1/2)‖w‖² + C Σ_i max(0, 1 − y_i(w·x_i + b))　　（2-3）
 
@@ -344,6 +332,8 @@ q 仅在上述独立、同质、对称噪声假设下有意义。缺少独立复
 
 对“数据集 × 类别”列联表做卡方检验，得到 χ² = 41.09，自由度为 4，p = 2.6×10⁻⁸，说明测试集的类别比例与训练集存在显著差异：测试集中积极类占比较低，消极类和中性类占比较高。该差异与去重、冲突删除及重新划分后的样本构成有关，不能单独归因于去除泄露。由于类别分布不均衡，且训练集与测试集分布不完全一致，本文以宏平均 F1 值（Macro-F1）作为主要评价指标，准确率作为辅助指标。依据跨文件标签一致性删除评估记录会改变评估对象，可能排除更难或更有歧义的样本；因此后续结论限于该清洗规则下的数据，不能视为对原始评论总体的无偏估计。本文也未系统排除近重复和预训练数据污染。
 
+与仅去除首尾空白相比，NFKC 改写了训练和评估文件中的 11164 和 1416 条记录。两文件各自的不同文本数仍为 11646 和 1950。最终三个集合的两两交集均为空；此检查不排除近义改写。
+
 ## 3.3 描述性统计分析
 
 ### 3.3.1 文本长度
@@ -415,7 +405,7 @@ FinFE 文本整体很短，各类别的长度统计见表 3-3。积极类评论�
 
 ### 3.5.3 LoRA 微调
 
-本文采用第 2 章式（2-6）的 LoRA 结构。本文在注意力层的 q、k、v、o 投影和前馈层的 gate、up、down 投影上都加入 LoRA 模块，主实验取 r = 16、α = 32、dropout = 0.05。以 Qwen3-8B 为例，可训练参数为 4365 万，仅占总参数量（82.3 亿）的 0.53%。
+本文采用第 2 章式（2-6）的 LoRA 结构。本文在 Qwen 的注意力层的 q、k、v、o 投影和前馈层的 gate、up、down 投影上都加入 LoRA 模块，主实验取 r = 16、α = 32、dropout = 0.05。以 Qwen3-8B 为例，可训练参数为 4365 万，仅占含适配器总参数量（82.3 亿）的 0.53%。GLM 将 gate 和 up 合并为 gate_up_proj，未命中分开的模块名，实际只适配五类投影，共 27443200 个参数。跨系列差异还包含适配范围的影响。
 
 训练时在答案的第一个位置上，对正确标签词首 token 计算全词表交叉熵，而不是对完整标签词序列逐 token 计算损失。推理时再将三个标签首 token 的 logits 归一化为三分类概率，两者共享标签映射，但训练损失的分母是全词表。优化器为 AdamW，学习率 1×10⁻⁴，有效批大小 16，训练 2 轮，前 5% 步数线性预热后线性衰减，梯度裁剪阈值 1.0，采用 bf16 混合精度和梯度检查点以节省显存。每轮结束后在验证集上计算 Macro-F1，保留最优一轮的 LoRA 权重用于测试。
 
@@ -436,7 +426,7 @@ FinFE 文本整体很短，各类别的长度统计见表 3-3。积极类评论�
 | SVM 概率 | 训练数据内 5 折 sigmoid 校准；外部验证集选择 C | 实现 I |
 | BERT / RoBERTa | 学习率 2×10⁻⁵；批大小 32；长度上限 96；AdamW 权重衰减 0.01 | 记录 R、实现 I |
 | BERT / RoBERTa 选择 | 最多 5 轮；预热 10%；验证 F1 连续 2 轮不提升停止；保留验证最优权重 | 实现 I；实际轮数见注 |
-| LoRA 主配置 | r=16，α=32，dropout=0.05；q/k/v/o 与 gate/up/down 七类投影 | 记录 R、实现 I |
+| LoRA 主配置 | r=16，α=32，dropout=0.05；q/k/v/o 与 gate/up/down 七类投影（GLM 仅 q/k/v/o、down） | 记录 R、实现 I |
 | LoRA 优化与选择 | 学习率 1×10⁻⁴；有效批大小 16；训练 2 轮；AdamW 权重衰减 0；预热 5%；验证最优轮 | 记录 R、实现 I |
 | LLM 输入与损失 | 按模型对话模板、左侧填充；当前代码不主动截断；答案首位置全词表交叉熵；推理在三个标签 token 间归一化 | 实现 I |
 | 重复与单次实验 | BERT、RoBERTa、三个 LoRA：42 / 43 / 44；提示与配置消融另按单次口径报告 | 记录 R |
@@ -529,7 +519,7 @@ FinFE 文本整体很短，各类别的长度统计见表 3-3。积极类评论�
 
 第一，LoRA 微调后的三个大模型取得了最好的效果，Macro-F1 在 0.798～0.807 之间，准确率在 81.8%～82.6% 之间。其中 Qwen2.5-7B 的平均 Macro-F1 最高（0.807），但三个大模型之间的差距不超过 0.01。
 
-第二，不经微调的大模型表现较差。三个模型零样本的 Macro-F1 只有 0.644～0.666，甚至低于最简单的 TF-IDF + 逻辑回归（0.702）。这与 DISC-FinLLM[33] 等研究报告的通用大模型在 FinFE 上准确率约为 60%～69% 的结论一致，与通用提示难以直接匹配本任务标签分布的解释相容，但并不能单凭分数定位为模型缺少某类知识。
+第二，不经微调的大模型表现较差。三个模型零样本的 Macro-F1 只有 0.644～0.666，甚至低于最简单的 TF-IDF + 逻辑回归（0.702）。DISC-FinLLM[33] 研究了金融领域多专家微调。各研究的评估划分与提示并不统一，本文不直接比较跨论文分数。
 
 第三，提供示例的作用有限且不稳定。每类给出 3 个示例时，Qwen3-8B 的 Macro-F1 从 0.644 提高到 0.696，Qwen2.5-7B 从 0.666 提高到 0.690，而 GLM-4-9B 反而从 0.661 下降到 0.627。每类只给 1 个示例时，GLM-4-9B 同样下降（0.630），Qwen2.5-7B 基本不变（0.666）。在当前固定提示和示例抽样下，少样本收益因模型而异；没有重复抽取示例，不能将这一结果外推为提示方法普遍不可靠。
 
@@ -648,7 +638,9 @@ Levene 检验未检出方差差异（p = 0.896），但每组仅 3 次，不能�
 
 第三，在当前测试分布内，五折温度交叉拟合降低了 ECE。各模型的 ECE 降到 0.013～0.030，其中 Qwen3-8B LoRA 从 0.061 降到 0.013，是本表 ECE 最低者。对单个样本，正温度不改变其类别 logits 的大小顺序，因此不改变预测类别、准确率和 Macro-F1；这并不意味着跨样本的置信度排序一定不变。本文的选择性预测仍使用原始概率排序，没有把校准后的结果与其混用。
 
-需要特别说明，Qwen3 零样本的 1713 条预测中有 91 条真实类别概率在历史 CSV 中为零。仅将截断下限从 1e-12 改为 1e-8 或 1e-6，NLL 就由 3.3301 变为 2.8408 或 2.5962，平均温度由 9.8543 变为 7.5518 或 6.5507。上述变化是数值敏感性，不是不同模型效果；任何一个截断下限都不能恢复原始 logits。本轮未重新推理，因此保留原表并明确其约定，后续应保存高精度概率或 logits 后再核验零样本 NLL、温度及极端分数并列。Qwen3 LoRA 本次没有零概率，在这些下限下指标不变；不能把零样本敏感性泛化到全部模型。完整结果见 outputs/analysis/probability_precision.csv。
+需要特别说明，Qwen3 零样本的 1713 条预测中有 91 条真实类别概率在历史 CSV 中为零。仅将截断下限从 1e-12 改为 1e-8 或 1e-6，NLL 就由 3.3301 变为 2.8408 或 2.5962，平均温度由 9.8543 变为 7.5518 或 6.5507。上述变化是数值敏感性，不是不同模型效果；任何一个截断下限都不能恢复原始 logits。原表保留历史口径，重推结果另列。Qwen3 LoRA 本次没有零概率，在这些下限下指标不变；不能把零样本敏感性泛化到全部模型。完整结果见 outputs/analysis/probability_precision.csv。
+
+**零样本高精度复核。** 固定权重和提示，保存三类 float32 概率，三套模型各 1713 条预测类别均与历史一致。按 Qwen3、Qwen2.5、GLM 的顺序，不截断时 NLL 分别为 2.8567、2.2245、1.2379；同一分层五折中，在其余四折拟合的平均温度为 7.6773、6.0136、3.0853，折外 NLL 为 0.7963、0.7182、0.7834，折外 ECE 为 0.0361、0.0312、0.0248。新结果说明尾部精度对损失有影响。各折仍来自同一测试集，不能据此把温度移用于其他来源。
 
 ## 4.4 选择性预测
 
@@ -670,6 +662,8 @@ Levene 检验未检出方差差异（p = 0.896），但每组仅 3 次，不能�
 三个 LoRA 大模型的 AURC 约为 0.060，明显低于 RoBERTa（0.074）和 TF-IDF（0.114）。E-AURC 的排序与之相同，说明大模型的优势不仅来自更高的整体准确率，也来自置信度对对错更好的区分能力。换言之，大模型虽然整体上过度自信，但它“更有把握”的样本确实更可能判断正确。
 
 从应用角度看，若只让 Qwen2.5-7B LoRA 回答置信度最高的 50% 评论，准确率可达 96.1%；覆盖 80% 时准确率仍有 88.8%。这为部分自动化提供了数据内参考；实际阈值仍须在独立校准集确定，再在新样本上验证，本文未验证部署错误率或实际人工成本。
+
+若按原始最大概率不低于 0.90 自动处理，其余转人工，种子 42 下 Qwen3、Qwen2.5、GLM 的 LoRA 模型分别接受 1113、941、1180 条，接受子集准确率分别为 92.36%、95.32%、91.44%。同一门槛对应不同工作量，该规则只作内部试算。
 
 ## 4.5 消融实验
 
@@ -694,11 +688,13 @@ Levene 检验未检出方差差异（p = 0.896），但每组仅 3 次，不能�
 
 ![图 4-4 Qwen3-8B LoRA 消融实验](outputs/analysis/editorial-20261013/fig_ablation.png)
 
-**训练样本量。** 只用 500 条样本微调，Macro-F1 就从零样本的 0.644 提高到 0.766，接近用全部 8802 条数据训练的 RoBERTa（0.778）。此后继续增加数据，效果提升逐渐放缓：从 500 条增加到 8802 条，数据量增加约 17 倍，Macro-F1 只提高 3.4 个百分点。这说明大模型只需少量标注数据就能适应任务，在标注成本较高的金融场景中有实际意义。
+**训练样本量。** 只用 500 条样本微调，Macro-F1 就从零样本的 0.644 提高到 0.766，接近用全部 8802 条数据训练的 RoBERTa（0.778）。此后继续增加数据，效果提升逐渐放缓：从 500 条增加到 8802 条，数据量增加约 17 倍，Macro-F1 只提高 3.4 个百分点。这组探索性结果混合了样本量、抽样和训练轮数差异。补充设计将 Qwen3 统一为两轮，与 BERT 按种子共享子样本，不能从上述单次结果推定临界规模。
 
 **LoRA 秩。** 秩从 4 增加到 32，可训练参数增加 8 倍，Macro-F1 却在 0.798～0.809 之间小幅波动，没有随参数增加而提高。考虑到同一模型不同种子之间的标准差约为 0.002～0.007，且每个秩只运行了一次，当前只能描述各秩的单次结果接近；缺少各秩多次重复和等效性检验，不能据此证明各秩等效或任务只需要某个固定更新量。
 
 **量化精度。** 4-bit 量化将训练峰值显存从 18.3 GB 降到 11.2 GB，降幅约 39%，而 Macro-F1 没有下降（0.807 对 0.800），代价是训练时间从 38 分钟增加到 44 分钟。这里的显存指标来自框架的峰值已分配内存，不等于整卡实际占用；因此该结果提示较低资源配置的可行性，但不能保证任意 12 GB 显卡及软件环境均可运行，也不能由一次实验证明两种精度等效。
+
+**配对重复的阶段结果。** 每个种子内，BERT 和 Qwen3 LoRA 使用相同的无放回训练子样本，验证集不变。按 100、250 条的顺序，三个种子的宏 F1 均值与样本标准差分别为：BERT 0.3073 ± 0.0345、0.3656 ± 0.1189，Qwen3 为 0.6830 ± 0.0133、0.7110 ± 0.0035。小样本 BERT 的离散程度较大；各规模共享验证与测试记录，不能把不同规模的得分视为独立重复。各单次结果见附录所列运行记录。
 
 ## 4.6 评估曝光与清洗策略比较
 
@@ -862,6 +858,8 @@ Qwen3 的中性召回率为 273/438=62.3%，高于 RoBERTa 的 252/438=57.5%，�
 
 以上案例按误分类方向分层，不能代表全部错误的语言类型分布，更不能计算“反讽导致多少错误”。它们与混淆矩阵共同支持的较弱结论是：中性边界、混合态度及上下文不足值得优先复核；不能由个案推出模型知识不足或标注噪声是主要原因。
 
+**词面特征的探索性检验。** 对上述 307 条错误，按否定词优先、交易术语次之、其余兜底的互斥规则，分别得到 109、19、179 条。将词面分组与观测标签交叉，最小期望数为 4.08；按固定边际置换标签 50000 次，Pearson χ² 为 10.433，置换 p 为 0.0310，Cramér V 为 0.130。词表为事后制定，样本只包含错误，不能据此认定否定或术语导致误判。反讽、否定、专业术语、中性模糊和其他五类语义判断仍需独立人工编码。
+
 ## 4.10 本章小结
 
 围绕 RQ1，LoRA 模型在本划分的三个种子中取得较高点估计，但单次配对检验经多重比较调整后不足以确证相对 RoBERTa 的稳定优势。数据曝光和清洗分析进一步说明，比较分数之前必须统一样本和处理口径。
@@ -897,7 +895,7 @@ Qwen3 的中性召回率为 273/438=62.3%，高于 RoBERTa 的 252/438=57.5%，�
 
 （2）**随机种子数量较少。** 受计算资源限制，每个模型只进行了 3 次独立训练，方差分析的自由度较小，对训练随机性的估计不够精确。
 
-（3）**研究计划有所调整。** 开题时计划比较同一系列不同规模的模型（Qwen3-1.7B、4B、8B），并在 7 个样本量上各重复 3 次绘制学习曲线。实际实验中，模型比较改为三个不同系列、规模相近（7B～9B）的模型，样本量实验也只在少数几个规模上各进行了一次，因此未能系统分析模型规模的影响，学习曲线也较为粗略。
+（3）**样本效率与模型规模。** 七档设计中的 100 和 250 条已完成两模型三种子对照。这两个规模不能识别优势消失的临界点。三个不同系列的主实验不能用来判断同系列扩大参数量的作用。
 
 （4）**无法从重复记录识别真实标注噪声率。** q 的推算依赖给定真实类别后独立、同质和均匀错标等假设，但原始文件不提供标注者身份或金标准；重复文本也非随机样本，且清洗后测试集剔除了部分冲突记录。因此该推算仅是情景分析。
 
@@ -905,17 +903,17 @@ Qwen3 的中性召回率为 273/438=62.3%，高于 RoBERTa 的 252/438=57.5%，�
 
 （6）**错误分析尚非系统人工归因。** 本文已补充三类代表模型的混淆矩阵、类指标和固定抽样的真实案例，但未进行盲法多人编码或独立复标；因此不能估计反讽、否定、术语等错误类型的总体占比，也不能确定错误的因果来源。
 
-（7）**概率精度和独立评估受限。** 历史预测概率只保留六位小数，丢失的尾部精度无法通过更换截断下限恢复。当前温度缩放采用测试分布内交叉拟合，保形预测也反复划分同一批样本；两者都不等同于独立外部部署验证。后续应保留高精度概率或 logits，并使用独立校准与最终评估数据。
+（7）**概率精度和独立评估受限。** 历史预测概率只保留六位小数，丢失的尾部精度无法通过更换截断下限恢复。当前温度缩放采用测试分布内交叉拟合，保形预测也反复划分同一批样本；两者都不等同于独立外部部署验证。三模型零样本已按高精度重推，旧 LoRA 概率仍有精度限制。
 
 ## 5.3 补充验证的优先级与触发条件
 
-**维持当前限定结论时，不以新增训练作为完成论文的前提。** 本文已经具备统一数据划分、五个模型的三种子训练、逐样本配对比较和可靠性分析。现有结果可以支持当前数据内的描述与条件性比较；继续增加同一测试集上的模型数量，不能补上外部效度缺口。单次消融应继续明确标为探索性，不追求通过追加种子“做出显著性”。
+**训练与评估分开验证。** 七档重复训练、同系列规模比较及人工误差编码分别检验样本效率、资源开销与错误类型。外部效度仍需独立测试。
 
 **若要声称对新数据稳定占优或可以部署，则需要独立测试。** 应先冻结模型、提示、清洗和阈值选择规则，再取得不参与开发的带标签文本，优先考虑不同时间或来源的同任务样本；独立校准数据与最终评估数据分开，报告类别构成、近重复检查、效应区间及人工标注过程。在反复查看过的 1713 条样本中再随机切一块，不是新的独立外部测试。样本量应依据预先设定的最小有意义效应和功效/区间精度要求确定，而不是任意指定一个整数。
 
-**追加重复是有条件的次优先事项。** 若结论将依赖秩、量化或样本量配置之间的小差别，应对相关配置作相同种子集合下的重复，并预先确定比较家族；若要声称两种配置等效，还须预设等效界值和相应检验。当前仅说明低资源可行性，不必须把每个消融点扩展为大规模重复。更多训练种子也不能替代独立测试数据。
+**比较口径。** 对秩和量化的单次探索不作等效性推断。七档样本量比较使用相同的种子集合，并对多档比较同时控制区间误差。
 
-**高精度推理和独立复标服务于不同问题。** 若要精确比较零样本 NLL、温度或极端概率，应在固定权重下重新保存高精度概率或 logits；这属于新推理而非重新训练。若要判断中性错误主要来自标签问题，则需对预定样本开展不向标注者展示模型结果的独立复标。本文本次仅重用已有预测进行分析，未执行上述新增实验。
+**高精度推理与复标。** 三套零样本模型重推后类别均未改变，Qwen3 未截断 NLL 为 2.8567。提高存储精度不能解决标签分歧；判断中性错误的来源仍需独立复标。
 
 ## 5.4 研究展望
 
@@ -993,8 +991,24 @@ Qwen3 的中性召回率为 273/438=62.3%，高于 RoBERTa 的 252/438=57.5%，�
 
 [30] Chow C K. On optimum recognition error and reject tradeoff[J]. IEEE Transactions on Information Theory, 1970, 16(1): 41-46.
 
-[31] Vovk V, Gammerman A, Shafer G. Algorithmic learning in a random world[M]. New York: Springer, 2005.
+[31] Vovk V, Gammerman A, Shafer G. Algorithmic learning in a random world[M]. New York: Springer, 2005. DOI:10.1007/b106715.
 
-[32] Angelopoulos A N, Bates S. Conformal prediction: A gentle introduction[J]. Foundations and Trends in Machine Learning, 2023, 16(4): 494-591.
+[32] Angelopoulos A N, Bates S. Conformal prediction: A gentle introduction[J]. Foundations and Trends in Machine Learning, 2023, 16(4): 494-591. DOI:10.1561/2200000101.
 
-[33] Chen W, Wang Q, Long Z, et al. DISC-FinLLM: A Chinese financial large language model based on multiple experts fine-tuning[J]. arXiv preprint arXiv:2310.15205, 2023.
+[33] Chen W, Wang Q, Long Z, et al. DISC-FinLLM: A Chinese financial large language model based on multiple experts fine-tuning[EB/OL]. arXiv:2310.15205, 2023.
+
+# 致谢
+
+感谢钱乐旦老师对本课题的指导，感谢温州大学数理学院的老师们在应用统计学课程中的教导。感谢 FinFE 数据集的整理者和开源模型、统计软件的维护者，使本文能够在同一批评论上比较不同方法并复核逐条预测。
+
+# 附录1 复现资产清单
+
+主实验代码快照为 51063b2f718a19e688f0f80c244a5f35e77c2725，补充训练入口版本为 275df0f91aa49840ec5062f1d6761ba22c2332d8。依赖见 requirements-lock.txt 和 environment.yml。文稿处理依赖另见 requirements-runtime-lock.txt。
+
+FinFE 上游版本 03dc5aab。测试文件 SHA-256 为 663d7a689e582346cba373da221d53bd4e0212d062576629f1691f09948dc39f。训练、验证、原始文件及基座权重逐文件 SHA-256 见 configs/assets-sha256.txt。Qwen3、Qwen2.5、GLM 权重提交前缀分别为 7c9709d2、077a6aff、264d65dc，完整版本见 docs/reproducibility.md。
+
+运行 python -m src.analysis.stats 可复算历史统计。补充训练运行 python scripts/run_extension.py，子样本按种子 42、43、44 无放回抽取，Qwen3 使用秩 16、学习率 0.0001、批量 16、两轮训练；BERT 使用学习率 0.00002、批量 32、最多五轮，按验证分数选取权重。输入测试行序从零起算。
+
+逐条预测和指标按运行名分别存入 outputs/predictions/*.csv 与 outputs/metrics/*.json。命令、日志摘要、校验值及高精度复核见 outputs/analysis/extension/。新增日志在 logs/extension/，适配器在 outputs/checkpoints/。历史日志另存于加密备份 undergrad-thesis-crw-core-20261013.7z，原有微调未保存适配器。
+
+本轮使用生成式人工智能辅助编写分析代码、核对数值与修订文稿。自动词面分析仅作探索，不能代替独立人工编码。
