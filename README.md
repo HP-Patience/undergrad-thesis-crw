@@ -4,7 +4,7 @@
 
 远程仓库：[HP-Patience/undergrad-thesis-crw](https://github.com/HP-Patience/undergrad-thesis-crw)（公开）。
 
-2026-12-12 补充核验：三模型各 1713 条零样本类别均未改变；Qwen3 未截断 NLL 2.8567，折外 0.7963。详见 `outputs/analysis/extension/precision.json`。七档配对训练进度以 NEXT_TASKS.md 和逐次记录为准。
+2026-12-12 补充核验：三模型各 1713 条零样本类别均未改变；Qwen3 未截断 NLL 2.8567，折外 0.7963。详见 `outputs/analysis/extension/precision.json`。七档 42 组已完成，训练种子检验与测试行区间分别报告，未识别唯一临界点。
 论文与实验快照见 [Releases](https://github.com/Celyn-number3/undergrad-thesis-crw/releases)；环境、模型、数据、Release 和备份说明见 [复现与资产说明](docs/reproducibility.md)。
 
 ## Agent 工作入口
@@ -21,10 +21,9 @@
 
 | 编号 | 研究问题 |
 | --- | --- |
-| RQ1 | 大模型相比传统方法是否更优？差异是否统计显著？ |
-| RQ2 | 在固定数据划分下，模型差异能否经受训练重复和多重比较检验？ |
-| RQ3 | 训练样本量、LoRA 秩和量化配置的单次探索结果如何？ |
-| RQ4 | 大模型预测置信度是否可靠？拒绝低置信度样本能否提高准确率？ |
+| RQ1 | 性能差异如何受训练随机性、测试行抽样和多重比较影响？ |
+| RQ2 | 校准、选择性预测和保形集合各支持什么决策？ |
+| RQ3 | 模型在哪里失效，样本效率与计算成本的结论可外推到哪里？ |
 
 ## 数据
 
@@ -34,7 +33,7 @@
 ## 方法
 
 - 模型：TF-IDF + 逻辑回归 / SVM、BERT、RoBERTa-wwm-ext；Qwen3-8B、Qwen2.5-7B、GLM-4-9B 的零/少样本及 LoRA 微调；Qwen3 QLoRA 消融
-- 统计评估：3 个训练种子、单因素 ANOVA / Welch / Tukey、McNemar + Holm、50000 次配对 Bootstrap + 十对比较的 Bonferroni 区间；未实施原计划的模型规模比较和学习曲线幂律拟合
+- 统计评估：3 个训练种子、单因素 ANOVA / Welch / Tukey、McNemar + Holm、50000 次配对 Bootstrap + 十对比较的 Bonferroni 区间；同系列 Qwen3-1.7B/4B/8B 仅完成单次 QLoRA 资源消融；学习曲线已按七档三种子补做，幂律拟合仅作描述性
 - 可靠性：ECE、Brier、测试分布内温度交叉拟合、选择性预测、保形预测与单元素子集准确率；三套零样本另做 float32 概率重推、五折交叉拟合和截断敏感性分析
 
 ## 实验环境
@@ -84,9 +83,9 @@
 - [x] 论文初稿：摘要、第 1–5 章、参考文献（`docs/thesis-draft.docx`，由 `scripts/build_draft.py` 合并生成）
 - [x] 第一轮方法审查与修订：代码、正文、摘要、结论及 Word 同步；见 `docs/mcp-methodology-revision-round1.md`
 - [x] 数字检索初筛（`scripts/check_numbers.py`）；仅检查数值能否找到，不替代逐表和论断核验
-- [ ] 取得高精度零样本概率或 logits 后复核 NLL 和温度（本轮未重跑推理）
+- [x] 高精度零样本概率重推、NLL、温度和敏感性复核
 - [ ] 导师意见与修改
-- [ ] 套学校模板、公式编辑器重排公式、致谢
+- [x] 学校模板、Word 原生公式、致谢与 PDF 导出
 - [ ] 中期检查、终稿、答辩
 
 > 论文 Word 生成：各章修改后运行 `python scripts/build_draft.py`，再用 `scripts/md2docx.py` 转 docx。
@@ -105,4 +104,4 @@ python -m src.analysis.probability_precision
 
 历史开题和选题方案保留为过程记录；当前执行范围以正式任务书及 NEXT_TASKS.md 为准。
 
-当前审阅件：`outputs/final/论文初稿_模板就地填充_基于LoRA微调的大语言模型中文金融情感分类研究.docx` 及同名 PDF。复现附录、致谢、错误编码规则和高精度重推已加入。100、250 条三种子对照完成，其余规模见 `NEXT_TASKS.md`。尚非已签署终稿。
+当前审阅件：`outputs/final/论文初稿_模板就地填充_基于LoRA微调的大语言模型中文金融情感分类研究.docx` 及同名 PDF。复现附录、致谢、错误编码规则、高精度重推、七档学习曲线和同系列 QLoRA 资源消融已加入。100、250、500、1000、2000、4000、8802 条已完成 BERT/Qwen3 两模型三种子对照；同系列 QLoRA 单次资源消融也已完成。尚非已签署终稿。

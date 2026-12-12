@@ -1,0 +1,43 @@
+{
+  "command": [
+    "python",
+    "-u",
+    "-m",
+    "src.llm.run_llm",
+    "--model",
+    "models/Qwen3-8B",
+    "--mode",
+    "lora",
+    "--seed",
+    "43",
+    "--train-size",
+    "500",
+    "--epochs",
+    "2",
+    "--save-adapter",
+    "--tag",
+    "_e2"
+  ],
+  "source": "fccfefa1c5323ad884d8ed4dfd3818e43d2b2890",
+  "start": 1797075858.4297004,
+  "log": "logs/extension/Qwen3-8B_lora_r16_n500_s43_e2-1797075858395669300.log",
+  "exit": 0,
+  "finish": 1797076150.57174,
+  "sha256": {
+    "outputs/predictions/Qwen3-8B_lora_r16_n500_s43_e2.csv": "f310d13fbd0c8b4b2039a208512e88f2ffdd6a56ff6668f21ca06ed8a36ab130",
+    "outputs/metrics/Qwen3-8B_lora_r16_n500_s43_e2.json": "278e32ed6326ba8cc28ebd78d93dc9fe8c90b48540377a8258e3e577d93d1947",
+    "logs/extension/Qwen3-8B_lora_r16_n500_s43_e2-1797075858395669300.log": "273126858ac01cfea4aaf919e0f064793b2f62afe3da3665d6889e6c539abb2e",
+    "outputs/checkpoints/Qwen3-8B_lora_r16_n500_s43_e2/adapter_config.json": "4766875d7928deb50ef78cfb7a5dda7bba24f5dec9f8870067af30eb9d27ecdd",
+    "outputs/checkpoints/Qwen3-8B_lora_r16_n500_s43_e2/adapter_model.safetensors": "4077f7186f7639fff815aa4d598887164704fb4db4658599dac62301951e5e5c",
+    "outputs/checkpoints/Qwen3-8B_lora_r16_n500_s43_e2/README.md": "582da9c2073b318482da974dcf964b0bd2b0649a48aad9d77d1ae8b4a650424b",
+    "outputs/checkpoints/Qwen3-8B_lora_r16_n500_s43_e2/training_meta.json": "838e09c1e9e877a11417810ba7233d63b9fdfe1f37577f9026f57f4cc8cf9dfb"
+  },
+  "summary": [
+    "base_parameters 8190735360",
+    "  可训练参数 43.6M / 总参数 8.23B（0.53%）",
+    "  epoch 1: val macro-F1 = 0.7083",
+    "  epoch 2 step 50/64 loss 0.1862",
+    "  epoch 2: val macro-F1 = 0.7235",
+    "{\"model\": \"Qwen3-8B_lora_r16_n500_s43_e2\", \"accuracy\": 0.7706, \"macro_f1\": 0.7388, \"per_class_f1\": {\"消极\": 0.7808, \"中性\": 0.595, \"积极\": 0.8405}, \"seconds\": 283.8}"
+  ]
+}

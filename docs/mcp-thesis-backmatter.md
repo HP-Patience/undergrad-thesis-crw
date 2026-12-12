@@ -12,4 +12,6 @@ FinFE 上游版本 03dc5aab。测试文件 SHA-256 为 663d7a689e582346cba373da2
 
 逐条预测和指标按运行名分别存入 outputs/predictions/*.csv 与 outputs/metrics/*.json。命令、日志摘要、校验值及高精度复核见 outputs/analysis/extension/。新增日志在 logs/extension/，适配器在 outputs/checkpoints/。历史日志另存于加密备份 undergrad-thesis-crw-core-20261013.7z，原有微调未保存适配器。
 
+同系列量化实验用 scripts/fetch_scale.py 下载小规模基座，逐文件版本和哈希见 configs 下的 Qwen3-1.7B.json 和 Qwen3-4B.json。执行 scripts/run_scale.py 复算七档并补两组量化训练。分析目录中 sample_size_repeated.json 提供逐档区间，extension 下的 classes.csv、sensitivity.json、scale.json 分别记录全部运行的类别指标、稳健性分析和同系列消融。
+
 本轮使用生成式人工智能辅助编写分析代码、核对数值与修订文稿。自动词面分析仅作探索，不能代替独立人工编码。

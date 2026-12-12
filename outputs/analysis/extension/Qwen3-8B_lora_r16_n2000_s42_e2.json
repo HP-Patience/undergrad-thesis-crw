@@ -1,0 +1,47 @@
+{
+  "command": [
+    "python",
+    "-u",
+    "-m",
+    "src.llm.run_llm",
+    "--model",
+    "models/Qwen3-8B",
+    "--mode",
+    "lora",
+    "--seed",
+    "42",
+    "--train-size",
+    "2000",
+    "--epochs",
+    "2",
+    "--save-adapter",
+    "--tag",
+    "_e2"
+  ],
+  "source": "fccfefa1c5323ad884d8ed4dfd3818e43d2b2890",
+  "start": 1797077871.9102182,
+  "log": "logs/extension/Qwen3-8B_lora_r16_n2000_s42_e2-1797077871875218000.log",
+  "exit": 0,
+  "finish": 1797078536.1172497,
+  "sha256": {
+    "outputs/predictions/Qwen3-8B_lora_r16_n2000_s42_e2.csv": "39014f05f6307991a657ac3b6ec9a3cc4bcfba8b4261f9b0b5332663145fdc13",
+    "outputs/metrics/Qwen3-8B_lora_r16_n2000_s42_e2.json": "f26a8237e15639ab1c826bcc924de5ce80c769fe512b52b1d580625385b0a5f7",
+    "logs/extension/Qwen3-8B_lora_r16_n2000_s42_e2-1797077871875218000.log": "d5a6da89bf2a63c1544c977594514432e1119fe9d38ae27557c703201d857241",
+    "outputs/checkpoints/Qwen3-8B_lora_r16_n2000_s42_e2/adapter_config.json": "dc976082e2ad8a7990622779fb5aeda19494e5a670c671018c328afb7908d9db",
+    "outputs/checkpoints/Qwen3-8B_lora_r16_n2000_s42_e2/adapter_model.safetensors": "2a7c8d0b46fff6cabef444b772f9906f0cae6a1bc8d64a2cd83c1e5121a4ef21",
+    "outputs/checkpoints/Qwen3-8B_lora_r16_n2000_s42_e2/README.md": "582da9c2073b318482da974dcf964b0bd2b0649a48aad9d77d1ae8b4a650424b",
+    "outputs/checkpoints/Qwen3-8B_lora_r16_n2000_s42_e2/training_meta.json": "c67e676fe08c1927447392f6fc994be4870fb6721dcabf9d524cdfcb163f369a"
+  },
+  "summary": [
+    "base_parameters 8190735360",
+    "  可训练参数 43.6M / 总参数 8.23B（0.53%）",
+    "  epoch 1 step 50/250 loss 1.0529",
+    "  epoch 1 step 100/250 loss 0.6079",
+    "  epoch 1: val macro-F1 = 0.7459",
+    "  epoch 2 step 150/250 loss 0.2445",
+    "  epoch 2 step 200/250 loss 0.4101",
+    "  epoch 2 step 250/250 loss 0.4114",
+    "  epoch 2: val macro-F1 = 0.7534",
+    "{\"model\": \"Qwen3-8B_lora_r16_n2000_s42_e2\", \"accuracy\": 0.8004, \"macro_f1\": 0.7816, \"per_class_f1\": {\"消极\": 0.8232, \"中性\": 0.6691, \"积极\": 0.8525}, \"seconds\": 655.2}"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "command": [
+    "python",
+    "-u",
+    "-m",
+    "src.llm.run_llm",
+    "--model",
+    "models/Qwen3-8B",
+    "--mode",
+    "lora",
+    "--seed",
+    "43",
+    "--train-size",
+    "4000",
+    "--epochs",
+    "2",
+    "--save-adapter",
+    "--tag",
+    "_e2"
+  ],
+  "source": "fccfefa1c5323ad884d8ed4dfd3818e43d2b2890",
+  "start": 1797081049.9344935,
+  "log": "logs/extension/Qwen3-8B_lora_r16_n4000_s43_e2-1797081049895725100.log",
+  "exit": 0,
+  "finish": 1797082175.252991,
+  "sha256": {
+    "outputs/predictions/Qwen3-8B_lora_r16_n4000_s43_e2.csv": "1d7f73790343c84fb33e9e8ef449f526d58a95113fefbbc1e299dea648d74153",
+    "outputs/metrics/Qwen3-8B_lora_r16_n4000_s43_e2.json": "ace13b6db8e13ac04054d87827b69ccb627fca72a19fdaa4b6f80edd0f1880d3",
+    "logs/extension/Qwen3-8B_lora_r16_n4000_s43_e2-1797081049895725100.log": "fb13393f719024f2c19622d235c201654996ece436f6c9dc31f09444607bc397",
+    "outputs/checkpoints/Qwen3-8B_lora_r16_n4000_s43_e2/adapter_config.json": "c424340bc31a7b20138889b71ef9fe938959a1e8d23d6c4a40da80d8b82a69c5",
+    "outputs/checkpoints/Qwen3-8B_lora_r16_n4000_s43_e2/adapter_model.safetensors": "8ed88c095557e2b0affa90207c1e260542b849ea606b8d4ae75f85231a00ec4d",
+    "outputs/checkpoints/Qwen3-8B_lora_r16_n4000_s43_e2/README.md": "582da9c2073b318482da974dcf964b0bd2b0649a48aad9d77d1ae8b4a650424b",
+    "outputs/checkpoints/Qwen3-8B_lora_r16_n4000_s43_e2/training_meta.json": "ae463123f2b24594ad97fb50219de9ec31f324110ac6e2cbace4116a5c75351d"
+  },
+  "summary": [
+    "base_parameters 8190735360",
+    "  可训练参数 43.6M / 总参数 8.23B（0.53%）",
+    "  epoch 1 step 50/500 loss 1.2137",
+    "  epoch 1 step 100/500 loss 0.5642",
+    "  epoch 1 step 150/500 loss 0.5594",
+    "  epoch 1 step 200/500 loss 0.5405",
+    "  epoch 1 step 250/500 loss 0.5329",
+    "  epoch 1: val macro-F1 = 0.7676",
+    "  epoch 2 step 300/500 loss 0.3652",
+    "  epoch 2 step 350/500 loss 0.4010",
+    "  epoch 2 step 400/500 loss 0.4076",
+    "  epoch 2 step 450/500 loss 0.3994",
+    "  epoch 2 step 500/500 loss 0.3326",
+    "  epoch 2: val macro-F1 = 0.7638",
+    "{\"model\": \"Qwen3-8B_lora_r16_n4000_s43_e2\", \"accuracy\": 0.8103, \"macro_f1\": 0.7854, \"per_class_f1\": {\"消极\": 0.8255, \"中性\": 0.6615, \"积极\": 0.8692}, \"seconds\": 1116.7}"
+  ]
+}

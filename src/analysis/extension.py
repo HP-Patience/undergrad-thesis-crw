@@ -15,7 +15,6 @@ for suffix in ['finfe','finfe_raw']:
 rows=[]; calibration=[]; thresholds=[]
 for file in sorted(pred.glob('*.csv')):
     name=file.stem
-    if '_n' in name and ('_e2' in name or name.startswith('bert-')): continue
     d=pd.read_csv(file,float_precision='round_trip',keep_default_na=False)
     test=frames['finfe_raw' if '_raw' in name else 'finfe']
     assert d.label.equals(test.label),name

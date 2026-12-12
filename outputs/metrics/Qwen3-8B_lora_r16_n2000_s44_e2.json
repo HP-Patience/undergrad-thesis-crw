@@ -1,0 +1,49 @@
+{
+  "model": "Qwen3-8B_lora_r16_n2000_s44_e2",
+  "accuracy": 0.8015,
+  "macro_f1": 0.7794,
+  "weighted_f1": 0.797,
+  "per_class_f1": {
+    "消极": 0.8169,
+    "中性": 0.6641,
+    "积极": 0.8573
+  },
+  "confusion_matrix": [
+    [
+      397,
+      29,
+      35
+    ],
+    [
+      73,
+      261,
+      104
+    ],
+    [
+      41,
+      58,
+      715
+    ]
+  ],
+  "base_model": "Qwen3-8B",
+  "mode": "lora",
+  "seed": 44,
+  "load_4bit": false,
+  "rank": 16,
+  "lr": 0.0001,
+  "epochs": 2,
+  "batch_size": 16,
+  "train_size": 2000,
+  "best_val_macro_f1": 0.7605,
+  "val_macro_f1_history": [
+    0.7551,
+    0.7605
+  ],
+  "trainable_params": 43646976,
+  "peak_gpu_gb": 18.27,
+  "adapter_dir": "outputs/checkpoints/Qwen3-8B_lora_r16_n2000_s44_e2",
+  "seconds": 627.0,
+  "peak_gpu_gb_total": 18.27,
+  "probability_storage": "unrounded_float_roundtrip_17g",
+  "probability_input_dtype": "float32"
+}

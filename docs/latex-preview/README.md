@@ -7,7 +7,7 @@
 - `main.tex`：主文件与已人工调整的版式。
 - `sections/`：由 Markdown 转换的摘要、五章正文与参考文献。
 - `figures/`：本文实际使用的图；新增流程、混淆矩阵和重绘图优先使用矢量 PDF。
-- `main.pdf`：通用预览；24 表、9 图、17 个编号公式、33 篇文献。
+- `main.pdf`：49 页通用预览；26 表、10 图、17 个编号公式、33 篇文献。
 - `logs/conversion-check.json`：源稿哈希、逐表数据与转换记录。
 
 修订内容及证据限制详见项目 `docs/mcp-thesis-editorial-revision.md`。

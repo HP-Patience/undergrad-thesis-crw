@@ -95,7 +95,7 @@ sha256sum -c --ignore-missing configs/assets-sha256.txt
 
 ## 6. LoRA 微调权重
 
-论文中的 17 次 LoRA/QLoRA 运行都没有保存 adapter：当时 `src/llm/run_llm.py` 的 `train_lora()` 只在内存中保留验证集最优的 LoRA 参数，用于测试集预测后结束；Git 历史中没有保存调用，本地也不存在 adapter 或训练状态文件。因此目前没有可以放入 Release 或备份的微调权重。
+基线提交中的 17 次 LoRA/QLoRA 运行都没有保存 adapter：当时 `src/llm/run_llm.py` 的 `train_lora()` 只在内存中保留验证集最优的 LoRA 参数，用于测试集预测后结束；Git 历史中没有保存调用，本地也不存在 adapter 或训练状态文件。因此这 17 次历史运行没有可恢复的微调权重。
 
 现有 `outputs/predictions/`（逐条概率）和 `outputs/metrics/` 足以支持论文中的统计分析，但不能在不重新训练的情况下对新文本推理。这 17 次运行合计约 31,312 秒（约 8.7 小时，RTX 3090）；GPU 非确定性可能使重新训练的结果与论文数字略有差异，是否重新训练需另行确认。
 
@@ -124,7 +124,7 @@ model = PeftModel.from_pretrained(base, "outputs/checkpoints/Qwen3-8B_lora_r16_s
 probs = predict_probs(model, tok, texts, label_token_ids(tok))  # texts：待分类评论列表；列依次为消极、中性、积极
 ```
 
-2026-10-13 的验证未进行训练：参数检查和覆盖保护已用命令行测试；在 CPU 微型模型上确认保存的 LoRA 张量与模型一致，重新加载后输出 logits 完全相同。真实 7–9B 模型上的保存和上述加载示例尚未实际运行。
+2026-10-13 的验证未进行训练：参数检查和覆盖保护已用命令行测试；在 CPU 微型模型上确认保存的 LoRA 张量与模型一致，重新加载后输出 logits 完全相同。该日期尚未在真实大模型运行；本轮 20 个真实适配器已保存并核验哈希，未将重新加载等同于训练重现。
 
 ## 7. Release
 
@@ -176,3 +176,8 @@ python -m src.analysis.sample_size
 七档训练入口版本 275df0f。`outputs/analysis/extension/<运行名>.json` 记录命令、提交、起止时间、退出状态、日志摘要和文件哈希。`logs/extension/`、`outputs/checkpoints/` 需单独私存；本轮不声称历史加密包中已有新增文件。原三轮消融不纳入两轮学习曲线。全量复用主实验，其他六档使用同种子嵌套子样本。训练重复按种子区组；测试行配对重抽 10000 次，固定三次训练，七档 Bonferroni 区间，按规模升序报告首次下界不再为正的相邻网格；若无交界则不可识别。只有三个区组，重复测量模型假设难以验证，显著性分析为探索性。
 
 文稿依次运行 `python scripts/build_draft.py`、`python scripts/md2docx.py docs/mcp-thesis-draft.md docs/thesis-draft.docx`、`python scripts/build_latex_preview.py`，在 docs/latex-preview 下 XeLaTeX 编译三遍。回根目录使用 Windows + Word 16、python-docx、pywin32 和 PyMuPDF 执行 `python scripts/school_word.py`、`python scripts/check_extension.py`、`python scripts/check_numbers.py`。学校版使用仓库 51063b2 的模板前置页，需有该 Git 对象；仅用于本项目。核对记录见 `outputs/analysis/extension/`。
+
+
+## 10. 完成批次复核
+
+原始训练执行入口从 275df0f 起未改变，逐次记录另含当时 HEAD。新增 36 次小样本训练、2 次 QLoRA 和 3 次零样本推理。完整报告包含 82 组预测（历史 41 组），classes.csv 按运行、类别报告 P/R/F1。运行 `python -m src.analysis.sensitivity` 同时检查本地私存资产和近重复、幂律、球形性下界；干净副本恢复数据后加 `--public-only` 复核公开证据。`python -m src.analysis.sample_size` 复算 42 组，`python -m src.analysis.extension` 汇总全部预测。`python scripts/check_extension.py` 复核论文结构、表格及主表与新增统计。新 CSV 与 JSON 按原始字节校验，Git 已关闭相应文件换行转换。学习曲线按 seed 42–44 分组，历史全量未重抽。量化权重运行时的 packed 参数计数不代表原始参数规模，以模型版本和实际可训练参数为准。计时包含加载、验证和预测，不能视为纯训练时长。
