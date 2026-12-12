@@ -1,0 +1,152 @@
+[
+  {
+    "id": 5,
+    "status": "existence confirmed",
+    "title": "Qwen3 Technical Report",
+    "authors": ["An Yang", "Anfeng Li", "Baosong Yang", "Beichen Zhang", "Binyuan Hui", "Bo Zheng", "Bowen Yu", "Chang Gao", "Chengen Huang", "Chenxu Lv", "Chujie Zheng", "Dayiheng Liu", "Fan Zhou", "Fei Huang", "Feng Hu", "Hao Ge", "Haoran Wei", "Huan Lin", "Jialong Tang", "Jian Yang", "Jianhong Tu", "Jianwei Zhang", "Jianxin Yang", "Jiaxi Yang", "Jing Zhou", "Jingren Zhou", "Junyang Lin", "Kai Dang", "Keqin Bao", "Kexin Yang", "Le Yu", "Lianghao Deng", "Mei Li", "Mingfeng Xue", "Mingze Li", "Pei Zhang", "Peng Wang", "Qin Zhu", "Rui Men", "Ruize Gao", "Shixuan Liu", "Shuang Luo", "Tianhao Li", "Tianyi Tang", "Wenbiao Yin", "Xingzhang Ren", "Xinyu Wang", "Xinyu Zhang", "Xuancheng Ren", "Yang Fan", "Yang Su", "Yichang Zhang", "Yinger Zhang", "Yu Wan", "Yuqiong Liu", "Zekun Wang", "Zeyu Cui", "Zhenru Zhang", "Zhipeng Zhou", "Zihan Qiu"],
+    "year": 2025,
+    "source_urls": ["https://arxiv.org/abs/2505.09388", "https://doi.org/10.48550/arXiv.2505.09388"],
+    "issues": ["The abstract supports the 0.6B–235B range and 119-language multilingual scope. The review's qualitative claim that Qwen3 is especially strong for Chinese is broader than the abstract and should be treated as contextual rather than as an abstract-level result."],
+    "evidence": ["arXiv:2505.09388, submitted 14 May 2025; title and author list match the cited record.", "Abstract: Qwen3 includes dense and MoE models from 0.6 to 235 billion parameters, with thinking/non-thinking modes and support expanded to 119 languages."]
+  },
+  {
+    "id": 12,
+    "status": "existence confirmed",
+    "title": "FinBERT: Financial Sentiment Analysis with Pre-trained Language Models",
+    "authors": ["Dogu Araci"],
+    "year": 2019,
+    "source_urls": ["https://arxiv.org/abs/1908.10063", "https://doi.org/10.48550/arXiv.1908.10063"],
+    "issues": [],
+    "evidence": ["arXiv:1908.10063, submitted 27 August 2019; title, sole author and ID match.", "Abstract: introduces FinBERT, a BERT-based financial-domain model, and reports improvement on two financial sentiment datasets."]
+  },
+  {
+    "id": 13,
+    "status": "existence confirmed",
+    "title": "Scaling Laws for Neural Language Models",
+    "authors": ["Jared Kaplan", "Sam McCandlish", "Tom Henighan", "Tom B. Brown", "Benjamin Chess", "Rewon Child", "Scott Gray", "Alec Radford", "Jeffrey Wu", "Dario Amodei"],
+    "year": 2020,
+    "source_urls": ["https://arxiv.org/abs/2001.08361", "https://doi.org/10.48550/arXiv.2001.08361"],
+    "issues": [],
+    "evidence": ["arXiv:2001.08361, submitted 23 January 2020; title, first authors, year and ID match.", "Abstract: cross-entropy loss follows power laws with model size, dataset size and compute; larger models are more sample-efficient."]
+  },
+  {
+    "id": 14,
+    "status": "existence confirmed",
+    "title": "BloombergGPT: A Large Language Model for Finance",
+    "authors": ["Shijie Wu", "Ozan Irsoy", "Steven Lu", "Vadim Dabravolski", "Mark Dredze", "Sebastian Gehrmann", "Prabhanjan Kambadur", "David Rosenberg", "Gideon Mann"],
+    "year": 2023,
+    "source_urls": ["https://arxiv.org/abs/2303.17564", "https://doi.org/10.48550/arXiv.2303.17564"],
+    "issues": [],
+    "evidence": ["arXiv:2303.17564, submitted 30 March 2023; title, author list, year and ID match.", "Abstract: presents a 50-billion-parameter model trained on 363B financial tokens plus 345B general-domain tokens and evaluates it on financial and general benchmarks."]
+  },
+  {
+    "id": 15,
+    "status": "existence confirmed",
+    "title": "Instruct-FinGPT: Financial Sentiment Analysis by Instruction Tuning of General-Purpose Large Language Models",
+    "authors": ["Boyu Zhang", "Hongyang Yang", "Xiao-Yang Liu"],
+    "year": 2023,
+    "source_urls": ["https://arxiv.org/abs/2306.12659", "https://doi.org/10.48550/arXiv.2306.12659"],
+    "issues": ["The review's specific claim that the experiment fine-tunes LLaMA-7B and obtains 0.88 accuracy is not stated in the official abstract; it needs full-text evidence before being presented as an abstract-supported fact."],
+    "evidence": ["arXiv:2306.12659, submitted 22 June 2023; title, three authors, year and ID match.", "Abstract: converts a small portion of supervised financial sentiment data into instruction data and fine-tunes a general-purpose LLM; reports gains over supervised models, ChatGPT and LLaMAs, especially for numerical and contextual understanding."]
+  },
+  {
+    "id": 16,
+    "status": "existence confirmed",
+    "title": "Enhancing Financial Sentiment Analysis via Retrieval Augmented Large Language Models",
+    "authors": ["Boyu Zhang", "Hongyang Yang", "Tianyu Zhou", "Ali Babar", "Xiao-Yang Liu"],
+    "year": 2023,
+    "source_urls": ["https://arxiv.org/abs/2310.04027", "https://doi.org/10.48550/arXiv.2310.04027"],
+    "issues": [],
+    "evidence": ["arXiv:2310.04027, submitted 6 October 2023 and revised 4 November 2023; title, authors, year and ID match.", "Abstract: combines an instruction-tuned predictor with retrieval augmentation from reliable external sources and reports 15%–48% gains in accuracy and F1."]
+  },
+  {
+    "id": 17,
+    "status": "existence confirmed",
+    "title": "FinGPT: Instruction Tuning Benchmark for Open-Source Large Language Models in Financial Datasets",
+    "authors": ["Neng Wang", "Hongyang Yang", "Christina Dan Wang"],
+    "year": 2023,
+    "source_urls": ["https://arxiv.org/abs/2310.04793", "https://doi.org/10.48550/arXiv.2310.04793"],
+    "issues": ["The review names particular model families (LLaMA2, Falcon, BLOOM, MPT, ChatGLM2 and Qwen); the official abstract confirms the benchmark and task progression but does not enumerate those models. Verify that list against the full paper if it remains in the review."],
+    "evidence": ["arXiv:2310.04793, submitted 7 October 2023 and revised 11 November 2023; title, authors, year and ID match.", "Abstract: defines an open-source financial instruction-tuning benchmark covering NER, sentiment, multi-task training and zero-shot/unseen-task evaluation."]
+  },
+  {
+    "id": 18,
+    "status": "existence confirmed",
+    "title": "A Comparative Analysis of Fine-Tuned LLMs and Few-Shot Learning of LLMs for Financial Sentiment Analysis",
+    "authors": ["Sorouralsadat Fatemi", "Yuheng Hu"],
+    "year": 2023,
+    "source_urls": ["https://arxiv.org/abs/2312.08725", "https://doi.org/10.48550/arXiv.2312.08725"],
+    "issues": [],
+    "evidence": ["arXiv:2312.08725, submitted 14 December 2023; title, authors, year and ID match.", "Abstract: compares GPT-3.5 in-context learning with fine-tuned 250M–3B models; reports comparable zero/one-shot and fine-tuned performance and no observed gain from more shots."]
+  },
+  {
+    "id": 19,
+    "status": "existence confirmed",
+    "title": "Fine-tuning of lightweight large language models for sentiment classification on heterogeneous financial textual data",
+    "authors": ["Alvaro Paredes Amorin", "Andre Python", "Christoph Weisser"],
+    "year": 2025,
+    "source_urls": ["https://arxiv.org/abs/2512.00946", "https://doi.org/10.48550/arXiv.2512.00946"],
+    "issues": ["The review's more specific claims that the Chinese dataset is binary and that all models reach F1 about 0.97 are not present in the official abstract; they require full-text or dataset-level evidence. The abstract does confirm five datasets, including Chinese Finance Sentiment, and the Qwen3/Llama3 result direction."],
+    "evidence": ["arXiv:2512.00946, submitted 30 November 2025; title, three authors, year and ID match.", "Abstract: compares FinBERT, DeepSeek-LLM 7B, Llama3 8B Instruct and Qwen3 8B on five public datasets (FinancialPhraseBank, Financial QA, Gold News, Twitter and Chinese Finance Sentiment), finding Qwen3/Llama3 best in most scenarios, including with 5% training data."]
+  },
+  {
+    "id": 20,
+    "status": "existence confirmed",
+    "title": "Financial Sentiment Analysis with Large Language Models",
+    "authors": ["Xinyu Cheng"],
+    "year": 2025,
+    "source_urls": ["https://doi.org/10.61173/gvntfv56", "https://api.crossref.org/works/10.61173/gvntfv56", "https://fe.deanfrancis.press/article/view/301"],
+    "issues": ["Crossref gives article/page 9282, which is omitted from the current citation; add it if the reference style requires complete journal metadata. Crossref's abstract contains apparent transcription errors, naming `Owen-3-8B` and `FiOASA`; the review's Qwen3 and FiQA-SA wording is consistent with the intended study but should be checked against the publisher PDF. DOI resolution redirected to the publisher and could not be followed by the web fetcher; Crossref is the official registry evidence used here."],
+    "evidence": ["Crossref DOI record for 10.61173/gvntfv56: title, author Xinyu Cheng, journal Finance & Economics, volume 3 issue 6, published online 19 December 2025, page/article 9282.", "Crossref abstract: LoRA/QLoRA fine-tunes Llama-3.1-8B and the text-rendered `Owen-3-8B`, evaluates Financial PhraseBank and FiQA-SA, and reports up to 88.9% PhraseBank accuracy and 81.7% FiQA-SA accuracy with 0.74 macro-F1."]
+  },
+  {
+    "id": 26,
+    "status": "existence confirmed",
+    "title": "Uncertainty quantification in fine-tuned LLMs using LoRA ensembles",
+    "authors": ["Oleksandr Balabanov", "Hampus Linander"],
+    "year": 2024,
+    "source_urls": ["https://arxiv.org/abs/2402.12264", "https://doi.org/10.48550/arXiv.2402.12264"],
+    "issues": ["The cited 2024 year correctly denotes the first arXiv submission (19 February 2024); the current arXiv page says the work was accepted at an ICLR 2025 workshop. The review's wording that confidence rises and calibration error worsens late in training is stronger than the abstract, which specifically reports uncertainty quantification, three Mistral-7B multiple-choice datasets and knowledge retention in overfitting; verify that wording against the full text."],
+    "evidence": ["arXiv:2402.12264, submitted 19 February 2024 and revised 20 May 2025; title, authors, year-as-submission and ID match.", "Abstract: derives uncertainty quantification using low-rank adaptation ensembles, studies three multiple-choice datasets with Mistral-7B and identifies retention of acquired knowledge in the overfitting regime."]
+  },
+  {
+    "id": 33,
+    "status": "existence confirmed",
+    "title": "FinGPT: Open-Source Financial Large Language Models",
+    "authors": ["Hongyang Yang", "Xiao-Yang Liu", "Christina Dan Wang"],
+    "year": 2023,
+    "source_urls": ["https://arxiv.org/abs/2306.06031", "https://doi.org/10.48550/arXiv.2306.06031"],
+    "issues": [],
+    "evidence": ["arXiv:2306.06031, submitted 9 June 2023; title, authors, year and ID match. The page was revised 15 November 2025, but 2023 remains the submission/citation year.", "Abstract: presents open-source FinGPT, automatic data curation and LoRA, with robo-advising, algorithmic trading and low-code applications."]
+  },
+  {
+    "id": 34,
+    "status": "existence confirmed",
+    "title": "BBT-Fin: Comprehensive Construction of Chinese Financial Domain Pre-trained Language Model, Corpus and Benchmark",
+    "authors": ["Dakuan Lu", "Hengkui Wu", "Jiaqing Liang", "Yipei Xu", "Qianyu He", "Yipeng Geng", "Mengkun Han", "Yingsi Xin", "Yanghua Xiao"],
+    "year": 2023,
+    "source_urls": ["https://arxiv.org/abs/2302.09432", "https://doi.org/10.48550/arXiv.2302.09432"],
+    "issues": ["The official abstract confirms BBT-FinT5, approximately 300GB of corpus and the six-dataset BBT-CFLEB benchmark, but does not itself state the FinFE name, 8000/1000/1000 split or the GPT2/T5/FinBERT accuracy values quoted in the review. Those details need full-text evidence; no wrong-link issue was found."],
+    "evidence": ["arXiv:2302.09432, submitted 18 February 2023 and revised 26 February 2023; title, nine authors, year and ID match.", "Abstract: introduces BBT-FinT5, BBT-FinCorpus with approximately 300GB raw text and BBT-CFLEB covering six Chinese financial understanding/generation datasets."]
+  },
+  {
+    "id": 36,
+    "status": "existence confirmed",
+    "title": "Chinese Fine-Grained Financial Sentiment Analysis with Large Language Models",
+    "authors": ["Yinyu Lan", "Yanru Wu", "Wang Xu", "Weiqiang Feng", "Youhao Zhang"],
+    "year": 2023,
+    "source_urls": ["https://arxiv.org/abs/2306.14096", "https://doi.org/10.48550/arXiv.2306.14096"],
+    "issues": ["Scope warning: the abstract describes FinChina SA as entity-level fine-grained sentiment analysis for enterprise early warning. It is not the same task as the thesis's FinFE three-class social-media sentiment dataset; use this citation only for the fine-grained Chinese-resource claim."],
+    "evidence": ["arXiv:2306.14096, submitted 25 June 2023 and revised 15 September 2023; title, authors, year and ID match.", "Abstract: introduces the entity-level fine-grained FinChina SA dataset for enterprise early warning, evaluates open-source LLMs and links the public dataset repository."]
+  },
+  {
+    "id": 37,
+    "status": "existence confirmed",
+    "title": "A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification",
+    "authors": ["Anastasios N. Angelopoulos", "Stephen Bates"],
+    "year": 2021,
+    "source_urls": ["https://arxiv.org/abs/2107.07511", "https://doi.org/10.48550/arXiv.2107.07511"],
+    "issues": [],
+    "evidence": ["arXiv:2107.07511, submitted 15 July 2021 and revised 7 December 2022; title, authors, year-as-submission and ID match.", "Abstract: conformal prediction provides distribution-free, non-asymptotic prediction sets/intervals with user-specified marginal coverage such as 90%, including applications to NLP."]
+  }
+]

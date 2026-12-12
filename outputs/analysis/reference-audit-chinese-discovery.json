@@ -1,0 +1,767 @@
+[
+  {
+    "id": 1,
+    "engine": "baidu",
+    "url": "https://www.baidu.com/s?wd=%E6%B2%89%E9%BB%98%E7%9A%84%E8%9E%BA%E6%97%8B+%E5%AA%92%E4%BD%93%E6%83%85%E7%BB%AA+%E8%B5%84%E4%BA%A7%E8%AF%AF%E5%AE%9A%E4%BB%B7+%E6%B8%B8%E5%AE%B6%E5%85%B4+%E5%90%B4%E9%9D%99",
+    "result": {
+      "text": "\n     \n         \n         网络不给力，请稍后重试 \n         返回首页 \n     \n     \n         \n         问题反馈 \n     \n\n \n",
+      "links": []
+    }
+  },
+  {
+    "id": 3,
+    "engine": "baidu",
+    "url": "https://www.baidu.com/s?wd=%E6%96%87%E6%9C%AC%E5%A4%A7%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%9C%A8%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%92%8C%E9%87%91%E8%9E%8D%E5%AD%A6%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8+%E6%B2%88%E8%89%B3+%E9%99%88%E8%B5%9F+%E9%BB%84%E5%8D%93",
+    "result": {
+      "text": "\n     \n         \n         网络不给力，请稍后重试 \n         返回首页 \n     \n     \n         \n         问题反馈 \n     \n\n \n",
+      "links": []
+    }
+  },
+  {
+    "id": 29,
+    "engine": "crossref",
+    "url": "https://api.crossref.org/works?query.bibliographic=%E4%B8%AD%E5%9B%BD%E8%82%A1%E7%A5%A8%E7%BD%91%E7%BB%9C%E8%AE%BA%E5%9D%9B%E7%9A%84%E4%BF%A1%E6%81%AF%E5%90%AB%E9%87%8F%E5%88%86%E6%9E%90+%E6%AE%B5%E6%B1%9F%E5%A8%87&rows=3",
+    "result": [
+      {
+        "issue": "1",
+        "DOI": "10.32629/mef.v2i1.46",
+        "title": [
+          "网络信息安全技术浅析"
+        ],
+        "volume": "2",
+        "author": [
+          {
+            "given": "日升",
+            "family": "林",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "现代教育论坛"
+        ],
+        "URL": "https://doi.org/10.32629/mef.v2i1.46",
+        "published": {
+          "date-parts": [
+            [
+              2019,
+              1,
+              31
+            ]
+          ]
+        }
+      },
+      {
+        "issue": "4",
+        "DOI": "10.32629/jief.v2i4.1188",
+        "page": "21",
+        "title": [
+          "网络安全分析中的大数据技术应用研究"
+        ],
+        "volume": "2",
+        "author": [
+          {
+            "given": "文",
+            "family": "周",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "国际教育论坛"
+        ],
+        "URL": "https://doi.org/10.32629/jief.v2i4.1188",
+        "published": {
+          "date-parts": [
+            [
+              2020,
+              4,
+              30
+            ]
+          ]
+        }
+      },
+      {
+        "issue": "5",
+        "DOI": "10.32629/jief.v2i5.1379",
+        "page": "54",
+        "title": [
+          "信息技术在初中语文阅读教学中的应用分析"
+        ],
+        "volume": "2",
+        "author": [
+          {
+            "given": "合梅",
+            "family": "李",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "国际教育论坛"
+        ],
+        "URL": "https://doi.org/10.32629/jief.v2i5.1379",
+        "published": {
+          "date-parts": [
+            [
+              2020,
+              5,
+              31
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "engine": "crossref",
+    "url": "https://api.crossref.org/works?query.bibliographic=%E6%96%87%E6%9C%AC%E5%A4%A7%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%9C%A8%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%92%8C%E9%87%91%E8%9E%8D%E5%AD%A6%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8+%E6%B2%88%E8%89%B3+%E9%99%88%E8%B5%9F+%E9%BB%84%E5%8D%93&rows=3",
+    "result": [
+      {
+        "issue": "4",
+        "DOI": "10.33142/mem.v1i4.2896",
+        "page": "32",
+        "title": [
+          "大数据思维在金融学研究中的运用分析"
+        ],
+        "volume": "1",
+        "author": [
+          {
+            "given": "媛",
+            "family": "吴",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "现代经济管理"
+        ],
+        "URL": "https://doi.org/10.33142/mem.v1i4.2896",
+        "published": {
+          "date-parts": [
+            [
+              2020,
+              12,
+              17
+            ]
+          ]
+        }
+      },
+      {
+        "issue": "11",
+        "DOI": "10.32629/as.v8i11.3452",
+        "page": "31",
+        "title": [
+          "林业大数据在森林资源管理中的应用与经济效益分析"
+        ],
+        "volume": "8",
+        "author": [
+          {
+            "given": "万毅",
+            "family": "邹",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "安",
+            "family": "兴",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "金龙",
+            "family": "苗",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "金岩",
+            "family": "葛",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "佳英",
+            "family": "李",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "农业科学"
+        ],
+        "URL": "https://doi.org/10.32629/as.v8i11.3452",
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              11,
+              30
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.67328/wslwpp1990",
+        "title": [
+          "项目式学习在小学语文整本书阅读中的应用"
+        ],
+        "author": [
+          {
+            "family": "赵艳艳",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "数据期刊"
+        ],
+        "URL": "https://doi.org/10.67328/wslwpp1990",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              26
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "engine": "baidu",
+    "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%82%A1%E7%A5%A8%E7%BD%91%E7%BB%9C%E8%AE%BA%E5%9D%9B%E7%9A%84%E4%BF%A1%E6%81%AF%E5%90%AB%E9%87%8F%E5%88%86%E6%9E%90+%E6%AE%B5%E6%B1%9F%E5%A8%87",
+    "result": {
+      "text": "\n     \n         \n         网络不给力，请稍后重试 \n         返回首页 \n     \n     \n         \n         问题反馈 \n     \n\n \n",
+      "links": []
+    }
+  },
+  {
+    "id": 1,
+    "engine": "crossref",
+    "url": "https://api.crossref.org/works?query.bibliographic=%E6%B2%89%E9%BB%98%E7%9A%84%E8%9E%BA%E6%97%8B+%E5%AA%92%E4%BD%93%E6%83%85%E7%BB%AA+%E8%B5%84%E4%BA%A7%E8%AF%AF%E5%AE%9A%E4%BB%B7+%E6%B8%B8%E5%AE%B6%E5%85%B4+%E5%90%B4%E9%9D%99&rows=3",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "id": 1,
+    "engine": "bing",
+    "url": "https://www.bing.com/search?q=%E6%B2%89%E9%BB%98%E7%9A%84%E8%9E%BA%E6%97%8B+%E5%AA%92%E4%BD%93%E6%83%85%E7%BB%AA+%E8%B5%84%E4%BA%A7%E8%AF%AF%E5%AE%9A%E4%BB%B7+%E6%B8%B8%E5%AE%B6%E5%85%B4+%E5%90%B4%E9%9D%99&setlang=zh-cn",
+    "result": {
+      "text": "跳至内容 辅助功能反馈    English 全部 AI 模式 图片 视频 地图 资讯 更多 购物 航班 工具 没有与此相关的结果:  沉默的螺旋 媒体情绪 资产误定价 游家兴 吴静 检查拼写或尝试其他关键字 全部 24 小时内 一周内 一个月内 去年 隐私 条款",
+      "links": [
+        "#",
+        "#",
+        "/?FORM=Z9FD1",
+        "javascript:void(0)",
+        "javascript:void(0)",
+        "/search?q=%e6%b2%89%e9%bb%98%e7%9a%84%e8%9e%ba%e6%97%8b+%e5%aa%92%e4%bd%93%e6%83%85%e7%bb%aa+%e8%b5%84%e4%ba%a7%e8%af%af%e5%ae%9a%e4%bb%b7+%e6%b8%b8%e5%ae%b6%e5%85%b4+%e5%90%b4%e9%9d%99&setlang=en&sid=2A631706DA4B60360A160F14DB6A6171",
+        "/?scope=web&FORM=HDRSC1",
+        "/copilotsearch?q=%e6%b2%89%e9%bb%98%e7%9a%84%e8%9e%ba%e6%97%8b+%e5%aa%92%e4%bd%93%e6%83%85%e7%bb%aa+%e8%b5%84%e4%ba%a7%e8%af%af%e5%ae%9a%e4%bb%b7+%e6%b8%b8%e5%ae%b6%e5%85%b4+%e5%90%b4%e9%9d%99&FORM=CSSCOP",
+        "https://www.bing.com/ck/a?!&&p=5049f1ca76c95b4e8a687ca19d656d5b39b54cdccc2cdae22083b641184ef384JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=07a1e118-2827-6817-131e-f90a29066998&u=a1L2ltYWdlcy9zZWFyY2g_cT0lZTYlYjIlODklZTklYmIlOTglZTclOWElODQlZTglOWUlYmElZTYlOTclOGIrJWU1JWFhJTkyJWU0JWJkJTkzJWU2JTgzJTg1JWU3JWJiJWFhKyVlOCViNSU4NCVlNCViYSVhNyVlOCVhZiVhZiVlNSVhZSU5YSVlNCViYiViNyslZTYlYjglYjglZTUlYWUlYjYlZTUlODUlYjQrJWU1JTkwJWI0JWU5JTlkJTk5JkZPUk09SERSU0My&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=d1ea324f00b6aa6e0ecaf2333563cd7374499f0cfff723702c2a06e6a11e647bJmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=07a1e118-2827-6817-131e-f90a29066998&u=a1L3ZpZGVvcy9zZWFyY2g_cT0lZTYlYjIlODklZTklYmIlOTglZTclOWElODQlZTglOWUlYmElZTYlOTclOGIrJWU1JWFhJTkyJWU0JWJkJTkzJWU2JTgzJTg1JWU3JWJiJWFhKyVlOCViNSU4NCVlNCViYSVhNyVlOCVhZiVhZiVlNSVhZSU5YSVlNCViYiViNyslZTYlYjglYjglZTUlYWUlYjYlZTUlODUlYjQrJWU1JTkwJWI0JWU5JTlkJTk5JkZPUk09SERSU0Mz&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=fa22e8e73d2285d1c74a15f3f0cf9e81566a401bc5f5adf0074da18dcf072cb1JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=07a1e118-2827-6817-131e-f90a29066998&u=a1L21hcHM_cT0lZTYlYjIlODklZTklYmIlOTglZTclOWElODQlZTglOWUlYmElZTYlOTclOGIrJWU1JWFhJTkyJWU0JWJkJTkzJWU2JTgzJTg1JWU3JWJiJWFhKyVlOCViNSU4NCVlNCViYSVhNyVlOCVhZiVhZiVlNSVhZSU5YSVlNCViYiViNyslZTYlYjglYjglZTUlYWUlYjYlZTUlODUlYjQrJWU1JTkwJWI0JWU5JTlkJTk5JkZPUk09SERSU0M0&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=06db4fd8ca6a64fb02f0a52c363f39444faee506eb59a73dcf07e122315f97adJmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=07a1e118-2827-6817-131e-f90a29066998&u=a1L25ld3Mvc2VhcmNoP3E9JWU2JWIyJTg5JWU5JWJiJTk4JWU3JTlhJTg0JWU4JTllJWJhJWU2JTk3JThiKyVlNSVhYSU5MiVlNCViZCU5MyVlNiU4MyU4NSVlNyViYiVhYSslZTglYjUlODQlZTQlYmElYTclZTglYWYlYWYlZTUlYWUlOWElZTQlYmIlYjcrJWU2JWI4JWI4JWU1JWFlJWI2JWU1JTg1JWI0KyVlNSU5MCViNCVlOSU5ZCU5OSZGT1JNPUhEUlNDNg&ntb=1",
+        "javascript:void(0);",
+        "https://www.bing.com/ck/a?!&&p=93f8c93e3151fc7279bdbe903a2e2d95ec448a5c642f78e188c8924cb320c4f4JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=07a1e118-2827-6817-131e-f90a29066998&u=a1L3Nob3AvdG9waWNzP3E9JWU2JWIyJTg5JWU5JWJiJTk4JWU3JTlhJTg0JWU4JTllJWJhJWU2JTk3JThiKyVlNSVhYSU5MiVlNCViZCU5MyVlNiU4MyU4NSVlNyViYiVhYSslZTglYjUlODQlZTQlYmElYTclZTglYWYlYWYlZTUlYWUlOWElZTQlYmIlYjcrJWU2JWI4JWI4JWU1JWFlJWI2JWU1JTg1JWI0KyVlNSU5MCViNCVlOSU5ZCU5OSZGT1JNPVNIT1BUQg&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=fdeb3ac2b11822658a12026f4df1c918c1e93dd19c74811d3c397b60f614bdf0JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=07a1e118-2827-6817-131e-f90a29066998&u=a1L3RyYXZlbC9zZWFyY2g_cT0lZTYlYjIlODklZTklYmIlOTglZTclOWElODQlZTglOWUlYmElZTYlOTclOGIrJWU1JWFhJTkyJWU0JWJkJTkzJWU2JTgzJTg1JWU3JWJiJWFhKyVlOCViNSU4NCVlNCViYSVhNyVlOCVhZiVhZiVlNSVhZSU5YSVlNCViYiViNyslZTYlYjglYjglZTUlYWUlYjYlZTUlODUlYjQrJWU1JTkwJWI0JWU5JTlkJTk5Jm09ZmxpZ2h0cyZGT1JNPUZCU0NPUA&ntb=1",
+        "javascript:void(0)",
+        "/search?q=%e6%b2%89%e9%bb%98%e7%9a%84%e8%9e%ba%e6%97%8b+%e5%aa%92%e4%bd%93%e6%83%85%e7%bb%aa+%e8%b5%84%e4%ba%a7%e8%af%af%e5%ae%9a%e4%bb%b7+%e6%b8%b8%e5%ae%b6%e5%85%b4+%e5%90%b4%e9%9d%99&setlang=zh-cn&FORM=000017&qpvt=%e6%b2%89%e9%bb%98%e7%9a%84%e8%9e%ba%e6%97%8b+%e5%aa%92%e4%bd%93%e6%83%85%e7%bb%aa+%e8%b5%84%e4%ba%a7%e8%af%af%e5%ae%9a%e4%bb%b7+%e6%b8%b8%e5%ae%b6%e5%85%b4+%e5%90%b4%e9%9d%99",
+        "/search?q=%e6%b2%89%e9%bb%98%e7%9a%84%e8%9e%ba%e6%97%8b+%e5%aa%92%e4%bd%93%e6%83%85%e7%bb%aa+%e8%b5%84%e4%ba%a7%e8%af%af%e5%ae%9a%e4%bb%b7+%e6%b8%b8%e5%ae%b6%e5%85%b4+%e5%90%b4%e9%9d%99&filters=ex1%3a%22ez1%22&setlang=zh-cn&FORM=000017",
+        "/search?q=%e6%b2%89%e9%bb%98%e7%9a%84%e8%9e%ba%e6%97%8b+%e5%aa%92%e4%bd%93%e6%83%85%e7%bb%aa+%e8%b5%84%e4%ba%a7%e8%af%af%e5%ae%9a%e4%bb%b7+%e6%b8%b8%e5%ae%b6%e5%85%b4+%e5%90%b4%e9%9d%99&filters=ex1%3a%22ez2%22&setlang=zh-cn&FORM=000017",
+        "/search?q=%e6%b2%89%e9%bb%98%e7%9a%84%e8%9e%ba%e6%97%8b+%e5%aa%92%e4%bd%93%e6%83%85%e7%bb%aa+%e8%b5%84%e4%ba%a7%e8%af%af%e5%ae%9a%e4%bb%b7+%e6%b8%b8%e5%ae%b6%e5%85%b4+%e5%90%b4%e9%9d%99&filters=ex1%3a%22ez3%22&setlang=zh-cn&FORM=000017",
+        "/search?q=%e6%b2%89%e9%bb%98%e7%9a%84%e8%9e%ba%e6%97%8b+%e5%aa%92%e4%bd%93%e6%83%85%e7%bb%aa+%e8%b5%84%e4%ba%a7%e8%af%af%e5%ae%9a%e4%bb%b7+%e6%b8%b8%e5%ae%b6%e5%85%b4+%e5%90%b4%e9%9d%99&filters=ex1%3a%22ez5_20407_20772%22&setlang=zh-cn&FORM=000017",
+        "https://www.bing.com/ck/a?!&&p=04a64af04038185133d546f3e5466a97bd0a7d7744d7a0a8ba70d5ff00592627JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=07a1e118-2827-6817-131e-f90a29066998&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=1d1ac8af33bc5a6743c26b6769e137d3b0146ee9fc85df7748154ead9707c605JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=07a1e118-2827-6817-131e-f90a29066998&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1"
+      ]
+    }
+  },
+  {
+    "id": 30,
+    "engine": "baidu",
+    "url": "https://www.baidu.com/s?wd=%E5%9F%BA%E4%BA%8E%E8%82%A1%E8%AF%84%E7%9A%84%E6%8A%95%E8%B5%84%E8%80%85%E6%83%85%E7%BB%AA%E5%AF%B9%E8%82%A1%E7%A5%A8%E5%B8%82%E5%9C%BA%E7%9A%84%E5%BD%B1%E5%93%8D+%E9%83%A8%E6%85%A7",
+    "result": {
+      "text": "\n     \n         \n         网络不给力，请稍后重试 \n         返回首页 \n     \n     \n         \n         问题反馈 \n     \n\n \n",
+      "links": []
+    }
+  },
+  {
+    "id": 3,
+    "engine": "bing",
+    "url": "https://www.bing.com/search?q=%E6%96%87%E6%9C%AC%E5%A4%A7%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%9C%A8%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%92%8C%E9%87%91%E8%9E%8D%E5%AD%A6%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8+%E6%B2%88%E8%89%B3+%E9%99%88%E8%B5%9F+%E9%BB%84%E5%8D%93&setlang=zh-cn",
+    "result": {
+      "text": "跳至内容 辅助功能反馈    English 全部 AI 模式 图片 视频 地图 资讯 更多 购物 航班 工具 没有与此相关的结果:  文本大数据分析在经济学和金融学中的应用 沈艳 陈赟 黄卓 检查拼写或尝试其他关键字 全部 24 小时内 一周内 一个月内 去年 隐私 条款",
+      "links": [
+        "#",
+        "#",
+        "/?FORM=Z9FD1",
+        "javascript:void(0)",
+        "javascript:void(0)",
+        "/search?q=%e6%96%87%e6%9c%ac%e5%a4%a7%e6%95%b0%e6%8d%ae%e5%88%86%e6%9e%90%e5%9c%a8%e7%bb%8f%e6%b5%8e%e5%ad%a6%e5%92%8c%e9%87%91%e8%9e%8d%e5%ad%a6%e4%b8%ad%e7%9a%84%e5%ba%94%e7%94%a8+%e6%b2%88%e8%89%b3+%e9%99%88%e8%b5%9f+%e9%bb%84%e5%8d%93&setlang=en&sid=02CB33D1F3EF6A63357A2BC3F2196BE9",
+        "/?scope=web&FORM=HDRSC1",
+        "/copilotsearch?q=%e6%96%87%e6%9c%ac%e5%a4%a7%e6%95%b0%e6%8d%ae%e5%88%86%e6%9e%90%e5%9c%a8%e7%bb%8f%e6%b5%8e%e5%ad%a6%e5%92%8c%e9%87%91%e8%9e%8d%e5%ad%a6%e4%b8%ad%e7%9a%84%e5%ba%94%e7%94%a8+%e6%b2%88%e8%89%b3+%e9%99%88%e8%b5%9f+%e9%bb%84%e5%8d%93&FORM=CSSCOP",
+        "https://www.bing.com/ck/a?!&&p=e1fbde7cdf1dabf98a41c2f90929073cc351981b9cc20d4ebc98fafc07c17b28JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=023bb930-90b4-66e9-2648-a1229142679b&u=a1L2ltYWdlcy9zZWFyY2g_cT0lZTYlOTYlODclZTYlOWMlYWMlZTUlYTQlYTclZTYlOTUlYjAlZTYlOGQlYWUlZTUlODglODYlZTYlOWUlOTAlZTUlOWMlYTglZTclYmIlOGYlZTYlYjUlOGUlZTUlYWQlYTYlZTUlOTIlOGMlZTklODclOTElZTglOWUlOGQlZTUlYWQlYTYlZTQlYjglYWQlZTclOWElODQlZTUlYmElOTQlZTclOTQlYTgrJWU2JWIyJTg4JWU4JTg5JWIzKyVlOSU5OSU4OCVlOCViNSU5ZislZTklYmIlODQlZTUlOGQlOTMmRk9STT1IRFJTQzI&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=2cc7391e232faf14d714df9bf4f8f25b6fd57606ed7b207ddc4dbada5f11fa4aJmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=023bb930-90b4-66e9-2648-a1229142679b&u=a1L3ZpZGVvcy9zZWFyY2g_cT0lZTYlOTYlODclZTYlOWMlYWMlZTUlYTQlYTclZTYlOTUlYjAlZTYlOGQlYWUlZTUlODglODYlZTYlOWUlOTAlZTUlOWMlYTglZTclYmIlOGYlZTYlYjUlOGUlZTUlYWQlYTYlZTUlOTIlOGMlZTklODclOTElZTglOWUlOGQlZTUlYWQlYTYlZTQlYjglYWQlZTclOWElODQlZTUlYmElOTQlZTclOTQlYTgrJWU2JWIyJTg4JWU4JTg5JWIzKyVlOSU5OSU4OCVlOCViNSU5ZislZTklYmIlODQlZTUlOGQlOTMmRk9STT1IRFJTQzM&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=7b7d1eb74be308d928cc3c6daf1fd8056464592bf3afe0faf9f8b605895266e4JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=023bb930-90b4-66e9-2648-a1229142679b&u=a1L21hcHM_cT0lZTYlOTYlODclZTYlOWMlYWMlZTUlYTQlYTclZTYlOTUlYjAlZTYlOGQlYWUlZTUlODglODYlZTYlOWUlOTAlZTUlOWMlYTglZTclYmIlOGYlZTYlYjUlOGUlZTUlYWQlYTYlZTUlOTIlOGMlZTklODclOTElZTglOWUlOGQlZTUlYWQlYTYlZTQlYjglYWQlZTclOWElODQlZTUlYmElOTQlZTclOTQlYTgrJWU2JWIyJTg4JWU4JTg5JWIzKyVlOSU5OSU4OCVlOCViNSU5ZislZTklYmIlODQlZTUlOGQlOTMmRk9STT1IRFJTQzQ&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=2202395cea85957ddc55960a18499302e4d9d96bdd3048cdc9c9360b69a81ed8JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=023bb930-90b4-66e9-2648-a1229142679b&u=a1L25ld3Mvc2VhcmNoP3E9JWU2JTk2JTg3JWU2JTljJWFjJWU1JWE0JWE3JWU2JTk1JWIwJWU2JThkJWFlJWU1JTg4JTg2JWU2JTllJTkwJWU1JTljJWE4JWU3JWJiJThmJWU2JWI1JThlJWU1JWFkJWE2JWU1JTkyJThjJWU5JTg3JTkxJWU4JTllJThkJWU1JWFkJWE2JWU0JWI4JWFkJWU3JTlhJTg0JWU1JWJhJTk0JWU3JTk0JWE4KyVlNiViMiU4OCVlOCU4OSViMyslZTklOTklODglZTglYjUlOWYrJWU5JWJiJTg0JWU1JThkJTkzJkZPUk09SERSU0M2&ntb=1",
+        "javascript:void(0);",
+        "https://www.bing.com/ck/a?!&&p=ca48057a4fee8198e53805a7bf6e9d7072161fa8bd60d4f1916308d622d5fe17JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=023bb930-90b4-66e9-2648-a1229142679b&u=a1L3Nob3AvdG9waWNzP3E9JWU2JTk2JTg3JWU2JTljJWFjJWU1JWE0JWE3JWU2JTk1JWIwJWU2JThkJWFlJWU1JTg4JTg2JWU2JTllJTkwJWU1JTljJWE4JWU3JWJiJThmJWU2JWI1JThlJWU1JWFkJWE2JWU1JTkyJThjJWU5JTg3JTkxJWU4JTllJThkJWU1JWFkJWE2JWU0JWI4JWFkJWU3JTlhJTg0JWU1JWJhJTk0JWU3JTk0JWE4KyVlNiViMiU4OCVlOCU4OSViMyslZTklOTklODglZTglYjUlOWYrJWU5JWJiJTg0JWU1JThkJTkzJkZPUk09U0hPUFRC&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=24a1c2e985d53b8a1544fd58ff83b4a459621de0ee1e57f478157beb6e06e12aJmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=023bb930-90b4-66e9-2648-a1229142679b&u=a1L3RyYXZlbC9zZWFyY2g_cT0lZTYlOTYlODclZTYlOWMlYWMlZTUlYTQlYTclZTYlOTUlYjAlZTYlOGQlYWUlZTUlODglODYlZTYlOWUlOTAlZTUlOWMlYTglZTclYmIlOGYlZTYlYjUlOGUlZTUlYWQlYTYlZTUlOTIlOGMlZTklODclOTElZTglOWUlOGQlZTUlYWQlYTYlZTQlYjglYWQlZTclOWElODQlZTUlYmElOTQlZTclOTQlYTgrJWU2JWIyJTg4JWU4JTg5JWIzKyVlOSU5OSU4OCVlOCViNSU5ZislZTklYmIlODQlZTUlOGQlOTMmbT1mbGlnaHRzJkZPUk09RkJTQ09Q&ntb=1",
+        "javascript:void(0)",
+        "/search?q=%e6%96%87%e6%9c%ac%e5%a4%a7%e6%95%b0%e6%8d%ae%e5%88%86%e6%9e%90%e5%9c%a8%e7%bb%8f%e6%b5%8e%e5%ad%a6%e5%92%8c%e9%87%91%e8%9e%8d%e5%ad%a6%e4%b8%ad%e7%9a%84%e5%ba%94%e7%94%a8+%e6%b2%88%e8%89%b3+%e9%99%88%e8%b5%9f+%e9%bb%84%e5%8d%93&setlang=zh-cn&FORM=000017&qpvt=%e6%96%87%e6%9c%ac%e5%a4%a7%e6%95%b0%e6%8d%ae%e5%88%86%e6%9e%90%e5%9c%a8%e7%bb%8f%e6%b5%8e%e5%ad%a6%e5%92%8c%e9%87%91%e8%9e%8d%e5%ad%a6%e4%b8%ad%e7%9a%84%e5%ba%94%e7%94%a8+%e6%b2%88%e8%89%b3+%e9%99%88%e8%b5%9f+%e9%bb%84%e5%8d%93",
+        "/search?q=%e6%96%87%e6%9c%ac%e5%a4%a7%e6%95%b0%e6%8d%ae%e5%88%86%e6%9e%90%e5%9c%a8%e7%bb%8f%e6%b5%8e%e5%ad%a6%e5%92%8c%e9%87%91%e8%9e%8d%e5%ad%a6%e4%b8%ad%e7%9a%84%e5%ba%94%e7%94%a8+%e6%b2%88%e8%89%b3+%e9%99%88%e8%b5%9f+%e9%bb%84%e5%8d%93&filters=ex1%3a%22ez1%22&setlang=zh-cn&FORM=000017",
+        "/search?q=%e6%96%87%e6%9c%ac%e5%a4%a7%e6%95%b0%e6%8d%ae%e5%88%86%e6%9e%90%e5%9c%a8%e7%bb%8f%e6%b5%8e%e5%ad%a6%e5%92%8c%e9%87%91%e8%9e%8d%e5%ad%a6%e4%b8%ad%e7%9a%84%e5%ba%94%e7%94%a8+%e6%b2%88%e8%89%b3+%e9%99%88%e8%b5%9f+%e9%bb%84%e5%8d%93&filters=ex1%3a%22ez2%22&setlang=zh-cn&FORM=000017",
+        "/search?q=%e6%96%87%e6%9c%ac%e5%a4%a7%e6%95%b0%e6%8d%ae%e5%88%86%e6%9e%90%e5%9c%a8%e7%bb%8f%e6%b5%8e%e5%ad%a6%e5%92%8c%e9%87%91%e8%9e%8d%e5%ad%a6%e4%b8%ad%e7%9a%84%e5%ba%94%e7%94%a8+%e6%b2%88%e8%89%b3+%e9%99%88%e8%b5%9f+%e9%bb%84%e5%8d%93&filters=ex1%3a%22ez3%22&setlang=zh-cn&FORM=000017",
+        "/search?q=%e6%96%87%e6%9c%ac%e5%a4%a7%e6%95%b0%e6%8d%ae%e5%88%86%e6%9e%90%e5%9c%a8%e7%bb%8f%e6%b5%8e%e5%ad%a6%e5%92%8c%e9%87%91%e8%9e%8d%e5%ad%a6%e4%b8%ad%e7%9a%84%e5%ba%94%e7%94%a8+%e6%b2%88%e8%89%b3+%e9%99%88%e8%b5%9f+%e9%bb%84%e5%8d%93&filters=ex1%3a%22ez5_20407_20772%22&setlang=zh-cn&FORM=000017",
+        "https://www.bing.com/ck/a?!&&p=c39f3733856c87642a37c7d46a6b5d32ba2a7f223c4e46acaa196d1a61b331ecJmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=023bb930-90b4-66e9-2648-a1229142679b&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=043e9b4528b24a0e8348e71107e857e5995dfc42b75a798311fcd80781582817JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=023bb930-90b4-66e9-2648-a1229142679b&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1"
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "engine": "baidu",
+    "url": "https://www.baidu.com/s?wd=%E5%9F%BA%E4%BA%8E%E5%BE%AE%E4%BF%A1%E6%96%87%E6%9C%AC%E6%8C%96%E6%8E%98%E7%9A%84%E6%8A%95%E8%B5%84%E8%80%85%E6%83%85%E7%BB%AA%E4%B8%8E%E8%82%A1%E7%A5%A8%E5%B8%82%E5%9C%BA%E8%A1%A8%E7%8E%B0+%E7%9F%B3%E5%96%84%E5%86%B2",
+    "result": {
+      "text": "\n     \n         \n         网络不给力，请稍后重试 \n         返回首页 \n     \n     \n         \n         问题反馈 \n     \n\n \n",
+      "links": []
+    }
+  },
+  {
+    "id": 30,
+    "engine": "crossref",
+    "url": "https://api.crossref.org/works?query.bibliographic=%E5%9F%BA%E4%BA%8E%E8%82%A1%E8%AF%84%E7%9A%84%E6%8A%95%E8%B5%84%E8%80%85%E6%83%85%E7%BB%AA%E5%AF%B9%E8%82%A1%E7%A5%A8%E5%B8%82%E5%9C%BA%E7%9A%84%E5%BD%B1%E5%93%8D+%E9%83%A8%E6%85%A7&rows=3",
+    "result": [
+      {
+        "issue": "03",
+        "DOI": "10.12677/fin.2012.23017",
+        "page": "151-154",
+        "title": [
+          "The Empirical Research on the Effect of Investor Sentiment for the Stock Market of China Based on Stock Index Futures"
+        ],
+        "volume": "02",
+        "author": [
+          {
+            "given": "永泉",
+            "family": "潘",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Finance"
+        ],
+        "URL": "https://doi.org/10.12677/fin.2012.23017",
+        "published": {
+          "date-parts": [
+            [
+              2012
+            ]
+          ]
+        }
+      },
+      {
+        "issue": "02",
+        "DOI": "10.12677/orf.2024.142141",
+        "page": "352-359",
+        "title": [
+          "Study on the Impact of Investor Sentiment on Stock Yields—Based on the Analysis of the Comments of the Oriental Fortune Network SF Holding"
+        ],
+        "volume": "14",
+        "author": [
+          {
+            "given": "广林",
+            "family": "武",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Operations Research and Fuzziology"
+        ],
+        "URL": "https://doi.org/10.12677/orf.2024.142141",
+        "published": {
+          "date-parts": [
+            [
+              2024
+            ]
+          ]
+        }
+      },
+      {
+        "issue": "05",
+        "DOI": "10.12677/orf.2023.135524",
+        "page": "5231-5237",
+        "title": [
+          "The Impact of Investor Sentiment on Stock Returns Based on the Naive Bayes Algorithm"
+        ],
+        "volume": "13",
+        "author": [
+          {
+            "given": "可",
+            "family": "徐",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Operations Research and Fuzziology"
+        ],
+        "URL": "https://doi.org/10.12677/orf.2023.135524",
+        "published": {
+          "date-parts": [
+            [
+              2023
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "engine": "bing",
+    "url": "https://www.bing.com/search?q=%E4%B8%AD%E5%9B%BD%E8%82%A1%E7%A5%A8%E7%BD%91%E7%BB%9C%E8%AE%BA%E5%9D%9B%E7%9A%84%E4%BF%A1%E6%81%AF%E5%90%AB%E9%87%8F%E5%88%86%E6%9E%90+%E6%AE%B5%E6%B1%9F%E5%A8%87&setlang=zh-cn",
+    "result": {
+      "text": "跳至内容 辅助功能反馈    English 全部 AI 模式 图片 视频 地图 资讯 更多 购物 航班 工具 192,000 条结果 在新选项卡中打开链接 时间不限   wikipedia.org https://zh.m. wikipedia.org  › wiki › 中國 中國 - 维基百科，自由的百科全书 中国最早成型于 新石器时期 与 青铜时期 之间的 过渡期，由发起自黄河中游流域 黄土高原 地区的 炎黄 部落联盟 击败并整合了东方的 …     baidu.com https:// baike.baidu.com  › item › 中华人民共和国 中华人民共和国_百度百科 中华人民共和国（the People's Republic of China），简称“中国”，成立于1949年10月1日，位于亚洲东部，太平洋西岸，是工人阶级 … wikipedia.org https://zh.m. wikipedia.org  › wiki › 中华人民共和国 中华人民共和国 - 维基百科，自由的百科全书 1949年9月21日，由中国共产党為主導召开的 中国人民政治协商会议 第一次全体会议在 北平 开幕。 会议通过了具有临时 宪法 作用的 … voachinese.com https://www.voachinese.com 中国 相关媒体报道 - 美国之音中文网 17 小时之前  · 美国财政部长斯科特·贝森特 (Scott Bessent)星期二 (11月10日)在纽约表示，美国希望与中国建立“更加平衡”的经济关 … voachinese.com https://www.voachinese.com 美国之音中文网 您可靠的信息来源 17 小时之前  · 2026年11月13日《VOA今日焦点》重点新闻内容包括：美军击落伊朗无人机，否认伊朗发动新袭击并摧毁美军在巴林境 … www.gov.cn https://www.gov.cn 中国 政府网_中央人民政府门户网站 习近平同阿曼苏丹海赛姆会谈 中国共产党第二十届中央委员会第五次全体会议在京举行 中国人民银行上调金融机构外汇存款准备金率 … baidu.com https:// baike.baidu.com  › item ›  中国 中国 （世界四大文明古国之一）_百度百科 中国各族人民共同创造了光辉灿烂的文化，具有光荣的革命传统。 中国是以汉族为主体民族的多民族国家，通用汉语、汉字，汉族与 … wikipedia.org https:// www.wikipedia.org  › wiki › zh:中華人民共和國 中华人民共和国 - 维基百科，自由的百科全书 1980年中华人民共和国GDP总量仅为3053亿美元（IMF数据），经过改革开放40年的高速发展，2019年中华人民共和国GDP总量已经 … wikipedia.org https://en.m. wikipedia.org  › wiki ›  China China  -  Wikipedia The shorter form of this name is 中国; Zhōngguó, from zhōng ('central') and guó ('state'), a term first used for the demesne of the … wikipedia.org https://ja.m. wikipedia.org  › wiki › 中華人民共和国 中華人民共和国 - Wikipedia 中華人民共和国 この項目では、現在の国家について説明しています。 中国の地域・文明・歴史全般については「中国」を、1912年 … 某些结果已被删除 分页 1 2 3 下一页 隐私 条款 全部 24 小时内 一周内 一个月内 去年",
+      "links": [
+        "#",
+        "#",
+        "/?FORM=Z9FD1",
+        "javascript:void(0)",
+        "javascript:void(0)",
+        "/search?q=%e4%b8%ad%e5%9b%bd%e8%82%a1%e7%a5%a8%e7%bd%91%e7%bb%9c%e8%ae%ba%e5%9d%9b%e7%9a%84%e4%bf%a1%e6%81%af%e5%90%ab%e9%87%8f%e5%88%86%e6%9e%90+%e6%ae%b5%e6%b1%9f%e5%a8%87&setlang=en&sid=124B57FDDB0D61520D1E4FEFDA41606A",
+        "/?scope=web&FORM=HDRSC1",
+        "/copilotsearch?q=%e4%b8%ad%e5%9b%bd%e8%82%a1%e7%a5%a8%e7%bd%91%e7%bb%9c%e8%ae%ba%e5%9d%9b%e7%9a%84%e4%bf%a1%e6%81%af%e5%90%ab%e9%87%8f%e5%88%86%e6%9e%90+%e6%ae%b5%e6%b1%9f%e5%a8%87&FORM=CSSCOP",
+        "https://www.bing.com/ck/a?!&&p=eeb59f7d98b197901853935f889ff7ef0b176d52bcc4304d32b7d5ec56093623JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1L2ltYWdlcy9zZWFyY2g_cT0lZTQlYjglYWQlZTUlOWIlYmQlZTglODIlYTElZTclYTUlYTglZTclYmQlOTElZTclYmIlOWMlZTglYWUlYmElZTUlOWQlOWIlZTclOWElODQlZTQlYmYlYTElZTYlODElYWYlZTUlOTAlYWIlZTklODclOGYlZTUlODglODYlZTYlOWUlOTArJWU2JWFlJWI1JWU2JWIxJTlmJWU1JWE4JTg3JkZPUk09SERSU0My&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=a6817d0192a8566ac5945b0d25ae0fd6f9163af327523eff21f2f91d05c9d3d6JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1L3ZpZGVvcy9zZWFyY2g_cT0lZTQlYjglYWQlZTUlOWIlYmQlZTglODIlYTElZTclYTUlYTglZTclYmQlOTElZTclYmIlOWMlZTglYWUlYmElZTUlOWQlOWIlZTclOWElODQlZTQlYmYlYTElZTYlODElYWYlZTUlOTAlYWIlZTklODclOGYlZTUlODglODYlZTYlOWUlOTArJWU2JWFlJWI1JWU2JWIxJTlmJWU1JWE4JTg3JkZPUk09SERSU0Mz&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=d71977a03279b20fb75617c1e6c5287fe94992a6a59e33c8a28ca710b4c61b84JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1L21hcHM_cT0lZTQlYjglYWQlZTUlOWIlYmQlZTglODIlYTElZTclYTUlYTglZTclYmQlOTElZTclYmIlOWMlZTglYWUlYmElZTUlOWQlOWIlZTclOWElODQlZTQlYmYlYTElZTYlODElYWYlZTUlOTAlYWIlZTklODclOGYlZTUlODglODYlZTYlOWUlOTArJWU2JWFlJWI1JWU2JWIxJTlmJWU1JWE4JTg3JkZPUk09SERSU0M0&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=5524a9c15b64fb79290ef53e327d7ee354e4a4b037d22a8edbcd6b164a690800JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1L25ld3Mvc2VhcmNoP3E9JWU0JWI4JWFkJWU1JTliJWJkJWU4JTgyJWExJWU3JWE1JWE4JWU3JWJkJTkxJWU3JWJiJTljJWU4JWFlJWJhJWU1JTlkJTliJWU3JTlhJTg0JWU0JWJmJWExJWU2JTgxJWFmJWU1JTkwJWFiJWU5JTg3JThmJWU1JTg4JTg2JWU2JTllJTkwKyVlNiVhZSViNSVlNiViMSU5ZiVlNSVhOCU4NyZGT1JNPUhEUlNDNg&ntb=1",
+        "javascript:void(0);",
+        "https://www.bing.com/ck/a?!&&p=423a20632bbc154bec5128badcfc2838708935f40a3f9bb4cdd9ea99baf98d02JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1L3Nob3AvdG9waWNzP3E9JWU0JWI4JWFkJWU1JTliJWJkJWU4JTgyJWExJWU3JWE1JWE4JWU3JWJkJTkxJWU3JWJiJTljJWU4JWFlJWJhJWU1JTlkJTliJWU3JTlhJTg0JWU0JWJmJWExJWU2JTgxJWFmJWU1JTkwJWFiJWU5JTg3JThmJWU1JTg4JTg2JWU2JTllJTkwKyVlNiVhZSViNSVlNiViMSU5ZiVlNSVhOCU4NyZGT1JNPVNIT1BUQg&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=9e701c3b7f20a3f5b5237d16ca72e2a81211b75c7cbed018fbaedf5779c11da0JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1L3RyYXZlbC9zZWFyY2g_cT0lZTQlYjglYWQlZTUlOWIlYmQlZTglODIlYTElZTclYTUlYTglZTclYmQlOTElZTclYmIlOWMlZTglYWUlYmElZTUlOWQlOWIlZTclOWElODQlZTQlYmYlYTElZTYlODElYWYlZTUlOTAlYWIlZTklODclOGYlZTUlODglODYlZTYlOWUlOTArJWU2JWFlJWI1JWU2JWIxJTlmJWU1JWE4JTg3Jm09ZmxpZ2h0cyZGT1JNPUZCU0NPUA&ntb=1",
+        "javascript:void(0)",
+        "javascript:",
+        "https://www.bing.com/ck/a?!&&p=4f3005f5fab0540ab4307da82aeee72d286e26332fc843d78bda92e9ab47547dJmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1aHR0cHM6Ly96aC5tLndpa2lwZWRpYS5vcmcvd2lraS8lRTQlQjglQUQlRTUlOUMlOEI&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=4f3005f5fab0540ab4307da82aeee72d286e26332fc843d78bda92e9ab47547dJmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1aHR0cHM6Ly96aC5tLndpa2lwZWRpYS5vcmcvd2lraS8lRTQlQjglQUQlRTUlOUMlOEI&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=57cbaa3f4aac84868a93c5b9caf583ee9726374059ef8b19747fb6764a924c14JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1aHR0cHM6Ly9iYWlrZS5iYWlkdS5jb20vaXRlbS8lRTQlQjglQUQlRTUlOEQlOEUlRTQlQkElQkElRTYlQjAlOTElRTUlODUlQjElRTUlOTIlOEMlRTUlOUIlQkQvMTA2NTU0&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=57cbaa3f4aac84868a93c5b9caf583ee9726374059ef8b19747fb6764a924c14JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1aHR0cHM6Ly9iYWlrZS5iYWlkdS5jb20vaXRlbS8lRTQlQjglQUQlRTUlOEQlOEUlRTQlQkElQkElRTYlQjAlOTElRTUlODUlQjElRTUlOTIlOEMlRTUlOUIlQkQvMTA2NTU0&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=88d2aac1639658709f900c1f610755f2816ba51ad70f10a101c972211311e263JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1aHR0cHM6Ly96aC5tLndpa2lwZWRpYS5vcmcvd2lraS8lRTQlQjglQUQlRTUlOEQlOEUlRTQlQkElQkElRTYlQjAlOTElRTUlODUlQjElRTUlOTIlOEMlRTUlOUIlQkQ&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=88d2aac1639658709f900c1f610755f2816ba51ad70f10a101c972211311e263JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1aHR0cHM6Ly96aC5tLndpa2lwZWRpYS5vcmcvd2lraS8lRTQlQjglQUQlRTUlOEQlOEUlRTQlQkElQkElRTYlQjAlOTElRTUlODUlQjElRTUlOTIlOEMlRTUlOUIlQkQ&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=b3dfacaa4f8cb5f0fe19c014b8753597afe2d259bfe992bfe20a6e2e9f62452bJmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1aHR0cHM6Ly93d3cudm9hY2hpbmVzZS5jb20vei8xNzU3&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=b3dfacaa4f8cb5f0fe19c014b8753597afe2d259bfe992bfe20a6e2e9f62452bJmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1aHR0cHM6Ly93d3cudm9hY2hpbmVzZS5jb20vei8xNzU3&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=d65fe52fa76e2d91fe27ecc86ce6f04b179b030988e463663371e5d4af076bc9JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1aHR0cHM6Ly93d3cudm9hY2hpbmVzZS5jb20v&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=d65fe52fa76e2d91fe27ecc86ce6f04b179b030988e463663371e5d4af076bc9JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1aHR0cHM6Ly93d3cudm9hY2hpbmVzZS5jb20v&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=9653b160b5265a03c8b2f73bcffa92bcdd1fe0bda7ef116b48d084e85ed8d619JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1aHR0cHM6Ly93d3cuZ292LmNuLw&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=9653b160b5265a03c8b2f73bcffa92bcdd1fe0bda7ef116b48d084e85ed8d619JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1aHR0cHM6Ly93d3cuZ292LmNuLw&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=db560c46b997acc78895d4f2a69b4b61f22fdd6f9510e1ca9d0e96d5c1434790JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1aHR0cHM6Ly9iYWlrZS5iYWlkdS5jb20vaXRlbS8lRTQlQjglQUQlRTUlOUIlQkQvMTEyMjQ0NQ&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=db560c46b997acc78895d4f2a69b4b61f22fdd6f9510e1ca9d0e96d5c1434790JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1aHR0cHM6Ly9iYWlrZS5iYWlkdS5jb20vaXRlbS8lRTQlQjglQUQlRTUlOUIlQkQvMTEyMjQ0NQ&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=d63b34248e622b0fbc83fe71d038b16128b58fbc48b61a440604f9c7d518b68eJmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1aHR0cHM6Ly93d3cud2lraXBlZGlhLm9yZy93aWtpL3poOiVFNCVCOCVBRCVFOCU4RiVBRiVFNCVCQSVCQSVFNiVCMCU5MSVFNSU4NSVCMSVFNSU5MiU4QyVFNSU5QyU4Qg&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=d63b34248e622b0fbc83fe71d038b16128b58fbc48b61a440604f9c7d518b68eJmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1aHR0cHM6Ly93d3cud2lraXBlZGlhLm9yZy93aWtpL3poOiVFNCVCOCVBRCVFOCU4RiVBRiVFNCVCQSVCQSVFNiVCMCU5MSVFNSU4NSVCMSVFNSU5MiU4QyVFNSU5QyU4Qg&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=93ba668831e7b3e828aa78b0c4f5abba41877e10ae8cf93842b0dd8d1b2bde1cJmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1aHR0cHM6Ly9lbi5tLndpa2lwZWRpYS5vcmcvd2lraS9DaGluYQ&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=93ba668831e7b3e828aa78b0c4f5abba41877e10ae8cf93842b0dd8d1b2bde1cJmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1aHR0cHM6Ly9lbi5tLndpa2lwZWRpYS5vcmcvd2lraS9DaGluYQ&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=1ee549e24aa5936d8be161a4d1d8461a0c66f8799724eb36a1f72ec90cecb9d2JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1aHR0cHM6Ly9qYS5tLndpa2lwZWRpYS5vcmcvd2lraS8lRTQlQjglQUQlRTglOEYlQUYlRTQlQkElQkElRTYlQjAlOTElRTUlODUlQjElRTUlOTIlOEMlRTUlOUIlQkQ&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=1ee549e24aa5936d8be161a4d1d8461a0c66f8799724eb36a1f72ec90cecb9d2JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1aHR0cHM6Ly9qYS5tLndpa2lwZWRpYS5vcmcvd2lraS8lRTQlQjglQUQlRTglOEYlQUYlRTQlQkElQkElRTYlQjAlOTElRTUlODUlQjElRTUlOTIlOEMlRTUlOUIlQkQ&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=b40c9028d3205b573bbec3728cdf5ea33ea2efa9c035ca91b1e4deed7b99061aJmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9NjE3MzUw&ntb=1",
+        "/search?q=%e4%b8%ad%e5%9b%bd%e8%82%a1%e7%a5%a8%e7%bd%91%e7%bb%9c%e8%ae%ba%e5%9d%9b%e7%9a%84%e4%bf%a1%e6%81%af%e5%90%ab%e9%87%8f%e5%88%86%e6%9e%90+%e6%ae%b5%e6%b1%9f%e5%a8%87&setlang=zh-cn&FPIG=0889EE96D7F44F28B3DCC9D2CFE9D5A6&first=11&FORM=PERE",
+        "/search?q=%e4%b8%ad%e5%9b%bd%e8%82%a1%e7%a5%a8%e7%bd%91%e7%bb%9c%e8%ae%ba%e5%9d%9b%e7%9a%84%e4%bf%a1%e6%81%af%e5%90%ab%e9%87%8f%e5%88%86%e6%9e%90+%e6%ae%b5%e6%b1%9f%e5%a8%87&setlang=zh-cn&FPIG=0889EE96D7F44F28B3DCC9D2CFE9D5A6&first=21&FORM=PERE1",
+        "/search?q=%e4%b8%ad%e5%9b%bd%e8%82%a1%e7%a5%a8%e7%bd%91%e7%bb%9c%e8%ae%ba%e5%9d%9b%e7%9a%84%e4%bf%a1%e6%81%af%e5%90%ab%e9%87%8f%e5%88%86%e6%9e%90+%e6%ae%b5%e6%b1%9f%e5%a8%87&setlang=zh-cn&FPIG=0889EE96D7F44F28B3DCC9D2CFE9D5A6&first=11&FORM=PORE",
+        "https://www.bing.com/ck/a?!&&p=8aa53d00147956048eba962f0b04a6300868d9223e467382e2fea52af1772bcdJmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=92ef74b3ecaf308111fd769789881c7152624a39752bd52bb4cd0175733fefb0JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=080d771b-02c5-664b-0053-6f09038967b6&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1",
+        "/search?q=%e4%b8%ad%e5%9b%bd%e8%82%a1%e7%a5%a8%e7%bd%91%e7%bb%9c%e8%ae%ba%e5%9d%9b%e7%9a%84%e4%bf%a1%e6%81%af%e5%90%ab%e9%87%8f%e5%88%86%e6%9e%90+%e6%ae%b5%e6%b1%9f%e5%a8%87&setlang=zh-cn&FORM=000017&qpvt=%e4%b8%ad%e5%9b%bd%e8%82%a1%e7%a5%a8%e7%bd%91%e7%bb%9c%e8%ae%ba%e5%9d%9b%e7%9a%84%e4%bf%a1%e6%81%af%e5%90%ab%e9%87%8f%e5%88%86%e6%9e%90+%e6%ae%b5%e6%b1%9f%e5%a8%87",
+        "/search?q=%e4%b8%ad%e5%9b%bd%e8%82%a1%e7%a5%a8%e7%bd%91%e7%bb%9c%e8%ae%ba%e5%9d%9b%e7%9a%84%e4%bf%a1%e6%81%af%e5%90%ab%e9%87%8f%e5%88%86%e6%9e%90+%e6%ae%b5%e6%b1%9f%e5%a8%87&filters=ex1%3a%22ez1%22&setlang=zh-cn&FORM=000017",
+        "/search?q=%e4%b8%ad%e5%9b%bd%e8%82%a1%e7%a5%a8%e7%bd%91%e7%bb%9c%e8%ae%ba%e5%9d%9b%e7%9a%84%e4%bf%a1%e6%81%af%e5%90%ab%e9%87%8f%e5%88%86%e6%9e%90+%e6%ae%b5%e6%b1%9f%e5%a8%87&filters=ex1%3a%22ez2%22&setlang=zh-cn&FORM=000017",
+        "/search?q=%e4%b8%ad%e5%9b%bd%e8%82%a1%e7%a5%a8%e7%bd%91%e7%bb%9c%e8%ae%ba%e5%9d%9b%e7%9a%84%e4%bf%a1%e6%81%af%e5%90%ab%e9%87%8f%e5%88%86%e6%9e%90+%e6%ae%b5%e6%b1%9f%e5%a8%87&filters=ex1%3a%22ez3%22&setlang=zh-cn&FORM=000017",
+        "/search?q=%e4%b8%ad%e5%9b%bd%e8%82%a1%e7%a5%a8%e7%bd%91%e7%bb%9c%e8%ae%ba%e5%9d%9b%e7%9a%84%e4%bf%a1%e6%81%af%e5%90%ab%e9%87%8f%e5%88%86%e6%9e%90+%e6%ae%b5%e6%b1%9f%e5%a8%87&filters=ex1%3a%22ez5_20407_20772%22&setlang=zh-cn&FORM=000017"
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "engine": "crossref",
+    "url": "https://api.crossref.org/works?query.bibliographic=%E5%9F%BA%E4%BA%8E%E5%BE%AE%E4%BF%A1%E6%96%87%E6%9C%AC%E6%8C%96%E6%8E%98%E7%9A%84%E6%8A%95%E8%B5%84%E8%80%85%E6%83%85%E7%BB%AA%E4%B8%8E%E8%82%A1%E7%A5%A8%E5%B8%82%E5%9C%BA%E8%A1%A8%E7%8E%B0+%E7%9F%B3%E5%96%84%E5%86%B2&rows=3",
+    "result": [
+      {
+        "issue": "10",
+        "DOI": "10.69979/3029-2700.26.10.010",
+        "title": [
+          "投资者情绪、注意力分配与股票收益——基于股吧文本数据的实证研究"
+        ],
+        "volume": "3",
+        "container-title": [
+          "社会企业经济发展"
+        ],
+        "URL": "https://doi.org/10.69979/3029-2700.26.10.010",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              20
+            ]
+          ]
+        }
+      },
+      {
+        "issue": "4",
+        "DOI": "10.61369/er.12090",
+        "page": "8",
+        "title": [
+          "基于大数据的股票市场行为模式识别与投资策略优化"
+        ],
+        "volume": "1",
+        "author": [
+          {
+            "given": "立江",
+            "family": "郭",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Economics Research"
+        ],
+        "URL": "https://doi.org/10.61369/er.12090",
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              7,
+              20
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.31219/osf.io/tpuw3",
+        "title": [
+          "敬畏感的情绪成分分析：基于社交网络的文本挖掘"
+        ],
+        "author": [
+          {
+            "family": "YingWang",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Tingting",
+            "family": "Ku",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Shuping",
+            "family": "Xu",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Weiqiang",
+            "family": "Li",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Bo",
+            "family": "Yuan",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "URL": "https://doi.org/10.31219/osf.io/tpuw3",
+        "published": {
+          "date-parts": [
+            [
+              2018,
+              11,
+              7
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "engine": "bing",
+    "url": "https://www.bing.com/search?q=%E5%9F%BA%E4%BA%8E%E8%82%A1%E8%AF%84%E7%9A%84%E6%8A%95%E8%B5%84%E8%80%85%E6%83%85%E7%BB%AA%E5%AF%B9%E8%82%A1%E7%A5%A8%E5%B8%82%E5%9C%BA%E7%9A%84%E5%BD%B1%E5%93%8D+%E9%83%A8%E6%85%A7&setlang=zh-cn",
+    "result": {
+      "text": "跳至内容 辅助功能反馈    English 全部 AI 模式 图片 视频 地图 资讯 更多 购物 航班 工具 没有与此相关的结果:  基于股评的投资者情绪对股票市场的影响 部慧 检查拼写或尝试其他关键字 全部 24 小时内 一周内 一个月内 去年 隐私 条款",
+      "links": [
+        "#",
+        "#",
+        "/?FORM=Z9FD1",
+        "javascript:void(0)",
+        "javascript:void(0)",
+        "/search?q=%e5%9f%ba%e4%ba%8e%e8%82%a1%e8%af%84%e7%9a%84%e6%8a%95%e8%b5%84%e8%80%85%e6%83%85%e7%bb%aa%e5%af%b9%e8%82%a1%e7%a5%a8%e5%b8%82%e5%9c%ba%e7%9a%84%e5%bd%b1%e5%93%8d+%e9%83%a8%e6%85%a7&setlang=en&sid=384A48852AF7648C194C50972B5C65D2",
+        "/?scope=web&FORM=HDRSC1",
+        "/copilotsearch?q=%e5%9f%ba%e4%ba%8e%e8%82%a1%e8%af%84%e7%9a%84%e6%8a%95%e8%b5%84%e8%80%85%e6%83%85%e7%bb%aa%e5%af%b9%e8%82%a1%e7%a5%a8%e5%b8%82%e5%9c%ba%e7%9a%84%e5%bd%b1%e5%93%8d+%e9%83%a8%e6%85%a7&FORM=CSSCOP",
+        "https://www.bing.com/ck/a?!&&p=a28378f3b61548ac4c0a99c2e905ef605598d7fb70b0b97e413f6a5446c457c4JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=017e5867-1795-655d-3b49-4075163e64a9&u=a1L2ltYWdlcy9zZWFyY2g_cT0lZTUlOWYlYmElZTQlYmElOGUlZTglODIlYTElZTglYWYlODQlZTclOWElODQlZTYlOGElOTUlZTglYjUlODQlZTglODAlODUlZTYlODMlODUlZTclYmIlYWElZTUlYWYlYjklZTglODIlYTElZTclYTUlYTglZTUlYjglODIlZTUlOWMlYmElZTclOWElODQlZTUlYmQlYjElZTUlOTMlOGQrJWU5JTgzJWE4JWU2JTg1JWE3JkZPUk09SERSU0My&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=c8de80212dd329db863f7353eef6ca2bfb834e0529ef3da50c36f2b99026437eJmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=017e5867-1795-655d-3b49-4075163e64a9&u=a1L3ZpZGVvcy9zZWFyY2g_cT0lZTUlOWYlYmElZTQlYmElOGUlZTglODIlYTElZTglYWYlODQlZTclOWElODQlZTYlOGElOTUlZTglYjUlODQlZTglODAlODUlZTYlODMlODUlZTclYmIlYWElZTUlYWYlYjklZTglODIlYTElZTclYTUlYTglZTUlYjglODIlZTUlOWMlYmElZTclOWElODQlZTUlYmQlYjElZTUlOTMlOGQrJWU5JTgzJWE4JWU2JTg1JWE3JkZPUk09SERSU0Mz&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=a8a93d82c460db261998e3855622c902c9b9e6db23d5a6d508eac6bf33785e02JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=017e5867-1795-655d-3b49-4075163e64a9&u=a1L21hcHM_cT0lZTUlOWYlYmElZTQlYmElOGUlZTglODIlYTElZTglYWYlODQlZTclOWElODQlZTYlOGElOTUlZTglYjUlODQlZTglODAlODUlZTYlODMlODUlZTclYmIlYWElZTUlYWYlYjklZTglODIlYTElZTclYTUlYTglZTUlYjglODIlZTUlOWMlYmElZTclOWElODQlZTUlYmQlYjElZTUlOTMlOGQrJWU5JTgzJWE4JWU2JTg1JWE3JkZPUk09SERSU0M0&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=d7641e3318fab12f1a8fe80a8505ba1124c76d3bcac053569433dac651befc84JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=017e5867-1795-655d-3b49-4075163e64a9&u=a1L25ld3Mvc2VhcmNoP3E9JWU1JTlmJWJhJWU0JWJhJThlJWU4JTgyJWExJWU4JWFmJTg0JWU3JTlhJTg0JWU2JThhJTk1JWU4JWI1JTg0JWU4JTgwJTg1JWU2JTgzJTg1JWU3JWJiJWFhJWU1JWFmJWI5JWU4JTgyJWExJWU3JWE1JWE4JWU1JWI4JTgyJWU1JTljJWJhJWU3JTlhJTg0JWU1JWJkJWIxJWU1JTkzJThkKyVlOSU4MyVhOCVlNiU4NSVhNyZGT1JNPUhEUlNDNg&ntb=1",
+        "javascript:void(0);",
+        "https://www.bing.com/ck/a?!&&p=764207c697ab5d134bcb15165523715062ad135edf8d103cf5c479678bec9599JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=017e5867-1795-655d-3b49-4075163e64a9&u=a1L3Nob3AvdG9waWNzP3E9JWU1JTlmJWJhJWU0JWJhJThlJWU4JTgyJWExJWU4JWFmJTg0JWU3JTlhJTg0JWU2JThhJTk1JWU4JWI1JTg0JWU4JTgwJTg1JWU2JTgzJTg1JWU3JWJiJWFhJWU1JWFmJWI5JWU4JTgyJWExJWU3JWE1JWE4JWU1JWI4JTgyJWU1JTljJWJhJWU3JTlhJTg0JWU1JWJkJWIxJWU1JTkzJThkKyVlOSU4MyVhOCVlNiU4NSVhNyZGT1JNPVNIT1BUQg&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=e4ae4a6f3889e88ba1175bb4647983b9f52800eef1f4ede1676a8a25f8969a71JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=017e5867-1795-655d-3b49-4075163e64a9&u=a1L3RyYXZlbC9zZWFyY2g_cT0lZTUlOWYlYmElZTQlYmElOGUlZTglODIlYTElZTglYWYlODQlZTclOWElODQlZTYlOGElOTUlZTglYjUlODQlZTglODAlODUlZTYlODMlODUlZTclYmIlYWElZTUlYWYlYjklZTglODIlYTElZTclYTUlYTglZTUlYjglODIlZTUlOWMlYmElZTclOWElODQlZTUlYmQlYjElZTUlOTMlOGQrJWU5JTgzJWE4JWU2JTg1JWE3Jm09ZmxpZ2h0cyZGT1JNPUZCU0NPUA&ntb=1",
+        "javascript:void(0)",
+        "/search?q=%e5%9f%ba%e4%ba%8e%e8%82%a1%e8%af%84%e7%9a%84%e6%8a%95%e8%b5%84%e8%80%85%e6%83%85%e7%bb%aa%e5%af%b9%e8%82%a1%e7%a5%a8%e5%b8%82%e5%9c%ba%e7%9a%84%e5%bd%b1%e5%93%8d+%e9%83%a8%e6%85%a7&setlang=zh-cn&FORM=000017&qpvt=%e5%9f%ba%e4%ba%8e%e8%82%a1%e8%af%84%e7%9a%84%e6%8a%95%e8%b5%84%e8%80%85%e6%83%85%e7%bb%aa%e5%af%b9%e8%82%a1%e7%a5%a8%e5%b8%82%e5%9c%ba%e7%9a%84%e5%bd%b1%e5%93%8d+%e9%83%a8%e6%85%a7",
+        "/search?q=%e5%9f%ba%e4%ba%8e%e8%82%a1%e8%af%84%e7%9a%84%e6%8a%95%e8%b5%84%e8%80%85%e6%83%85%e7%bb%aa%e5%af%b9%e8%82%a1%e7%a5%a8%e5%b8%82%e5%9c%ba%e7%9a%84%e5%bd%b1%e5%93%8d+%e9%83%a8%e6%85%a7&filters=ex1%3a%22ez1%22&setlang=zh-cn&FORM=000017",
+        "/search?q=%e5%9f%ba%e4%ba%8e%e8%82%a1%e8%af%84%e7%9a%84%e6%8a%95%e8%b5%84%e8%80%85%e6%83%85%e7%bb%aa%e5%af%b9%e8%82%a1%e7%a5%a8%e5%b8%82%e5%9c%ba%e7%9a%84%e5%bd%b1%e5%93%8d+%e9%83%a8%e6%85%a7&filters=ex1%3a%22ez2%22&setlang=zh-cn&FORM=000017",
+        "/search?q=%e5%9f%ba%e4%ba%8e%e8%82%a1%e8%af%84%e7%9a%84%e6%8a%95%e8%b5%84%e8%80%85%e6%83%85%e7%bb%aa%e5%af%b9%e8%82%a1%e7%a5%a8%e5%b8%82%e5%9c%ba%e7%9a%84%e5%bd%b1%e5%93%8d+%e9%83%a8%e6%85%a7&filters=ex1%3a%22ez3%22&setlang=zh-cn&FORM=000017",
+        "/search?q=%e5%9f%ba%e4%ba%8e%e8%82%a1%e8%af%84%e7%9a%84%e6%8a%95%e8%b5%84%e8%80%85%e6%83%85%e7%bb%aa%e5%af%b9%e8%82%a1%e7%a5%a8%e5%b8%82%e5%9c%ba%e7%9a%84%e5%bd%b1%e5%93%8d+%e9%83%a8%e6%85%a7&filters=ex1%3a%22ez5_20407_20772%22&setlang=zh-cn&FORM=000017",
+        "https://www.bing.com/ck/a?!&&p=080aa67c3e82872365bd511bc563c379383f0813a2bc1076c839b1b7c04c1763JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=017e5867-1795-655d-3b49-4075163e64a9&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=cde28736694b31a2ee28bd6826bf9833aa8d86393f20c6b2a1f3e8908b12867eJmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=017e5867-1795-655d-3b49-4075163e64a9&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1"
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "engine": "bing",
+    "url": "https://www.bing.com/search?q=%E5%9F%BA%E4%BA%8E%E5%BE%AE%E4%BF%A1%E6%96%87%E6%9C%AC%E6%8C%96%E6%8E%98%E7%9A%84%E6%8A%95%E8%B5%84%E8%80%85%E6%83%85%E7%BB%AA%E4%B8%8E%E8%82%A1%E7%A5%A8%E5%B8%82%E5%9C%BA%E8%A1%A8%E7%8E%B0+%E7%9F%B3%E5%96%84%E5%86%B2&setlang=zh-cn",
+    "result": {
+      "text": "跳至内容 辅助功能反馈    English 全部 Web Mode AI 模式 图片 视频 地图 资讯 更多 购物 航班 工具 没有与此相关的结果:  基于微信文本挖掘的投资者情绪与股票市场表现 石善冲 检查拼写或尝试其他关键字 全部 24 小时内 一周内 一个月内 去年 隐私 条款",
+      "links": [
+        "#",
+        "#",
+        "/?FORM=Z9FD1",
+        "javascript:void(0)",
+        "javascript:void(0)",
+        "/search?q=%e5%9f%ba%e4%ba%8e%e5%be%ae%e4%bf%a1%e6%96%87%e6%9c%ac%e6%8c%96%e6%8e%98%e7%9a%84%e6%8a%95%e8%b5%84%e8%80%85%e6%83%85%e7%bb%aa%e4%b8%8e%e8%82%a1%e7%a5%a8%e5%b8%82%e5%9c%ba%e8%a1%a8%e7%8e%b0+%e7%9f%b3%e5%96%84%e5%86%b2&setlang=en&sid=2FD7D1013FF96A422327C9133EDF6B48",
+        "/?scope=web&FORM=HDRSC1",
+        "https://www.bing.com/ck/a?!&&p=047563a0a7e2049673ce6a56deadff7b18de9d4f11ce470c3d2bf7e8eea0704eJmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=11f9893f-63fa-6f3e-3235-912d62dc6e23&u=a1L3NlYXJjaD9xPSVlNSU5ZiViYSVlNCViYSU4ZSVlNSViZSVhZSVlNCViZiVhMSVlNiU5NiU4NyVlNiU5YyVhYyVlNiU4YyU5NiVlNiU4ZSU5OCVlNyU5YSU4NCVlNiU4YSU5NSVlOCViNSU4NCVlOCU4MCU4NSVlNiU4MyU4NSVlNyViYiVhYSVlNCViOCU4ZSVlOCU4MiVhMSVlNyVhNSVhOCVlNSViOCU4MiVlNSU5YyViYSVlOCVhMSVhOCVlNyU4ZSViMCslZTclOWYlYjMlZTUlOTYlODQlZTUlODYlYjImd2Vic2NwPTEmRk9STT1IRFJXU0M&ntb=1",
+        "/copilotsearch?q=%e5%9f%ba%e4%ba%8e%e5%be%ae%e4%bf%a1%e6%96%87%e6%9c%ac%e6%8c%96%e6%8e%98%e7%9a%84%e6%8a%95%e8%b5%84%e8%80%85%e6%83%85%e7%bb%aa%e4%b8%8e%e8%82%a1%e7%a5%a8%e5%b8%82%e5%9c%ba%e8%a1%a8%e7%8e%b0+%e7%9f%b3%e5%96%84%e5%86%b2&FORM=CSSCOP",
+        "https://www.bing.com/ck/a?!&&p=0cefa9799b6815eb0b92d81e5ad4ea5379c6182e22bc9e8f04ff03059c49e3d5JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=11f9893f-63fa-6f3e-3235-912d62dc6e23&u=a1L2ltYWdlcy9zZWFyY2g_cT0lZTUlOWYlYmElZTQlYmElOGUlZTUlYmUlYWUlZTQlYmYlYTElZTYlOTYlODclZTYlOWMlYWMlZTYlOGMlOTYlZTYlOGUlOTglZTclOWElODQlZTYlOGElOTUlZTglYjUlODQlZTglODAlODUlZTYlODMlODUlZTclYmIlYWElZTQlYjglOGUlZTglODIlYTElZTclYTUlYTglZTUlYjglODIlZTUlOWMlYmElZTglYTElYTglZTclOGUlYjArJWU3JTlmJWIzJWU1JTk2JTg0JWU1JTg2JWIyJkZPUk09SERSU0My&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=3a591da772388cd2bd56af896c55615855e9971aa682a0c9e0f76c34ac2404b5JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=11f9893f-63fa-6f3e-3235-912d62dc6e23&u=a1L3ZpZGVvcy9zZWFyY2g_cT0lZTUlOWYlYmElZTQlYmElOGUlZTUlYmUlYWUlZTQlYmYlYTElZTYlOTYlODclZTYlOWMlYWMlZTYlOGMlOTYlZTYlOGUlOTglZTclOWElODQlZTYlOGElOTUlZTglYjUlODQlZTglODAlODUlZTYlODMlODUlZTclYmIlYWElZTQlYjglOGUlZTglODIlYTElZTclYTUlYTglZTUlYjglODIlZTUlOWMlYmElZTglYTElYTglZTclOGUlYjArJWU3JTlmJWIzJWU1JTk2JTg0JWU1JTg2JWIyJkZPUk09SERSU0Mz&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=3fc321a115170429117e4e3024561c95eb1c8ce77db0e0c261424a1b5c48f2cfJmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=11f9893f-63fa-6f3e-3235-912d62dc6e23&u=a1L21hcHM_cT0lZTUlOWYlYmElZTQlYmElOGUlZTUlYmUlYWUlZTQlYmYlYTElZTYlOTYlODclZTYlOWMlYWMlZTYlOGMlOTYlZTYlOGUlOTglZTclOWElODQlZTYlOGElOTUlZTglYjUlODQlZTglODAlODUlZTYlODMlODUlZTclYmIlYWElZTQlYjglOGUlZTglODIlYTElZTclYTUlYTglZTUlYjglODIlZTUlOWMlYmElZTglYTElYTglZTclOGUlYjArJWU3JTlmJWIzJWU1JTk2JTg0JWU1JTg2JWIyJkZPUk09SERSU0M0&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=1bcaf498251d4b0f5d626c15fb2d969f5ea5dcacc241d8c661e18f0638fb621aJmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=11f9893f-63fa-6f3e-3235-912d62dc6e23&u=a1L25ld3Mvc2VhcmNoP3E9JWU1JTlmJWJhJWU0JWJhJThlJWU1JWJlJWFlJWU0JWJmJWExJWU2JTk2JTg3JWU2JTljJWFjJWU2JThjJTk2JWU2JThlJTk4JWU3JTlhJTg0JWU2JThhJTk1JWU4JWI1JTg0JWU4JTgwJTg1JWU2JTgzJTg1JWU3JWJiJWFhJWU0JWI4JThlJWU4JTgyJWExJWU3JWE1JWE4JWU1JWI4JTgyJWU1JTljJWJhJWU4JWExJWE4JWU3JThlJWIwKyVlNyU5ZiViMyVlNSU5NiU4NCVlNSU4NiViMiZGT1JNPUhEUlNDNg&ntb=1",
+        "javascript:void(0);",
+        "https://www.bing.com/ck/a?!&&p=c2fddfd7d6df124fab2df092cd3f7ef5cb31bb786c09682d9d01925253e8f4b8JmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=11f9893f-63fa-6f3e-3235-912d62dc6e23&u=a1L3Nob3AvdG9waWNzP3E9JWU1JTlmJWJhJWU0JWJhJThlJWU1JWJlJWFlJWU0JWJmJWExJWU2JTk2JTg3JWU2JTljJWFjJWU2JThjJTk2JWU2JThlJTk4JWU3JTlhJTg0JWU2JThhJTk1JWU4JWI1JTg0JWU4JTgwJTg1JWU2JTgzJTg1JWU3JWJiJWFhJWU0JWI4JThlJWU4JTgyJWExJWU3JWE1JWE4JWU1JWI4JTgyJWU1JTljJWJhJWU4JWExJWE4JWU3JThlJWIwKyVlNyU5ZiViMyVlNSU5NiU4NCVlNSU4NiViMiZGT1JNPVNIT1BUQg&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=46b75b78b62d4098b1ef2b3202d2ccb218928c02f4682a3f7746e04b02ac4beaJmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=11f9893f-63fa-6f3e-3235-912d62dc6e23&u=a1L3RyYXZlbC9zZWFyY2g_cT0lZTUlOWYlYmElZTQlYmElOGUlZTUlYmUlYWUlZTQlYmYlYTElZTYlOTYlODclZTYlOWMlYWMlZTYlOGMlOTYlZTYlOGUlOTglZTclOWElODQlZTYlOGElOTUlZTglYjUlODQlZTglODAlODUlZTYlODMlODUlZTclYmIlYWElZTQlYjglOGUlZTglODIlYTElZTclYTUlYTglZTUlYjglODIlZTUlOWMlYmElZTglYTElYTglZTclOGUlYjArJWU3JTlmJWIzJWU1JTk2JTg0JWU1JTg2JWIyJm09ZmxpZ2h0cyZGT1JNPUZCU0NPUA&ntb=1",
+        "javascript:void(0)",
+        "/search?q=%e5%9f%ba%e4%ba%8e%e5%be%ae%e4%bf%a1%e6%96%87%e6%9c%ac%e6%8c%96%e6%8e%98%e7%9a%84%e6%8a%95%e8%b5%84%e8%80%85%e6%83%85%e7%bb%aa%e4%b8%8e%e8%82%a1%e7%a5%a8%e5%b8%82%e5%9c%ba%e8%a1%a8%e7%8e%b0+%e7%9f%b3%e5%96%84%e5%86%b2&setlang=zh-cn&FORM=000017&qpvt=%e5%9f%ba%e4%ba%8e%e5%be%ae%e4%bf%a1%e6%96%87%e6%9c%ac%e6%8c%96%e6%8e%98%e7%9a%84%e6%8a%95%e8%b5%84%e8%80%85%e6%83%85%e7%bb%aa%e4%b8%8e%e8%82%a1%e7%a5%a8%e5%b8%82%e5%9c%ba%e8%a1%a8%e7%8e%b0+%e7%9f%b3%e5%96%84%e5%86%b2",
+        "/search?q=%e5%9f%ba%e4%ba%8e%e5%be%ae%e4%bf%a1%e6%96%87%e6%9c%ac%e6%8c%96%e6%8e%98%e7%9a%84%e6%8a%95%e8%b5%84%e8%80%85%e6%83%85%e7%bb%aa%e4%b8%8e%e8%82%a1%e7%a5%a8%e5%b8%82%e5%9c%ba%e8%a1%a8%e7%8e%b0+%e7%9f%b3%e5%96%84%e5%86%b2&filters=ex1%3a%22ez1%22&setlang=zh-cn&FORM=000017",
+        "/search?q=%e5%9f%ba%e4%ba%8e%e5%be%ae%e4%bf%a1%e6%96%87%e6%9c%ac%e6%8c%96%e6%8e%98%e7%9a%84%e6%8a%95%e8%b5%84%e8%80%85%e6%83%85%e7%bb%aa%e4%b8%8e%e8%82%a1%e7%a5%a8%e5%b8%82%e5%9c%ba%e8%a1%a8%e7%8e%b0+%e7%9f%b3%e5%96%84%e5%86%b2&filters=ex1%3a%22ez2%22&setlang=zh-cn&FORM=000017",
+        "/search?q=%e5%9f%ba%e4%ba%8e%e5%be%ae%e4%bf%a1%e6%96%87%e6%9c%ac%e6%8c%96%e6%8e%98%e7%9a%84%e6%8a%95%e8%b5%84%e8%80%85%e6%83%85%e7%bb%aa%e4%b8%8e%e8%82%a1%e7%a5%a8%e5%b8%82%e5%9c%ba%e8%a1%a8%e7%8e%b0+%e7%9f%b3%e5%96%84%e5%86%b2&filters=ex1%3a%22ez3%22&setlang=zh-cn&FORM=000017",
+        "/search?q=%e5%9f%ba%e4%ba%8e%e5%be%ae%e4%bf%a1%e6%96%87%e6%9c%ac%e6%8c%96%e6%8e%98%e7%9a%84%e6%8a%95%e8%b5%84%e8%80%85%e6%83%85%e7%bb%aa%e4%b8%8e%e8%82%a1%e7%a5%a8%e5%b8%82%e5%9c%ba%e8%a1%a8%e7%8e%b0+%e7%9f%b3%e5%96%84%e5%86%b2&filters=ex1%3a%22ez5_20407_20772%22&setlang=zh-cn&FORM=000017",
+        "https://www.bing.com/ck/a?!&&p=594218a0951e6fcd849796f49018784e9f38a8401dcb1d3da2b049afe82614fcJmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=11f9893f-63fa-6f3e-3235-912d62dc6e23&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1",
+        "https://www.bing.com/ck/a?!&&p=ff0f7e64ec28b9baa6b676a7c94662d1651dcd0cccaab4a54375d28aabe0138fJmltdHM9MTc5NDcwMDgwMA&ptn=3&ver=2&hsh=4&fclid=11f9893f-63fa-6f3e-3235-912d62dc6e23&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1"
+      ]
+    }
+  }
+]

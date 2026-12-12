@@ -1,0 +1,415 @@
+{
+  "output": "E:\\_Projects\\HP_Github_PJ\\undergrad-thesis-crw\\outputs\\final\\文献综述.docx",
+  "citation_groups": 53,
+  "hyperlinks": 81,
+  "bookmarks": 37,
+  "range_policy": "组合引用展开为单个序号，每个序号跳转至各自文末条目",
+  "checks": "all anchors resolve to matching references; true superscript; paragraph formatting preserved; only document.xml changed",
+  "links": [
+    {
+      "paragraph": 23,
+      "number": 1,
+      "anchor": "ReviewRef_001"
+    },
+    {
+      "paragraph": 23,
+      "number": 2,
+      "anchor": "ReviewRef_002"
+    },
+    {
+      "paragraph": 23,
+      "number": 3,
+      "anchor": "ReviewRef_003"
+    },
+    {
+      "paragraph": 24,
+      "number": 4,
+      "anchor": "ReviewRef_004"
+    },
+    {
+      "paragraph": 24,
+      "number": 5,
+      "anchor": "ReviewRef_005"
+    },
+    {
+      "paragraph": 24,
+      "number": 6,
+      "anchor": "ReviewRef_006"
+    },
+    {
+      "paragraph": 24,
+      "number": 7,
+      "anchor": "ReviewRef_007"
+    },
+    {
+      "paragraph": 28,
+      "number": 2,
+      "anchor": "ReviewRef_002"
+    },
+    {
+      "paragraph": 28,
+      "number": 8,
+      "anchor": "ReviewRef_008"
+    },
+    {
+      "paragraph": 29,
+      "number": 2,
+      "anchor": "ReviewRef_002"
+    },
+    {
+      "paragraph": 29,
+      "number": 8,
+      "anchor": "ReviewRef_008"
+    },
+    {
+      "paragraph": 30,
+      "number": 9,
+      "anchor": "ReviewRef_009"
+    },
+    {
+      "paragraph": 31,
+      "number": 10,
+      "anchor": "ReviewRef_010"
+    },
+    {
+      "paragraph": 31,
+      "number": 11,
+      "anchor": "ReviewRef_011"
+    },
+    {
+      "paragraph": 31,
+      "number": 12,
+      "anchor": "ReviewRef_012"
+    },
+    {
+      "paragraph": 32,
+      "number": 11,
+      "anchor": "ReviewRef_011"
+    },
+    {
+      "paragraph": 32,
+      "number": 12,
+      "anchor": "ReviewRef_012"
+    },
+    {
+      "paragraph": 33,
+      "number": 4,
+      "anchor": "ReviewRef_004"
+    },
+    {
+      "paragraph": 33,
+      "number": 13,
+      "anchor": "ReviewRef_013"
+    },
+    {
+      "paragraph": 34,
+      "number": 14,
+      "anchor": "ReviewRef_014"
+    },
+    {
+      "paragraph": 35,
+      "number": 6,
+      "anchor": "ReviewRef_006"
+    },
+    {
+      "paragraph": 35,
+      "number": 7,
+      "anchor": "ReviewRef_007"
+    },
+    {
+      "paragraph": 36,
+      "number": 15,
+      "anchor": "ReviewRef_015"
+    },
+    {
+      "paragraph": 36,
+      "number": 16,
+      "anchor": "ReviewRef_016"
+    },
+    {
+      "paragraph": 36,
+      "number": 17,
+      "anchor": "ReviewRef_017"
+    },
+    {
+      "paragraph": 36,
+      "number": 18,
+      "anchor": "ReviewRef_018"
+    },
+    {
+      "paragraph": 37,
+      "number": 19,
+      "anchor": "ReviewRef_019"
+    },
+    {
+      "paragraph": 37,
+      "number": 20,
+      "anchor": "ReviewRef_020"
+    },
+    {
+      "paragraph": 38,
+      "number": 15,
+      "anchor": "ReviewRef_015"
+    },
+    {
+      "paragraph": 38,
+      "number": 18,
+      "anchor": "ReviewRef_018"
+    },
+    {
+      "paragraph": 38,
+      "number": 19,
+      "anchor": "ReviewRef_019"
+    },
+    {
+      "paragraph": 38,
+      "number": 20,
+      "anchor": "ReviewRef_020"
+    },
+    {
+      "paragraph": 39,
+      "number": 21,
+      "anchor": "ReviewRef_021"
+    },
+    {
+      "paragraph": 39,
+      "number": 22,
+      "anchor": "ReviewRef_022"
+    },
+    {
+      "paragraph": 39,
+      "number": 23,
+      "anchor": "ReviewRef_023"
+    },
+    {
+      "paragraph": 39,
+      "number": 24,
+      "anchor": "ReviewRef_024"
+    },
+    {
+      "paragraph": 40,
+      "number": 25,
+      "anchor": "ReviewRef_025"
+    },
+    {
+      "paragraph": 40,
+      "number": 26,
+      "anchor": "ReviewRef_026"
+    },
+    {
+      "paragraph": 41,
+      "number": 27,
+      "anchor": "ReviewRef_027"
+    },
+    {
+      "paragraph": 41,
+      "number": 28,
+      "anchor": "ReviewRef_028"
+    },
+    {
+      "paragraph": 43,
+      "number": 1,
+      "anchor": "ReviewRef_001"
+    },
+    {
+      "paragraph": 43,
+      "number": 29,
+      "anchor": "ReviewRef_029"
+    },
+    {
+      "paragraph": 43,
+      "number": 30,
+      "anchor": "ReviewRef_030"
+    },
+    {
+      "paragraph": 43,
+      "number": 31,
+      "anchor": "ReviewRef_031"
+    },
+    {
+      "paragraph": 44,
+      "number": 1,
+      "anchor": "ReviewRef_001"
+    },
+    {
+      "paragraph": 44,
+      "number": 29,
+      "anchor": "ReviewRef_029"
+    },
+    {
+      "paragraph": 44,
+      "number": 30,
+      "anchor": "ReviewRef_030"
+    },
+    {
+      "paragraph": 44,
+      "number": 31,
+      "anchor": "ReviewRef_031"
+    },
+    {
+      "paragraph": 45,
+      "number": 32,
+      "anchor": "ReviewRef_032"
+    },
+    {
+      "paragraph": 46,
+      "number": 5,
+      "anchor": "ReviewRef_005"
+    },
+    {
+      "paragraph": 47,
+      "number": 33,
+      "anchor": "ReviewRef_033"
+    },
+    {
+      "paragraph": 47,
+      "number": 34,
+      "anchor": "ReviewRef_034"
+    },
+    {
+      "paragraph": 48,
+      "number": 35,
+      "anchor": "ReviewRef_035"
+    },
+    {
+      "paragraph": 49,
+      "number": 19,
+      "anchor": "ReviewRef_019"
+    },
+    {
+      "paragraph": 50,
+      "number": 34,
+      "anchor": "ReviewRef_034"
+    },
+    {
+      "paragraph": 50,
+      "number": 36,
+      "anchor": "ReviewRef_036"
+    },
+    {
+      "paragraph": 53,
+      "number": 1,
+      "anchor": "ReviewRef_001"
+    },
+    {
+      "paragraph": 53,
+      "number": 2,
+      "anchor": "ReviewRef_002"
+    },
+    {
+      "paragraph": 53,
+      "number": 8,
+      "anchor": "ReviewRef_008"
+    },
+    {
+      "paragraph": 53,
+      "number": 29,
+      "anchor": "ReviewRef_029"
+    },
+    {
+      "paragraph": 53,
+      "number": 30,
+      "anchor": "ReviewRef_030"
+    },
+    {
+      "paragraph": 53,
+      "number": 31,
+      "anchor": "ReviewRef_031"
+    },
+    {
+      "paragraph": 53,
+      "number": 6,
+      "anchor": "ReviewRef_006"
+    },
+    {
+      "paragraph": 53,
+      "number": 7,
+      "anchor": "ReviewRef_007"
+    },
+    {
+      "paragraph": 53,
+      "number": 15,
+      "anchor": "ReviewRef_015"
+    },
+    {
+      "paragraph": 53,
+      "number": 18,
+      "anchor": "ReviewRef_018"
+    },
+    {
+      "paragraph": 53,
+      "number": 19,
+      "anchor": "ReviewRef_019"
+    },
+    {
+      "paragraph": 53,
+      "number": 20,
+      "anchor": "ReviewRef_020"
+    },
+    {
+      "paragraph": 54,
+      "number": 6,
+      "anchor": "ReviewRef_006"
+    },
+    {
+      "paragraph": 54,
+      "number": 7,
+      "anchor": "ReviewRef_007"
+    },
+    {
+      "paragraph": 55,
+      "number": 19,
+      "anchor": "ReviewRef_019"
+    },
+    {
+      "paragraph": 55,
+      "number": 34,
+      "anchor": "ReviewRef_034"
+    },
+    {
+      "paragraph": 55,
+      "number": 36,
+      "anchor": "ReviewRef_036"
+    },
+    {
+      "paragraph": 56,
+      "number": 21,
+      "anchor": "ReviewRef_021"
+    },
+    {
+      "paragraph": 56,
+      "number": 23,
+      "anchor": "ReviewRef_023"
+    },
+    {
+      "paragraph": 56,
+      "number": 24,
+      "anchor": "ReviewRef_024"
+    },
+    {
+      "paragraph": 57,
+      "number": 25,
+      "anchor": "ReviewRef_025"
+    },
+    {
+      "paragraph": 57,
+      "number": 27,
+      "anchor": "ReviewRef_027"
+    },
+    {
+      "paragraph": 57,
+      "number": 28,
+      "anchor": "ReviewRef_028"
+    },
+    {
+      "paragraph": 57,
+      "number": 37,
+      "anchor": "ReviewRef_037"
+    },
+    {
+      "paragraph": 57,
+      "number": 37,
+      "anchor": "ReviewRef_037"
+    }
+  ]
+}

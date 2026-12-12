@@ -1,0 +1,12 @@
+template=E:\_Projects\HP_Github_PJ\undergrad-thesis-crw\template\数理学院本科毕业设计（论文）正文模板20260929.docx
+output=E:\_Projects\HP_Github_PJ\undergrad-thesis-crw\outputs\final\论文初稿_模板就地填充_基于LoRA微调的大语言模型中文金融情感分类研究.docx
+original_body_children=224
+filled_body_children=508
+original_tables=1
+filled_tables=24
+filled_headings=81
+filled_heading_sample=['第1章 绪论', '1.1 研究背景', '1.2 研究问题与研究意义', '1.2.1 研究定位与问题', '1.2.2 研究意义', '1.3 研究内容与技术路线', '1.4 研究贡献', '1.5 论文结构']
+unchanged_template_entries=47 / 50
+media_entries=21
+settings_updateFields=true
+source_main_inserted_at_template_body_anchor=true

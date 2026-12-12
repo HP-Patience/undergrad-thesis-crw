@@ -1,0 +1,2632 @@
+[
+  {
+    "query": "WeChat investor sentiment stock",
+    "url": "https://api.openalex.org/works?search=WeChat+investor+sentiment+stock&per-page=12",
+    "results": [
+      {
+        "id": "https://openalex.org/W2990922775",
+        "title": "Mining the Impact of Investor Sentiment on Stock Market from WeChat",
+        "year": 2019,
+        "doi": null,
+        "authors": [
+          "Haiyuan Zhao",
+          "Dannuo Wang",
+          "Mingyan Wang",
+          "Xinrui He",
+          "Jian Jin"
+        ],
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "url": {
+          "id": "pmh:oai:aisel.aisnet.org:whiceb2019-1026",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "https://aisel.aisnet.org/whiceb2019/61",
+          "pdf_url": "https://aisel.aisnet.org/cgi/viewcontent.cgi?article=1026&context=whiceb2019",
+          "source": {
+            "id": "https://openalex.org/S30879505",
+            "display_name": "Journal of the Association for Information Systems",
+            "issn_l": "1536-9323",
+            "issn": [
+              "1536-9323"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "abdc-a-star",
+              "anvur-scientific",
+              "cwts-core",
+              "dongbi-a",
+              "fnege-1",
+              "jufo-3",
+              "norway-2",
+              "poland-140",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310321080",
+            "host_organization_name": "Association for Information Systems",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310321080"
+            ],
+            "host_organization_lineage_names": [
+              "Association for Information Systems"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "WHICEB 2019 Proceedings",
+          "raw_type": "text"
+        }
+      },
+      {
+        "id": "https://openalex.org/W4377292358",
+        "title": "A Stock Price Prediction Model Based on Investor Sentiment and Optimized Deep Learning",
+        "year": 2023,
+        "doi": "https://doi.org/10.1109/access.2023.3278790",
+        "authors": [
+          "Guangyu Mu",
+          "Gao Nan",
+          "Yuhan Wang",
+          "Dai Li"
+        ],
+        "biblio": {
+          "volume": "11",
+          "issue": null,
+          "first_page": "51353",
+          "last_page": "51367"
+        },
+        "url": {
+          "id": "doi:10.1109/access.2023.3278790",
+          "doi": "https://doi.org/10.1109/access.2023.3278790",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1109/access.2023.3278790",
+          "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/10005208/10130578.pdf",
+          "source": {
+            "id": "https://openalex.org/S2485537415",
+            "display_name": "IEEE Access",
+            "issn_l": "2169-3536",
+            "issn": [
+              "2169-3536"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "is_core": true,
+            "listed_in": [
+              "anvur-scientific",
+              "cwts-core",
+              "doaj",
+              "jufo-1",
+              "ki-jl-1",
+              "norway-1",
+              "oarl",
+              "poland-100",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310319808",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310319808"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by-nc-nd",
+          "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "IEEE Access",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W4321378703",
+        "title": "The evolution of studies on social media sentiment in the stock market: Insights from bibliometric analysis",
+        "year": 2023,
+        "doi": "https://doi.org/10.1016/j.sciaf.2023.e01596",
+        "authors": [
+          "Kingstone Nyakurukwa",
+          "Yudhvir Seetharam"
+        ],
+        "biblio": {
+          "volume": "20",
+          "issue": null,
+          "first_page": "e01596",
+          "last_page": "e01596"
+        },
+        "url": {
+          "id": "doi:10.1016/j.sciaf.2023.e01596",
+          "doi": "https://doi.org/10.1016/j.sciaf.2023.e01596",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1016/j.sciaf.2023.e01596",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4210198261",
+            "display_name": "Scientific African",
+            "issn_l": "2468-2276",
+            "issn": [
+              "2468-2276"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core",
+              "doaj",
+              "dongbi-d",
+              "jufo-1",
+              "norway-1",
+              "poland-20",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by-nc-nd",
+          "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Scientific African",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W4280611691",
+        "title": "Investor Sentiment and Stock Market Reactions to COVID‐19: Evidence from China",
+        "year": 2022,
+        "doi": "https://doi.org/10.1155/2022/8413916",
+        "authors": [
+          "Lin Sun",
+          "Wei Xiang Shi"
+        ],
+        "biblio": {
+          "volume": "2022",
+          "issue": "1",
+          "first_page": null,
+          "last_page": null
+        },
+        "url": {
+          "id": "doi:10.1155/2022/8413916",
+          "doi": "https://doi.org/10.1155/2022/8413916",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1155/2022/8413916",
+          "pdf_url": "https://downloads.hindawi.com/journals/ddns/2022/8413916.pdf",
+          "source": {
+            "id": "https://openalex.org/S130298280",
+            "display_name": "Discrete Dynamics in Nature and Society",
+            "issn_l": "1026-0226",
+            "issn": [
+              "1026-0226",
+              "1607-887X"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "is_core": true,
+            "listed_in": [
+              "anvur-scientific",
+              "cwts-core",
+              "doaj",
+              "dongbi-d",
+              "jufo-1",
+              "ki-jl-1",
+              "norway-1",
+              "poland-40",
+              "russia-white-list-2"
+            ],
+            "host_organization": "https://openalex.org/P4310319869",
+            "host_organization_name": "Hindawi Publishing Corporation",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310319869",
+              "https://openalex.org/P4310320595"
+            ],
+            "host_organization_lineage_names": [
+              "Hindawi Publishing Corporation",
+              "Wiley"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Discrete Dynamics in Nature and Society",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W4402606407",
+        "title": "A STOCK PRICE PREDICTION MODEL BASED ON INVESTOR SENTIMENT AND OPTIMIZED DEEP LEARNING",
+        "year": 2024,
+        "doi": "https://doi.org/10.36893/ijiemr/2024/v13/i09/7",
+        "authors": [
+          "Mr. Vijay Kumar L",
+          "P. Usha Sri",
+          "Penneru Shaswathi Sanjana",
+          "L. Harshini"
+        ],
+        "biblio": {
+          "volume": "13",
+          "issue": "09",
+          "first_page": "52",
+          "last_page": "61"
+        },
+        "url": {
+          "id": "doi:10.36893/ijiemr/2024/v13/i09/7",
+          "doi": "https://doi.org/10.36893/ijiemr/2024/v13/i09/7",
+          "is_oa": true,
+          "landing_page_url": "http://doi.org/10.36893/ijiemr/2024/v13/i09/7",
+          "pdf_url": "https://doi.org/10.36893/ijiemr/2024/v13/i09/7",
+          "source": {
+            "id": "https://openalex.org/S4210184960",
+            "display_name": "International Journal For Innovative Engineering and Management Research",
+            "issn_l": "2456-5083",
+            "issn": [
+              "2456-5083"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "International Journal For Innovative Engineering and Management Research",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W4409338894",
+        "title": "Investor sentiment and stock price crash risk: internal control as a mediator in Chinese markets",
+        "year": 2025,
+        "doi": "https://doi.org/10.54254/2977-5701/2025.22013",
+        "authors": [
+          "Rui Liu",
+          "Rui Li"
+        ],
+        "biblio": {
+          "volume": "18",
+          "issue": "2",
+          "first_page": "52",
+          "last_page": "60"
+        },
+        "url": {
+          "id": "doi:10.54254/2977-5701/2025.22013",
+          "doi": "https://doi.org/10.54254/2977-5701/2025.22013",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.54254/2977-5701/2025.22013",
+          "pdf_url": "https://www.ewadirect.com/journal/jaeps/article/view/22013/pdf",
+          "source": {
+            "id": "https://openalex.org/S5407040235",
+            "display_name": "Journal of Applied Economics and Policy Studies",
+            "issn_l": "2977-5701",
+            "issn": [
+              "2977-5701",
+              "2977-571X"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Journal of Applied Economics and Policy Studies",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W3211156182",
+        "title": "The Impact of Investor Sentiment on IPO Underpricing",
+        "year": 2021,
+        "doi": "https://doi.org/10.2991/assehr.k.211020.335",
+        "authors": [
+          "Beiyi Chen",
+          "Jingyi Liu",
+          "Borui Zhu"
+        ],
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "url": {
+          "id": "doi:10.2991/assehr.k.211020.335",
+          "doi": "https://doi.org/10.2991/assehr.k.211020.335",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.2991/assehr.k.211020.335",
+          "pdf_url": "https://www.atlantis-press.com/article/125961698.pdf",
+          "source": {
+            "id": "https://openalex.org/S4393919366",
+            "display_name": "Advances in Social Science, Education and Humanities Research/Advances in social science, education and humanities research",
+            "issn_l": "2731-8060",
+            "issn": [
+              "2731-8060",
+              "2352-5398"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "is_core": false,
+            "listed_in": [
+              "ddh",
+              "doaj",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310315540",
+            "host_organization_name": "Atlantis Press",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310315540"
+            ],
+            "host_organization_lineage_names": [
+              "Atlantis Press"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by-nc",
+          "license_id": "https://openalex.org/licenses/cc-by-nc",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Advances in Social Science, Education and Humanities Research",
+          "raw_type": "proceedings-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W4388535406",
+        "title": "Research on Investor Sentiment and Its Impact on the Market for Stocks",
+        "year": 2023,
+        "doi": "https://doi.org/10.54254/2754-1169/38/20231896",
+        "authors": [
+          "Ziyu Song"
+        ],
+        "biblio": {
+          "volume": "38",
+          "issue": "1",
+          "first_page": "121",
+          "last_page": "127"
+        },
+        "url": {
+          "id": "doi:10.54254/2754-1169/38/20231896",
+          "doi": "https://doi.org/10.54254/2754-1169/38/20231896",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.54254/2754-1169/38/20231896",
+          "pdf_url": "https://www.ewadirect.com/proceedings/aemps/article/view/6052/pdf",
+          "source": {
+            "id": "https://openalex.org/S4387278942",
+            "display_name": "Advances in Economics Management and Political Sciences",
+            "issn_l": "2754-1169",
+            "issn": [
+              "2754-1169",
+              "2754-1177"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core"
+            ],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Advances in Economics, Management and Political Sciences",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W4415916630",
+        "title": "The Impact of Media on Stock Trend by Considering Form, Content, Sentiment and Types",
+        "year": 2025,
+        "doi": "https://doi.org/10.54254/2754-1169/2025.bl29246",
+        "authors": [
+          "Anni Huang"
+        ],
+        "biblio": {
+          "volume": "235",
+          "issue": "1",
+          "first_page": "201",
+          "last_page": "208"
+        },
+        "url": {
+          "id": "doi:10.54254/2754-1169/2025.bl29246",
+          "doi": "https://doi.org/10.54254/2754-1169/2025.bl29246",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.54254/2754-1169/2025.bl29246",
+          "pdf_url": "https://www.ewadirect.com/proceedings/aemps/article/view/29246/pdf",
+          "source": {
+            "id": "https://openalex.org/S4387278942",
+            "display_name": "Advances in Economics Management and Political Sciences",
+            "issn_l": "2754-1169",
+            "issn": [
+              "2754-1169",
+              "2754-1177"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core"
+            ],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Advances in Economics, Management and Political Sciences",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W4391224829",
+        "title": "Stock Investors' Preferences on Stock Forum Topics Based on FNS-LDA2vec",
+        "year": 2024,
+        "doi": "https://doi.org/10.4108/eai.27-10-2023.2341922",
+        "authors": [
+          "Ganglong Duan",
+          "MING-YUE JIANG",
+          "Jinkai Zhang"
+        ],
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "url": {
+          "id": "doi:10.4108/eai.27-10-2023.2341922",
+          "doi": "https://doi.org/10.4108/eai.27-10-2023.2341922",
+          "is_oa": true,
+          "landing_page_url": "http://dx.doi.org/10.4108/eai.27-10-2023.2341922",
+          "pdf_url": "http://eudl.eu/pdf/10.4108/eai.27-10-2023.2341922",
+          "source": {
+            "id": "https://openalex.org/S7407096453",
+            "display_name": "International Conference on Economic Management and Big Data Application (ICEMBDA)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Proceedings of the 4th International Conference on Economic Management and Big Data Applications, ICEMBDA 2023, October 27–29, 2023, Tianjin, China",
+          "raw_type": "proceedings-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W3171028084",
+        "title": "The Influence of Investor Emotion on the Stock Market: Evidence from an Infectious Disease Model",
+        "year": 2021,
+        "doi": "https://doi.org/10.1155/2021/5520276",
+        "authors": [
+          "Yutao Chen",
+          "Shuzhen Zhu",
+          "Haoyuan He"
+        ],
+        "biblio": {
+          "volume": "2021",
+          "issue": null,
+          "first_page": "1",
+          "last_page": "12"
+        },
+        "url": {
+          "id": "doi:10.1155/2021/5520276",
+          "doi": "https://doi.org/10.1155/2021/5520276",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1155/2021/5520276",
+          "pdf_url": "https://downloads.hindawi.com/journals/ddns/2021/5520276.pdf",
+          "source": {
+            "id": "https://openalex.org/S130298280",
+            "display_name": "Discrete Dynamics in Nature and Society",
+            "issn_l": "1026-0226",
+            "issn": [
+              "1026-0226",
+              "1607-887X"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "is_core": true,
+            "listed_in": [
+              "anvur-scientific",
+              "cwts-core",
+              "doaj",
+              "dongbi-d",
+              "jufo-1",
+              "ki-jl-1",
+              "norway-1",
+              "poland-40",
+              "russia-white-list-2"
+            ],
+            "host_organization": "https://openalex.org/P4310319869",
+            "host_organization_name": "Hindawi Publishing Corporation",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310319869",
+              "https://openalex.org/P4310320595"
+            ],
+            "host_organization_lineage_names": [
+              "Hindawi Publishing Corporation",
+              "Wiley"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Discrete Dynamics in Nature and Society",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W4239346676",
+        "title": "Research on the Influence and Risk of Online Investor Sentiment on GEM Stock Price under the Background of Big Data",
+        "year": 2020,
+        "doi": "https://doi.org/10.25236/icbdem.2020.041",
+        "authors": [
+          "Yuming Zhang"
+        ],
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "url": {
+          "id": "doi:10.25236/icbdem.2020.041",
+          "doi": "https://doi.org/10.25236/icbdem.2020.041",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.25236/icbdem.2020.041",
+          "pdf_url": "http://webofproceedings.org/proceedings_series/ECOM/ICBDEM 2020/ICBDEM20041.pdf",
+          "source": {
+            "id": "https://openalex.org/S7407105162",
+            "display_name": "International Conference on Big Data Application & Economic Management (ICBDEM)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "2020 International Conference on Big Data Application &amp; Economic Management (ICBDEM 2020)",
+          "raw_type": "proceedings-article"
+        }
+      }
+    ]
+  },
+  {
+    "query": "WeChat text mining stock market performance",
+    "url": "https://api.openalex.org/works?search=WeChat+text+mining+stock+market+performance&per-page=12",
+    "results": [
+      {
+        "id": "https://openalex.org/W2990922775",
+        "title": "Mining the Impact of Investor Sentiment on Stock Market from WeChat",
+        "year": 2019,
+        "doi": null,
+        "authors": [
+          "Haiyuan Zhao",
+          "Dannuo Wang",
+          "Mingyan Wang",
+          "Xinrui He",
+          "Jian Jin"
+        ],
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "url": {
+          "id": "pmh:oai:aisel.aisnet.org:whiceb2019-1026",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "https://aisel.aisnet.org/whiceb2019/61",
+          "pdf_url": "https://aisel.aisnet.org/cgi/viewcontent.cgi?article=1026&context=whiceb2019",
+          "source": {
+            "id": "https://openalex.org/S30879505",
+            "display_name": "Journal of the Association for Information Systems",
+            "issn_l": "1536-9323",
+            "issn": [
+              "1536-9323"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "abdc-a-star",
+              "anvur-scientific",
+              "cwts-core",
+              "dongbi-a",
+              "fnege-1",
+              "jufo-3",
+              "norway-2",
+              "poland-140",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310321080",
+            "host_organization_name": "Association for Information Systems",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310321080"
+            ],
+            "host_organization_lineage_names": [
+              "Association for Information Systems"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "WHICEB 2019 Proceedings",
+          "raw_type": "text"
+        }
+      },
+      {
+        "id": "https://openalex.org/W4320350346",
+        "title": "Deep learning based Chinese text sentiment mining and stock market correlation research",
+        "year": 2022,
+        "doi": "https://doi.org/10.48550/arxiv.2205.04743",
+        "authors": [
+          "Chenrui Zhang"
+        ],
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "url": {
+          "id": "pmh:oai:RePEc:arx:papers:2205.04743",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "http://arxiv.org/pdf/2205.04743",
+          "pdf_url": "http://arxiv.org/pdf/2205.04743",
+          "source": {
+            "id": "https://openalex.org/S4306401271",
+            "display_name": "RePEc: Research Papers in Economics",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/I77793887",
+            "host_organization_name": "Federal Reserve Bank of St. Louis",
+            "host_organization_lineage": [
+              "https://openalex.org/I77793887"
+            ],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "preprint"
+        }
+      },
+      {
+        "id": "https://openalex.org/W3210308774",
+        "title": "A Systematic Study on Sentiment Analysis based on Text Mining and Deep learning for Predictions in Stock Market Trends Through Social and News Media Data",
+        "year": 2021,
+        "doi": "https://doi.org/10.22214/ijraset.2021.38662",
+        "authors": [
+          "Suvigya Jain"
+        ],
+        "biblio": {
+          "volume": "9",
+          "issue": "10",
+          "first_page": "1589",
+          "last_page": "1593"
+        },
+        "url": {
+          "id": "doi:10.22214/ijraset.2021.38662",
+          "doi": "https://doi.org/10.22214/ijraset.2021.38662",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.22214/ijraset.2021.38662",
+          "pdf_url": "https://doi.org/10.22214/ijraset.2021.38662",
+          "source": {
+            "id": "https://openalex.org/S2764566388",
+            "display_name": "International Journal for Research in Applied Science and Engineering Technology",
+            "issn_l": "2321-9653",
+            "issn": [
+              "2321-9653"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/P4322614460",
+            "host_organization_name": "International Journal for Research in Applied Science and Engineering Technology (IJRASET)",
+            "host_organization_lineage": [
+              "https://openalex.org/P4322614460"
+            ],
+            "host_organization_lineage_names": [
+              "International Journal for Research in Applied Science and Engineering Technology (IJRASET)"
+            ],
+            "type": "journal"
+          },
+          "license": "other-oa",
+          "license_id": "https://openalex.org/licenses/other-oa",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "International Journal for Research in Applied Science and Engineering Technology",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W4382117966",
+        "title": "Research on Text Recognition System of Logistics Enterprise Policy Based on Text Mining",
+        "year": 2023,
+        "doi": "https://doi.org/10.4108/eai.6-1-2023.2330301",
+        "authors": [
+          "Jiahui Wang",
+          "Yidi Wang",
+          "Limei Xu"
+        ],
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "url": {
+          "id": "doi:10.4108/eai.6-1-2023.2330301",
+          "doi": "https://doi.org/10.4108/eai.6-1-2023.2330301",
+          "is_oa": true,
+          "landing_page_url": "http://dx.doi.org/10.4108/eai.6-1-2023.2330301",
+          "pdf_url": "http://eudl.eu/pdf/10.4108/eai.6-1-2023.2330301",
+          "source": {
+            "id": "https://openalex.org/S4363608892",
+            "display_name": "International Conference on Big Data Economy and Digital Management (BDEDM)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "conference"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Proceedings of the 2nd International Conference on Big Data Economy and Digital Management, BDEDM 2023, January 6-8, 2023, Changsha, China",
+          "raw_type": "proceedings-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W4226352560",
+        "title": "A WeChat Official Account Reading Quantity Prediction Model Based on Text and Image Feature Extraction",
+        "year": 2022,
+        "doi": "https://doi.org/10.1109/access.2022.3157715",
+        "authors": [
+          "Zijian Bai",
+          "Shuangyi Ma",
+          "Geng Li"
+        ],
+        "biblio": {
+          "volume": "10",
+          "issue": null,
+          "first_page": "28348",
+          "last_page": "28360"
+        },
+        "url": {
+          "id": "doi:10.1109/access.2022.3157715",
+          "doi": "https://doi.org/10.1109/access.2022.3157715",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1109/access.2022.3157715",
+          "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/9668973/09729805.pdf",
+          "source": {
+            "id": "https://openalex.org/S2485537415",
+            "display_name": "IEEE Access",
+            "issn_l": "2169-3536",
+            "issn": [
+              "2169-3536"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "is_core": true,
+            "listed_in": [
+              "anvur-scientific",
+              "cwts-core",
+              "doaj",
+              "jufo-1",
+              "ki-jl-1",
+              "norway-1",
+              "oarl",
+              "poland-100",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310319808",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310319808"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "IEEE Access",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W3094489852",
+        "title": "The influence of COVID-19 on agricultural economy and emergency mitigation measures in China: A text mining analysis",
+        "year": 2020,
+        "doi": "https://doi.org/10.1371/journal.pone.0241167",
+        "authors": [
+          "Dan Pan",
+          "Jiaqing Yang",
+          "Guzhen Zhou",
+          "Fanbin Kong"
+        ],
+        "biblio": {
+          "volume": "15",
+          "issue": "10",
+          "first_page": "e0241167",
+          "last_page": "e0241167"
+        },
+        "url": {
+          "id": "doi:10.1371/journal.pone.0241167",
+          "doi": "https://doi.org/10.1371/journal.pone.0241167",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1371/journal.pone.0241167",
+          "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241167&type=printable",
+          "source": {
+            "id": "https://openalex.org/S202381698",
+            "display_name": "PLoS ONE",
+            "issn_l": "1932-6203",
+            "issn": [
+              "1932-6203"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "is_core": true,
+            "listed_in": [
+              "anvur-class-a",
+              "anvur-scientific",
+              "cwts-core",
+              "doaj",
+              "dongbi-c",
+              "doyens",
+              "erih-plus",
+              "jufo-1",
+              "ki-jl-1",
+              "medline",
+              "norway-1",
+              "poland-100",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310315706",
+            "host_organization_name": "Public Library of Science",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310315706"
+            ],
+            "host_organization_lineage_names": [
+              "Public Library of Science"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "PLOS ONE",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W3030230423",
+        "title": "The Forecasting Sales Volume and Satisfaction of Organic Products through Text Mining on Web Customer Reviews",
+        "year": 2020,
+        "doi": "https://doi.org/10.3390/su12114383",
+        "authors": [
+          "Fang Lyu",
+          "Jaewon Royce Choi"
+        ],
+        "biblio": {
+          "volume": "12",
+          "issue": "11",
+          "first_page": "4383",
+          "last_page": "4383"
+        },
+        "url": {
+          "id": "doi:10.3390/su12114383",
+          "doi": "https://doi.org/10.3390/su12114383",
+          "is_oa": true,
+          "landing_page_url": "http://dx.doi.org/10.3390/su12114383",
+          "pdf_url": "https://www.mdpi.com/2071-1050/12/11/4383/pdf?version=1591101714",
+          "source": {
+            "id": "https://openalex.org/S10134376",
+            "display_name": "Sustainability",
+            "issn_l": "2071-1050",
+            "issn": [
+              "2071-1050"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "anvur-class-a",
+              "anvur-scientific",
+              "cwts-core",
+              "poland-100",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310310987",
+            "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310310987"
+            ],
+            "host_organization_lineage_names": [
+              "Multidisciplinary Digital Publishing Institute"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Sustainability",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W2972271253",
+        "title": "Assessment of Career Adaptability: Combining Text Mining and Item Response Theory Method",
+        "year": 2019,
+        "doi": "https://doi.org/10.1109/access.2019.2938777",
+        "authors": [
+          "Lihui Zhang",
+          "Gancheng Zhu",
+          "Shujie Zhang",
+          "Xiangping Zhan",
+          "Jun Wang",
+          "Weixuan Meng",
+          "Xin Fang",
+          "Peng Wang"
+        ],
+        "biblio": {
+          "volume": "7",
+          "issue": null,
+          "first_page": "125893",
+          "last_page": "125908"
+        },
+        "url": {
+          "id": "doi:10.1109/access.2019.2938777",
+          "doi": "https://doi.org/10.1109/access.2019.2938777",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1109/access.2019.2938777",
+          "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/8600701/08822715.pdf",
+          "source": {
+            "id": "https://openalex.org/S2485537415",
+            "display_name": "IEEE Access",
+            "issn_l": "2169-3536",
+            "issn": [
+              "2169-3536"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "is_core": true,
+            "listed_in": [
+              "anvur-scientific",
+              "cwts-core",
+              "doaj",
+              "jufo-1",
+              "ki-jl-1",
+              "norway-1",
+              "oarl",
+              "poland-100",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310319808",
+            "host_organization_name": "Institute of Electrical and Electronics Engineers",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310319808"
+            ],
+            "host_organization_lineage_names": [
+              "Institute of Electrical and Electronics Engineers"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "IEEE Access",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W4323907155",
+        "title": "Research on measurement and disequilibrium of manufacturing digital transformation: Based on the text mining data of A-share listed companies",
+        "year": 2023,
+        "doi": "https://doi.org/10.3934/dsfe.2023003",
+        "authors": [
+          "Chong Li",
+          "Guoqiong Long",
+          "Shuai Li"
+        ],
+        "biblio": {
+          "volume": "3",
+          "issue": "1",
+          "first_page": "30",
+          "last_page": "54"
+        },
+        "url": {
+          "id": "doi:10.3934/dsfe.2023003",
+          "doi": "https://doi.org/10.3934/dsfe.2023003",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.3934/dsfe.2023003",
+          "pdf_url": "http://www.aimspress.com/aimspress-data/dsfe/2023/1/PDF/DSFE-03-01-003.pdf",
+          "source": {
+            "id": "https://openalex.org/S4210231521",
+            "display_name": "Data Science in Finance and Economics",
+            "issn_l": "2769-2140",
+            "issn": [
+              "2769-2140"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core",
+              "norway-1"
+            ],
+            "host_organization": "https://openalex.org/P4310315844",
+            "host_organization_name": "American Institute of Mathematical Sciences",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310315844"
+            ],
+            "host_organization_lineage_names": [
+              "American Institute of Mathematical Sciences"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by-nc-sa",
+          "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Data Science in Finance and Economics",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W4386345534",
+        "title": "The effects of enterprises' attention to digital economy on innovation and cost control: Evidence from A-stock market of China",
+        "year": 2023,
+        "doi": "https://doi.org/10.1016/j.jik.2023.100415",
+        "authors": [
+          "Qinqin Wu",
+          "Sikandar Ali Qalati",
+          "Rana Yassir Hussain",
+          "Hira Irshad",
+          "Kayhan Tajeddini",
+          "Faiza Siddique",
+          "Thilini Chathurika Gamage"
+        ],
+        "biblio": {
+          "volume": "8",
+          "issue": "4",
+          "first_page": "100415",
+          "last_page": "100415"
+        },
+        "url": {
+          "id": "doi:10.1016/j.jik.2023.100415",
+          "doi": "https://doi.org/10.1016/j.jik.2023.100415",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.1016/j.jik.2023.100415",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S2898307581",
+            "display_name": "Journal of Innovation & Knowledge",
+            "issn_l": "2444-569X",
+            "issn": [
+              "2444-569X",
+              "2530-7614"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "is_core": true,
+            "listed_in": [
+              "abdc-c",
+              "anvur-class-a",
+              "anvur-scientific",
+              "cwts-core",
+              "doaj",
+              "erih-plus",
+              "fnege-3",
+              "jufo-1",
+              "norway-1",
+              "poland-100",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310320990",
+            "host_organization_name": "Elsevier BV",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320990"
+            ],
+            "host_organization_lineage_names": [
+              "Elsevier BV"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by-nc-nd",
+          "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Journal of Innovation &amp; Knowledge",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W4401590894",
+        "title": "Research on How Social Media Sentiment Affects the Stock Market",
+        "year": 2024,
+        "doi": "https://doi.org/10.54254/2754-1169/96/2024mur0077",
+        "authors": [
+          "Yixuan Cao"
+        ],
+        "biblio": {
+          "volume": "96",
+          "issue": "1",
+          "first_page": "143",
+          "last_page": "153"
+        },
+        "url": {
+          "id": "doi:10.54254/2754-1169/96/2024mur0077",
+          "doi": "https://doi.org/10.54254/2754-1169/96/2024mur0077",
+          "is_oa": true,
+          "landing_page_url": "http://dx.doi.org/10.54254/2754-1169/96/2024mur0077",
+          "pdf_url": "https://aemps.ewapub.com/article/view/14999.pdf",
+          "source": {
+            "id": "https://openalex.org/S4387278942",
+            "display_name": "Advances in Economics Management and Political Sciences",
+            "issn_l": "2754-1169",
+            "issn": [
+              "2754-1169",
+              "2754-1177"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core"
+            ],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Advances in Economics, Management and Political Sciences",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W4285385878",
+        "title": "News Text Mining-Based Business Sentiment Analysis and Its Significance in Economy",
+        "year": 2022,
+        "doi": "https://doi.org/10.3389/fpsyg.2022.918447",
+        "authors": [
+          "Ming–Hsuan Yang",
+          "Binghan Jiang",
+          "Yi‐Min Wang",
+          "Tianyu Hao",
+          "Yuankun Liu"
+        ],
+        "biblio": {
+          "volume": "13",
+          "issue": null,
+          "first_page": "918447",
+          "last_page": "918447"
+        },
+        "url": {
+          "id": "doi:10.3389/fpsyg.2022.918447",
+          "doi": "https://doi.org/10.3389/fpsyg.2022.918447",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.3389/fpsyg.2022.918447",
+          "pdf_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2022.918447/pdf",
+          "source": {
+            "id": "https://openalex.org/S9692511",
+            "display_name": "Frontiers in Psychology",
+            "issn_l": "1664-1078",
+            "issn": [
+              "1664-1078"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "is_core": true,
+            "listed_in": [
+              "anvur-class-a",
+              "anvur-scientific",
+              "cwts-core",
+              "doaj",
+              "erih-plus",
+              "jufo-1",
+              "ki-jl-1",
+              "norway-1",
+              "poland-70",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310320527",
+            "host_organization_name": "Frontiers Media",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320527"
+            ],
+            "host_organization_lineage_names": [
+              "Frontiers Media"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Frontiers in Psychology",
+          "raw_type": "journal-article"
+        }
+      }
+    ]
+  },
+  {
+    "query": "WeChat investor sentiment stock 1404 1412",
+    "url": "https://api.crossref.org/works?query.bibliographic=WeChat+investor+sentiment+stock+1404+1412&rows=8",
+    "results": [
+      {
+        "title": [
+          "Investor sentiment and stock return : evidience in Vietnam stock market"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-3306-0283",
+            "authenticated-orcid": false,
+            "given": "Thi Nha Truc",
+            "family": "Phan",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "id": [
+                  {
+                    "id": "https://ror.org/035xkbk20",
+                    "id-type": "ROR",
+                    "asserted-by": "publisher"
+                  }
+                ],
+                "name": "Aix-Marseille"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": null,
+        "DOI": "10.70675/94253deez5ac9z4bd8z85b2z1a5b00c15df8",
+        "page": null,
+        "volume": null,
+        "issue": null,
+        "container-title": null
+      },
+      {
+        "title": [
+          "Investor Sentiment and Stock Market Liquidity"
+        ],
+        "author": [
+          {
+            "given": "Shuming",
+            "family": "Liu",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2007
+            ]
+          ]
+        },
+        "DOI": "10.2139/ssrn.973860",
+        "page": null,
+        "volume": null,
+        "issue": null,
+        "container-title": null
+      },
+      {
+        "title": [
+          "Investor Sentiment in the Stock Market"
+        ],
+        "author": [
+          {
+            "given": "Malcolm",
+            "family": "Baker",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Jeffrey",
+            "family": "Wurgler",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2007,
+              6
+            ]
+          ]
+        },
+        "DOI": "10.3386/w13189",
+        "page": null,
+        "volume": null,
+        "issue": null,
+        "container-title": null
+      },
+      {
+        "title": [
+          "Expected Earnings Growth, Stock Valuation and Investor Sentiment"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-3007-4516",
+            "authenticated-orcid": true,
+            "given": "Zhan",
+            "family": "Gao",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2011
+            ]
+          ]
+        },
+        "DOI": "10.2139/ssrn.1928508",
+        "page": null,
+        "volume": null,
+        "issue": null,
+        "container-title": null
+      },
+      {
+        "title": [
+          "Impact of Investor Sentiment on Stock Market Performance in Telangana"
+        ],
+        "author": null,
+        "published": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        },
+        "DOI": "10.66668/rfm.v34i2.302",
+        "page": null,
+        "volume": null,
+        "issue": null,
+        "container-title": null
+      },
+      {
+        "title": [
+          "Investor sentiment effect in european stock markets"
+        ],
+        "author": [
+          {
+            "given": "Elena",
+            "family": "Ferrer Zubiate",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2017,
+              4,
+              26
+            ]
+          ]
+        },
+        "DOI": "10.22429/euc2020.005",
+        "page": null,
+        "volume": null,
+        "issue": null,
+        "container-title": null
+      },
+      {
+        "title": [
+          "The trading volume trend, investor sentiment, and stock returns"
+        ],
+        "author": [
+          {
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Yung-Chou",
+            "family": "Lei",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Louisiana State University and Agricultural and Mechanical College"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "published": null,
+        "DOI": "10.31390/gradschool_dissertations.2012",
+        "page": null,
+        "volume": null,
+        "issue": null,
+        "container-title": null
+      },
+      {
+        "title": [
+          "Do Personal Consumption Expenditures Reflect Investor Stock Sentiment?"
+        ],
+        "author": [
+          {
+            "given": "KhasadYahu",
+            "family": "ZarBabal",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2013
+            ]
+          ]
+        },
+        "DOI": "10.2139/ssrn.2320065",
+        "page": null,
+        "volume": null,
+        "issue": null,
+        "container-title": null
+      }
+    ]
+  },
+  {
+    "query": "Shi Shanchong investor sentiment",
+    "url": "https://api.crossref.org/works?query.bibliographic=Shi+Shanchong+investor+sentiment&rows=8",
+    "results": [
+      {
+        "title": [
+          "Investor Sentiment Construction"
+        ],
+        "author": [
+          {
+            "given": "Matthias",
+            "family": "Burghardt",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2011
+            ]
+          ]
+        },
+        "DOI": "10.1007/978-3-8349-6170-9_3",
+        "page": "35-68",
+        "volume": null,
+        "issue": null,
+        "container-title": [
+          "Retail Investor Sentiment and Behavior"
+        ]
+      },
+      {
+        "title": [
+          "Market Interventions and Investor Sentiment in China’s Stock Market"
+        ],
+        "author": [
+          {
+            "given": "Haomiao",
+            "family": "Wang",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Hui",
+            "family": "Guo",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Hang",
+            "family": "Cheng",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Yongdong",
+            "family": "Shi",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2025
+            ]
+          ]
+        },
+        "DOI": "10.2139/ssrn.5571875",
+        "page": null,
+        "volume": null,
+        "issue": null,
+        "container-title": null
+      },
+      {
+        "title": [
+          "Market Interventions and Investor Sentiment in China's Stock Market"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0001-5889-0374",
+            "authenticated-orcid": true,
+            "given": "Hui",
+            "family": "Guo",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-4524-6162",
+            "authenticated-orcid": true,
+            "given": "Hang",
+            "family": "Cheng",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-9297-6400",
+            "authenticated-orcid": true,
+            "given": "Yongdong",
+            "family": "Shi",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-0113-4209",
+            "authenticated-orcid": true,
+            "given": "Haomiao",
+            "family": "Wang",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2024
+            ]
+          ]
+        },
+        "DOI": "10.2139/ssrn.4912384",
+        "page": null,
+        "volume": null,
+        "issue": null,
+        "container-title": null
+      },
+      {
+        "title": [
+          "The Predictive Power of Retail Investor Sentiment"
+        ],
+        "author": [
+          {
+            "given": "Matthias",
+            "family": "Burghardt",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2011
+            ]
+          ]
+        },
+        "DOI": "10.1007/978-3-8349-6170-9_6",
+        "page": "119-142",
+        "volume": null,
+        "issue": null,
+        "container-title": [
+          "Retail Investor Sentiment and Behavior"
+        ]
+      },
+      {
+        "title": [
+          "Geopolitical Risks, Investor Sentiment and Industry Stock Market Volatility in China: Evidence from a Quantile Regression Approach"
+        ],
+        "author": [
+          {
+            "given": "Peng",
+            "family": "Guo",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Jing",
+            "family": "Shi",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2023
+            ]
+          ]
+        },
+        "DOI": "10.2139/ssrn.4566710",
+        "page": null,
+        "volume": null,
+        "issue": null,
+        "container-title": null
+      },
+      {
+        "title": [
+          "Investor Sentiment in an Artificial Limit Order Market"
+        ],
+        "author": [
+          {
+            "given": "Lijian",
+            "family": "Wei",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Sun Yat-sen Business School, Sun Yat-sen University, Guangzhou 510275, China"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-6226-1762",
+            "authenticated-orcid": true,
+            "given": "Lei",
+            "family": "Shi",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Macquarie Business School, Department of Applied Finance, Macquarie University, Sydney, NSW 2109, Australia"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2020,
+              6,
+              30
+            ]
+          ]
+        },
+        "DOI": "10.1155/2020/8581793",
+        "page": "1-10",
+        "volume": "2020",
+        "issue": null,
+        "container-title": [
+          "Complexity"
+        ]
+      },
+      {
+        "title": [
+          "Chinese stock anomalies and investor sentiment"
+        ],
+        "author": [
+          {
+            "given": "Chunmao",
+            "family": "Han",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Yongdong",
+            "family": "Shi",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2022,
+              6
+            ]
+          ]
+        },
+        "DOI": "10.1016/j.pacfin.2022.101739",
+        "page": "101739",
+        "volume": "73",
+        "issue": null,
+        "container-title": [
+          "Pacific-Basin Finance Journal"
+        ]
+      },
+      {
+        "title": [
+          "Investor Sentiment Measures"
+        ],
+        "author": [
+          {
+            "given": "Lily",
+            "family": "Qiu",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Ivo",
+            "family": "Welch",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2004,
+              9
+            ]
+          ]
+        },
+        "DOI": "10.3386/w10794",
+        "page": null,
+        "volume": null,
+        "issue": null,
+        "container-title": null
+      }
+    ]
+  },
+  {
+    "query": "微信 文本挖掘 投资者 情绪",
+    "url": "https://api.openalex.org/works?search=%E5%BE%AE%E4%BF%A1+%E6%96%87%E6%9C%AC%E6%8C%96%E6%8E%98+%E6%8A%95%E8%B5%84%E8%80%85+%E6%83%85%E7%BB%AA&per-page=12",
+    "results": [
+      {
+        "id": "https://openalex.org/W4414094933",
+        "title": "情绪信号的市场作用机制：社交媒体情绪的滞后性与市场状态",
+        "year": 2025,
+        "doi": "https://doi.org/10.63887/fem.2025.1.6.3",
+        "authors": [
+          "曹亚东"
+        ],
+        "biblio": {
+          "volume": "1",
+          "issue": "6",
+          "first_page": null,
+          "last_page": null
+        },
+        "url": {
+          "id": "doi:10.63887/fem.2025.1.6.3",
+          "doi": "https://doi.org/10.63887/fem.2025.1.6.3",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.63887/fem.2025.1.6.3",
+          "pdf_url": "https://www.sci-open.net/index.php/FEM/article/download/2686/3590",
+          "source": {
+            "id": "https://openalex.org/S5407047649",
+            "display_name": "经济管理前沿",
+            "issn_l": "3058-9193",
+            "issn": [
+              "3058-9193",
+              "3059-0248"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "经济管理前沿",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W4409744698",
+        "title": "基于深度学习的学习情绪分析：方法与应用",
+        "year": 2025,
+        "doi": "https://doi.org/10.70693/cjst.v1i1.852",
+        "authors": [
+          "朱颖雯",
+          "张涛",
+          "金鸽",
+          "乔宇龙",
+          "张迁"
+        ],
+        "biblio": {
+          "volume": "1",
+          "issue": "1",
+          "first_page": "188",
+          "last_page": "198"
+        },
+        "url": {
+          "id": "doi:10.70693/cjst.v1i1.852",
+          "doi": "https://doi.org/10.70693/cjst.v1i1.852",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.70693/cjst.v1i1.852",
+          "pdf_url": "https://ac.wisvora.com/index.php/cjst/article/download/852/492",
+          "source": {
+            "id": "https://openalex.org/S5407049445",
+            "display_name": "中国科学与技术学报",
+            "issn_l": "3079-8434",
+            "issn": [
+              "3079-8434",
+              "3079-8442"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "中国科学与技术学报",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W4416051766",
+        "title": "人物专访中的“共情”倾听与关键信息的获取艺术",
+        "year": 2025,
+        "doi": "https://doi.org/10.63887/fss.2025.1.8.71",
+        "authors": [
+          "杨婷"
+        ],
+        "biblio": {
+          "volume": "1",
+          "issue": "8",
+          "first_page": null,
+          "last_page": null
+        },
+        "url": {
+          "id": "doi:10.63887/fss.2025.1.8.71",
+          "doi": "https://doi.org/10.63887/fss.2025.1.8.71",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.63887/fss.2025.1.8.71",
+          "pdf_url": "https://www.sci-open.net/index.php/FSS/article/download/5028/6583",
+          "source": {
+            "id": "https://openalex.org/S5407047650",
+            "display_name": "社会科学前沿",
+            "issn_l": "3058-9215",
+            "issn": [
+              "3058-9215",
+              "3058-9983"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "社会科学前沿",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W7162682359",
+        "title": "文化赋能视域下慢生活文旅项目资源转化路径研究",
+        "year": 2026,
+        "doi": "https://doi.org/10.64083/sse2620520",
+        "authors": [
+          "栢俐 张",
+          "雨晴 龚",
+          "玉晴 吕",
+          "婉莹 卢",
+          "若兰 李"
+        ],
+        "biblio": {
+          "volume": "2",
+          "issue": "5",
+          "first_page": null,
+          "last_page": null
+        },
+        "url": {
+          "id": "doi:10.64083/sse2620520",
+          "doi": "https://doi.org/10.64083/sse2620520",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.64083/sse2620520",
+          "pdf_url": "http://www.iedu.press/uploadfile/202604/955155859e6b310.pdf",
+          "source": {
+            "id": "https://openalex.org/S5407055948",
+            "display_name": "社会科学与教育",
+            "issn_l": "3079-4420",
+            "issn": [
+              "3079-4420"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "社会科学与教育",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W4416761706",
+        "title": "文旅热度下博物馆教育资源的有效利用",
+        "year": 2025,
+        "doi": "https://doi.org/10.37155/2705-0653-0706-30",
+        "authors": [
+          "李慧杰"
+        ],
+        "biblio": {
+          "volume": "7",
+          "issue": "6",
+          "first_page": "92",
+          "last_page": "94"
+        },
+        "url": {
+          "id": "doi:10.37155/2705-0653-0706-30",
+          "doi": "https://doi.org/10.37155/2705-0653-0706-30",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.37155/2705-0653-0706-30",
+          "pdf_url": "http://ojs.omniscient.sg/index.php/jyllyyy/article/download/71282/69787",
+          "source": {
+            "id": "https://openalex.org/S4210208926",
+            "display_name": "教育理论与应用",
+            "issn_l": "2705-0653",
+            "issn": [
+              "2705-0653"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": "cc-by-nc",
+          "license_id": "https://openalex.org/licenses/cc-by-nc",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "教育理论与应用",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W4410662820",
+        "title": "Research on the Impact of Investor Sentiment on Stock Returns Based on the Bert-BiLSTM Model—A Case Study of Industrial and Commercial Bank of China",
+        "year": 2025,
+        "doi": "https://doi.org/10.12677/ecl.2025.1451472",
+        "authors": [
+          "云 姜"
+        ],
+        "biblio": {
+          "volume": "14",
+          "issue": "05",
+          "first_page": "1867",
+          "last_page": "1877"
+        },
+        "url": {
+          "id": "doi:10.12677/ecl.2025.1451472",
+          "doi": "https://doi.org/10.12677/ecl.2025.1451472",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.12677/ecl.2025.1451472",
+          "pdf_url": "https://pdf.hanspub.org/ecl_2314325.pdf",
+          "source": {
+            "id": "https://openalex.org/S4210176814",
+            "display_name": "E-Commerce Letters",
+            "issn_l": "2168-5851",
+            "issn": [
+              "2168-5851",
+              "2168-5843"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/P4322697029",
+            "host_organization_name": "Hans Publishers",
+            "host_organization_lineage": [
+              "https://openalex.org/P4322697029"
+            ],
+            "host_organization_lineage_names": [
+              "Hans Publishers"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "E-Commerce Letters",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W7203442879",
+        "title": "齐鲁红色文化资本赋能大学生心理韧性培育研究",
+        "year": 2026,
+        "doi": "https://doi.org/10.64649/yh.jydk.issn3080-2660.202608037",
+        "authors": [
+          "立茹 曹"
+        ],
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "url": {
+          "id": "doi:10.64649/yh.jydk.issn3080-2660.202608037",
+          "doi": "https://doi.org/10.64649/yh.jydk.issn3080-2660.202608037",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.64649/yh.jydk.issn3080-2660.202608037",
+          "pdf_url": "https://www.sjzyhwh.cn/journal/jydk/2026/8/37.pdf",
+          "source": {
+            "id": "https://openalex.org/S5407051495",
+            "display_name": "教研导刊",
+            "issn_l": "3080-2660",
+            "issn": [
+              "3080-2660",
+              "3080-2679"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "教研导刊",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W7225375597",
+        "title": "外语学习者投入研究的主题聚类与热点演化:基于CiteSpace的文献计量分析",
+        "year": 2026,
+        "doi": "https://doi.org/10.64083/sse2620703",
+        "authors": [
+          "成蕊 黄",
+          "静 胡"
+        ],
+        "biblio": {
+          "volume": "2",
+          "issue": "7",
+          "first_page": null,
+          "last_page": null
+        },
+        "url": {
+          "id": "doi:10.64083/sse2620703",
+          "doi": "https://doi.org/10.64083/sse2620703",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.64083/sse2620703",
+          "pdf_url": "http://www.iedu.press/uploadfile/202607/6d5e24a7cdae727.pdf",
+          "source": {
+            "id": "https://openalex.org/S5407055948",
+            "display_name": "社会科学与教育",
+            "issn_l": "3079-4420",
+            "issn": [
+              "3079-4420"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "社会科学与教育",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W4416761261",
+        "title": "谈初中语文教学中的情感教育",
+        "year": 2024,
+        "doi": "https://doi.org/10.37155/2705-0653-0604-46",
+        "authors": [
+          "王 娟"
+        ],
+        "biblio": {
+          "volume": "6",
+          "issue": "4",
+          "first_page": "138",
+          "last_page": "140"
+        },
+        "url": {
+          "id": "doi:10.37155/2705-0653-0604-46",
+          "doi": "https://doi.org/10.37155/2705-0653-0604-46",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.37155/2705-0653-0604-46",
+          "pdf_url": "http://ojs.omniscient.sg/index.php/jyllyyy/article/download/46124/45026",
+          "source": {
+            "id": "https://openalex.org/S4210208926",
+            "display_name": "教育理论与应用",
+            "issn_l": "2705-0653",
+            "issn": [
+              "2705-0653"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": "cc-by-nc",
+          "license_id": "https://openalex.org/licenses/cc-by-nc",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "教育理论与应用",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W7155362489",
+        "title": "一部微短剧的诞生",
+        "year": 2025,
+        "doi": "https://doi.org/10.71411/yishu.2025.v1i1.1243",
+        "authors": [
+          "熊建程",
+          "邱禹明"
+        ],
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": "30",
+          "last_page": "46"
+        },
+        "url": {
+          "id": "doi:10.71411/yishu.2025.v1i1.1243",
+          "doi": "https://doi.org/10.71411/yishu.2025.v1i1.1243",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.71411/yishu.2025.v1i1.1243",
+          "pdf_url": "https://ojs.shiharr.com/index.php/yishu/article/download/1243/749",
+          "source": {
+            "id": "https://openalex.org/S7407054101",
+            "display_name": "艺术与设计前沿",
+            "issn_l": "3107-0183",
+            "issn": [
+              "3107-0183",
+              "3107-0191"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "艺术与设计前沿",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W7162523984",
+        "title": "试论小学语文教学中的情感教学",
+        "year": 2026,
+        "doi": "https://doi.org/10.37155/2717-5561-0702-21",
+        "authors": [
+          "丽 岳"
+        ],
+        "biblio": {
+          "volume": "7",
+          "issue": "2",
+          "first_page": "61",
+          "last_page": "63"
+        },
+        "url": {
+          "id": "doi:10.37155/2717-5561-0702-21",
+          "doi": "https://doi.org/10.37155/2717-5561-0702-21",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.37155/2717-5561-0702-21",
+          "pdf_url": "http://ojs.omniscient.sg/index.php/mee/article/download/74327/72739",
+          "source": {
+            "id": "https://openalex.org/S4210210603",
+            "display_name": "现代教育探索",
+            "issn_l": "2717-5561",
+            "issn": [
+              "2717-5561"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": "cc-by-nc",
+          "license_id": "https://openalex.org/licenses/cc-by-nc",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "现代教育探索",
+          "raw_type": "journal-article"
+        }
+      },
+      {
+        "id": "https://openalex.org/W4414327211",
+        "title": "共情传播视域下红色文化传播路径研究",
+        "year": 2025,
+        "doi": "https://doi.org/10.63887/fss.2025.1.6.86",
+        "authors": [
+          "王新宇"
+        ],
+        "biblio": {
+          "volume": "1",
+          "issue": "6",
+          "first_page": null,
+          "last_page": null
+        },
+        "url": {
+          "id": "doi:10.63887/fss.2025.1.6.86",
+          "doi": "https://doi.org/10.63887/fss.2025.1.6.86",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.63887/fss.2025.1.6.86",
+          "pdf_url": "https://www.sci-open.net/index.php/FSS/article/download/3264/4201",
+          "source": {
+            "id": "https://openalex.org/S5407047650",
+            "display_name": "社会科学前沿",
+            "issn_l": "3058-9215",
+            "issn": [
+              "3058-9215",
+              "3058-9983"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "社会科学前沿",
+          "raw_type": "journal-article"
+        }
+      }
+    ]
+  }
+]

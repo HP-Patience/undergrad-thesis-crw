@@ -1,0 +1,14 @@
+开题报告四级编号与模板核验
+基准：E:\_Projects\HP_Github_PJ\undergrad-thesis-crw\outputs\analysis\converted-report-templates\_开题模板源副本.docx
+输出：E:\_Projects\HP_Github_PJ\undergrad-thesis-crw\outputs\final\开题报告_模板就地填充_基于LoRA微调的大语言模型中文金融情感分类研究.docx
+四级格式：一、 → （一） → 1. → （1）
+分类段落数：{'h1': 5, 'h2': 7, 'h3': 32, 'h4': 12, 'body': 44, 'ref': 27}
+一级：楷体_GB2312、小四、加粗；正文：宋体五号，英文数字 Times New Roman
+二级顶格；三级左缩进420 twip；四级和正文首行缩进2字；正文1.25倍行距
+第二栏/第三栏固定小标题及内容归位：通过
+各小节连续编号和重启：通过
+参考文献[1]—[27]逐条成段：通过
+原有表格/分节：2/1，保留；导师审核意见原行保留
+仅word/document.xml改变，其他17个ZIP部件字节一致
+视觉检查：已检查四级编号、封面、正文分段、参考文献与审核栏；LibreOffice预览10页且与Word分页有差异，Microsoft Word只读确认最终文件9页。旧版楷体_GB2312/仿宋_GB2312在本机缺失，存在字体替代。
+独立交付：E:\_Projects\HP_Github_PJ\undergrad-thesis-crw\outputs\final\开题报告_四级编号修订版_基于LoRA微调的大语言模型中文金融情感分类研究.docx

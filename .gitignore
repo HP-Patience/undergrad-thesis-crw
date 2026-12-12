@@ -35,3 +35,6 @@ id_ed25519
 /docs/latex-preview/*.fdb_latexmk
 /docs/latex-preview/*.xdv
 /docs/latex-preview/*.synctex.gz
+
+# Local Office rendering caches
+/.dsh-office-*/

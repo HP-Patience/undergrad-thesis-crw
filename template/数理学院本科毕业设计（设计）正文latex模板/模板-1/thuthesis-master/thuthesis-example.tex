@@ -1,0 +1,141 @@
+% !TeX encoding = UTF-8
+% !TeX program = xelatex
+% !TeX spellcheck = en_US
+
+\documentclass[degree=doctor]{thuthesis}
+  % 语言 language
+  %   chinese（默认）| english
+  % 字体库 fontset
+  %   windows | mac | fandol | ubuntu
+  % 建议终版使用 Windows 平台的字体编译
+% 论文基本配置，加载宏包等全局配置
+\input{thusetup}
+
+\renewcommand{\thefigure}{\arabic{figure}}  % 修改图编号格式
+\renewcommand{\thetable}{\arabic{table}}    % 修改表编号格式
+
+\begin{document}
+	% 封面
+	\begin{titlepage}
+	\centering
+	\vspace*{1cm}  % 上方留白
+	\includegraphics[width=0.70\textwidth]{logo2.png}\\[1cm] % 校徽图片路径
+	% 插入学校校徽
+	\includegraphics[width=0.15\textwidth]{logo.png}\\[1cm] % 校徽图片路径
+	% 学校名称和标题
+	{\LARGE \textbf{本科毕业论文}}\\[0.5cm]
+	{\large \textbf{( 届)}}\\[2cm]
+	% 个人信息排版
+	\begin{center}
+	{
+		\fontsize{16pt}{30pt}\selectfont
+		\textbf{题\hspace{2em}目：}  \underline{\makebox[6cm][l]{}} \\
+		\textbf{学\hspace{2em}院：}  \underline{\makebox[6cm][l]{}} \\
+		\textbf{专\hspace{2em}业：}  \underline{\makebox[6cm][l]{}} \\
+		\textbf{班\hspace{2em}级：}  \underline{\makebox[6cm][l]{}} \\
+		\textbf{姓\hspace{2em}名：}  \underline{\makebox[6cm][l]{}} \\
+		\textbf{学\hspace{2em}号：}  \underline{\makebox[6cm][l]{}} \\
+		\textbf{指导老师：}  \underline{\makebox[6cm][l]{}} \\
+		\textbf{完成日期：}  \underline{\makebox[6cm][l]{}} \\
+	}
+	\end{center}
+	\vfill  % 底部对齐
+	
+\end{titlepage}
+
+
+
+
+
+
+
+
+
+\newpage  % 强制换页
+
+\begin{center}
+	\textbf{\zihao{3} 数理学院本科毕业设计（论文）}\\[0.3cm]
+	\textbf{\zihao{3} 诚信承诺书}
+\end{center}
+
+\vspace{1cm}
+
+{
+	\fontsize{15.5pt}{20pt}\selectfont
+	1. 本人郑重地承诺所呈交的毕业设计（论文），是在指导教师\underline{XXX}老师的指导下严格按照学校和学院有关规定完成的。   
+	
+	2. 本人在毕业论文（设计）中引用他人的成果和参考文献均加以注释和标明。
+	
+	3. 本人承诺在毕业论文（设计）选题和研究过程中没有抄袭他人研究成果和伪造相关数据等行为。
+	
+	4. 在毕业论文（设计）中对侵犯任何方面知识产权的行为，由本人承担相应的法律责任。
+}
+
+\vspace{6cm}
+
+
+\begin{flushright}
+	{\fontsize{15.5pt}{20pt}\selectfont
+		毕业论文（设计）作者签名：
+	}\includegraphics[width=3cm]{signature.png}\\  % 使用签名图片
+\end{flushright}
+
+\vspace{1cm}
+
+\noindent
+\begin{flushright}
+	班级：\underline{\qquad \qquad}学号：\underline{\qquad  \qquad} \\[0.5cm]
+	日期：\underline{\qquad  年  月  日\qquad}
+\end{flushright}
+
+
+\frontmatter
+\input{data/abstract}
+% 目录
+\tableofcontents
+
+
+
+
+
+% 正文部分
+\mainmatter
+\input{data/chap01}
+\input{data/chap02}
+\input{data/chap03}
+\input{data/chap04}
+
+
+% 其他部分
+\backmatter
+
+% 参考文献
+\bibliography{ref/refs}  % 参考文献使用 BibTeX 编译
+
+\begin{flushright}
+	\textbf{注：本院要求（中文宋体五号字体，英文Times New Roman五号，1.25倍行距）
+	注意：作者三个以上用“等”，“et al.”，三个以内全部写出。
+	文献要按顺序引用，文献列表中未被正文引用到的文献应该删除掉。另外文献不少于10篇，其中外文文献至少有2篇。
+	（参考文献标点符号一律使用英文，符号后注意加空格，中英文文献姓在前，名在后）}
+\end{flushright}%注写完以后删除
+
+% \printbibliography       % 参考文献使用 BibLaTeX 编译
+
+
+% 插图和附表清单
+% 插图索引和表格索引需要移至正文之后、参考文献前
+% \listoffiguresandtables  % 插图和附表清单
+\listoffigures           % 插图清单
+\listoftables            % 附表清单
+
+% 符号对照表
+\input{data/denotation}
+
+
+% 附录
+\appendix
+\input{data/appendix}
+
+
+
+\end{document}

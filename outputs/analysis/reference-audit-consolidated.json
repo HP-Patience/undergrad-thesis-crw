@@ -1,0 +1,1266 @@
+{
+  "audit_date": "2026-11-16",
+  "scope": "当前文献综述角标可跳转版37条参考文献；不覆盖论文初稿、开题报告或其他历史版本",
+  "source_document": "E:\\_Projects\\HP_Github_PJ\\undergrad-thesis-crw\\outputs\\final\\文献综述_角标可跳转版_基于LoRA微调的大语言模型中文金融情感分类研究.docx",
+  "source_sha256": "3846db019a36c9a22810b52cedabc952ac54dfc8641cc5d7b239a41aa936d3c6",
+  "confirmed_count": 33,
+  "unconfirmed_ids": [
+    1,
+    24,
+    30,
+    31
+  ],
+  "proven_nonexistent_ids": [],
+  "references": [
+    {
+      "id": 1,
+      "status": "unconfirmed",
+      "title": "沉默的螺旋：媒体情绪与资产误定价",
+      "source_urls": [],
+      "attempted_source_urls": [
+        "https://jjyj.ajcass.com/",
+        "https://xueshu.baidu.com/s?wd=%E6%B2%89%E9%BB%98%E7%9A%84%E8%9E%BA%E6%97%8B+%E6%B8%B8%E5%AE%B6%E5%85%B4",
+        "https://search.cnki.com.cn/Search/Result?author=%E6%B8%B8%E5%AE%B6%E5%85%B4",
+        "https://www.cnki.com.cn/Article/CJFDTotal-JJYJ201207009.htm"
+      ],
+      "issues": [
+        "本轮尚未取得能独立复核题名、作者和2012年47(7):141–152的出版方或作者机构题录；不得标成不存在，也不得宣称已核实。"
+      ],
+      "evidence": [
+        "通用搜索出现验证码或无关结果；Crossref和OpenAlex中文题名检索未得到匹配。搜索未命中不构成不存在的证据。",
+        "补检CNKI作者检索入口返回动态空壳/无可用目标题录；Google精确题名查询返回429，均未构成正面证据。",
+        "猜测的CNKI静态号JJYJ201207009实际对应另一篇《电子商务、银行信贷与中小企业融资》；不采用此链接或邻近文章号作为本条证据，亦不据此否定目标存在。"
+      ],
+      "original_citation": "游家兴, 吴静. 沉默的螺旋：媒体情绪与资产误定价[J]. 经济研究, 2012, 47(7): 141-152.",
+      "existence_confirmed": false,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 2,
+      "status": "confirmed",
+      "title": "Giving Content to Investor Sentiment: The Role of Media in the Stock Market",
+      "authors": [
+        "Paul C. Tetlock"
+      ],
+      "year": 2007,
+      "venue": "The Journal of Finance",
+      "volume": "62",
+      "issue": "3",
+      "pages": "1139-1168",
+      "doi": "10.1111/j.1540-6261.2007.01232.x",
+      "source_urls": [
+        "https://api.crossref.org/works/10.1111/j.1540-6261.2007.01232.x"
+      ],
+      "issues": [],
+      "evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1111/j.1540-6261.2007.01232.x",
+          "source_type": "Crossref publisher-deposited DOI record",
+          "accessed": "2026-11-16",
+          "observed": "title、author PAUL C. TETLOCK、container-title The Journal of Finance、volume 62、issue 3、page 1139-1168；published-print 2007-06，published-online 2007-05-08。"
+        },
+        {
+          "url": "https://api.crossref.org/works?query.title=Giving+content+to+investor+sentiment+The+role+of+media+in+the+stock+market&rows=3",
+          "source_type": "Crossref title search used for disambiguation",
+          "accessed": "2026-11-16",
+          "observed": "同题名还命中 CFA Digest 的 Bathala 摘要和 2005 年 SSRN 版本；按作者、期刊、卷期页数选择原刊 DOI，未采用首个标题搜索结果。"
+        }
+      ],
+      "original_citation": "Tetlock P C. Giving content to investor sentiment: The role of media in the stock market[J]. The Journal of Finance, 2007, 62(3): 1139-1168.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 3,
+      "status": "existence confirmed",
+      "title": "文本大数据分析在经济学和金融学中的应用：一个文献综述",
+      "source_urls": [
+        "https://www.nsd.pku.edu.cn/szdw/qzjs/1beaf51efd3542568b63525ee8fa3b6c.htm",
+        "https://www.nsd.pku.edu.cn/szdw/qzjs/7f1a24356c6840cf8fc8b33b6710b993.htm"
+      ],
+      "attempted_source_urls": [
+        "https://qje.ccer.pku.edu.cn/",
+        "https://www.nsd.pku.edu.cn/szdw/qzjs/index.htm"
+      ],
+      "issues": [
+        "原刊站未能访问；本条使用两位作者在北京大学国家发展研究院官方主页中的成果清单交叉确认。"
+      ],
+      "evidence": [
+        "沈艳官方主页成果第51项：文本大数据分析在经济学和金融学中的应用:一个文献综述；与陈赟、黄卓合作；《经济学（季刊）》，2019年第18卷第4期:1153–1186。",
+        "黄卓官方主页主要中文发表论文亦列同题名、沈艳/陈赟、2019, Vol.18(4):1153–1186。原始上下文另存reference-audit-chinese-author-probe.json。"
+      ],
+      "authors": [
+        "沈艳",
+        "陈赟",
+        "黄卓"
+      ],
+      "year": 2019,
+      "original_citation": "沈艳, 陈赟, 黄卓. 文本大数据分析在经济学和金融学中的应用：一个文献综述[J]. 经济学(季刊), 2019, 18(4): 1153-1186.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 4,
+      "status": "confirmed",
+      "title": "Language Models are Few-Shot Learners",
+      "authors": [
+        "Tom Brown",
+        "Benjamin Mann",
+        "Nick Ryder",
+        "Melanie Subbiah",
+        "Jared D Kaplan",
+        "Prafulla Dhariwal",
+        "Arvind Neelakantan",
+        "Pranav Shyam",
+        "Girish Sastry",
+        "Amanda Askell",
+        "Sandhini Agarwal",
+        "Ariel Herbert-Voss",
+        "Gretchen Krueger",
+        "Tom Henighan",
+        "Rewon Child",
+        "Aditya Ramesh",
+        "Daniel Ziegler",
+        "Jeffrey Wu",
+        "Clemens Winter",
+        "Chris Hesse",
+        "Mark Chen",
+        "Eric Sigler",
+        "Mateusz Litwin",
+        "Scott Gray",
+        "Benjamin Chess",
+        "Jack Clark",
+        "Christopher Berner",
+        "Sam McCandlish",
+        "Alec Radford",
+        "Ilya Sutskever",
+        "Dario Amodei"
+      ],
+      "year": 2020,
+      "venue": "Advances in Neural Information Processing Systems",
+      "volume": "33",
+      "issue": null,
+      "pages": "1877-1901",
+      "doi": null,
+      "source_urls": [
+        "https://papers.nips.cc/paper/2020/hash/1457c0d6bfcb4967418bfb8ac142f64a-Abstract.html",
+        "https://papers.nips.cc/paper_files/paper/2020/file/1457c0d6bfcb4967418bfb8ac142f64a-Bibtex.bib"
+      ],
+      "issues": [
+        "现有条目题名、前三作者、年份、页码均正确；可补论文集卷号 33。卷号省略属于完整性问题，不是文献身份错误。"
+      ],
+      "evidence": [
+        {
+          "url": "https://papers.nips.cc/paper_files/paper/2020/file/1457c0d6bfcb4967418bfb8ac142f64a-Bibtex.bib",
+          "source_type": "NeurIPS official BibTeX",
+          "accessed": "2026-11-16",
+          "observed": "author = Brown, Tom and Mann, Benjamin and Ryder, Nick ...；title = Language Models are Few-Shot Learners；year = 2020；volume = 33；pages = 1877--1901；publisher = Curran Associates, Inc.。完整作者顺序按该记录转录。"
+        }
+      ],
+      "original_citation": "Brown T, Mann B, Ryder N, et al. Language models are few-shot learners[C]//Advances in Neural Information Processing Systems. 2020: 1877-1901.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 5,
+      "status": "existence confirmed",
+      "title": "Qwen3 Technical Report",
+      "authors": [
+        "An Yang",
+        "Anfeng Li",
+        "Baosong Yang",
+        "Beichen Zhang",
+        "Binyuan Hui",
+        "Bo Zheng",
+        "Bowen Yu",
+        "Chang Gao",
+        "Chengen Huang",
+        "Chenxu Lv",
+        "Chujie Zheng",
+        "Dayiheng Liu",
+        "Fan Zhou",
+        "Fei Huang",
+        "Feng Hu",
+        "Hao Ge",
+        "Haoran Wei",
+        "Huan Lin",
+        "Jialong Tang",
+        "Jian Yang",
+        "Jianhong Tu",
+        "Jianwei Zhang",
+        "Jianxin Yang",
+        "Jiaxi Yang",
+        "Jing Zhou",
+        "Jingren Zhou",
+        "Junyang Lin",
+        "Kai Dang",
+        "Keqin Bao",
+        "Kexin Yang",
+        "Le Yu",
+        "Lianghao Deng",
+        "Mei Li",
+        "Mingfeng Xue",
+        "Mingze Li",
+        "Pei Zhang",
+        "Peng Wang",
+        "Qin Zhu",
+        "Rui Men",
+        "Ruize Gao",
+        "Shixuan Liu",
+        "Shuang Luo",
+        "Tianhao Li",
+        "Tianyi Tang",
+        "Wenbiao Yin",
+        "Xingzhang Ren",
+        "Xinyu Wang",
+        "Xinyu Zhang",
+        "Xuancheng Ren",
+        "Yang Fan",
+        "Yang Su",
+        "Yichang Zhang",
+        "Yinger Zhang",
+        "Yu Wan",
+        "Yuqiong Liu",
+        "Zekun Wang",
+        "Zeyu Cui",
+        "Zhenru Zhang",
+        "Zhipeng Zhou",
+        "Zihan Qiu"
+      ],
+      "year": 2025,
+      "source_urls": [
+        "https://arxiv.org/abs/2505.09388",
+        "https://doi.org/10.48550/arXiv.2505.09388"
+      ],
+      "issues": [
+        "The abstract supports the 0.6B–235B range and 119-language multilingual scope. The review's qualitative claim that Qwen3 is especially strong for Chinese is broader than the abstract and should be treated as contextual rather than as an abstract-level result."
+      ],
+      "evidence": [
+        "arXiv:2505.09388, submitted 14 May 2025; title and author list match the cited record.",
+        "Abstract: Qwen3 includes dense and MoE models from 0.6 to 235 billion parameters, with thinking/non-thinking modes and support expanded to 119 languages."
+      ],
+      "original_citation": "Yang A, Li A, Yang B, et al. Qwen3 technical report[EB/OL]. 2025[2026-11-15]. https://arxiv.org/abs/2505.09388.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 6,
+      "status": "confirmed",
+      "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+      "authors": [
+        "Edward J. Hu",
+        "Yelong Shen",
+        "Phillip Wallis",
+        "Zeyuan Allen-Zhu",
+        "Yuanzhi Li",
+        "Shean Wang",
+        "Lu Wang",
+        "Weizhu Chen"
+      ],
+      "year": 2022,
+      "venue": "International Conference on Learning Representations",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null,
+      "source_urls": [
+        "https://iclr.cc/virtual/2022/poster/6319",
+        "https://raw.githubusercontent.com/microsoft/LoRA/main/README.md"
+      ],
+      "issues": [
+        "会议官方页省略第一作者中间名，但作者官方 Microsoft/LoRA 仓库 README 和其中 BibTeX 明确 Edward J. Hu（BibTeX: Edward J Hu），现有 Hu E J 得到补证。官方会议条目无卷期页码，不应凭空补写。"
+      ],
+      "evidence": [
+        {
+          "url": "https://iclr.cc/virtual/2022/poster/6319",
+          "source_type": "ICLR 2022 official paper/poster record",
+          "accessed": "2026-11-16",
+          "observed": "页面标明 ICLR 2022、2022 Poster，题名 LoRA: Low-Rank Adaptation of Large Language Models；八位作者为 Edward Hu, yelong shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen。页面直接链接 OpenReview nZeVKeeFYf9。OpenReview 页面/API 本轮返回验证页/403，故采用会议官网正面证据。"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/LoRA/main/README.md",
+          "source_type": "Authors' official Microsoft/LoRA repository README and citation BibTeX",
+          "accessed": "2026-11-16",
+          "observed": "正文作者表明确 Edward J. Hu；Citation 的 hu2022lora 给出完整八位作者顺序、booktitle International Conference on Learning Representations、year 2022、OpenReview nZeVKeeFYf9。该证据补足会议页省略的中间名 J。"
+        }
+      ],
+      "original_citation": "Hu E J, Shen Y, Wallis P, et al. LoRA: Low-rank adaptation of large language models[C]//International Conference on Learning Representations. 2022.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 7,
+      "status": "confirmed",
+      "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+      "authors": [
+        "Tim Dettmers",
+        "Artidoro Pagnoni",
+        "Ari Holtzman",
+        "Luke Zettlemoyer"
+      ],
+      "year": 2023,
+      "venue": "Advances in Neural Information Processing Systems",
+      "volume": "36",
+      "issue": null,
+      "pages": "10088-10115",
+      "doi": "10.52202/075280-0441",
+      "source_urls": [
+        "https://papers.nips.cc/paper_files/paper/2023/hash/1feb87871436031bdc0f2beaa62a049b-Abstract-Conference.html",
+        "https://papers.nips.cc/paper_files/paper/2023/file/1feb87871436031bdc0f2beaa62a049b-Bibtex-Conference.bib"
+      ],
+      "issues": [
+        "现有条目论文身份正确；可补卷号 36、页码 10088-10115、DOI 10.52202/075280-0441。"
+      ],
+      "evidence": [
+        {
+          "url": "https://papers.nips.cc/paper_files/paper/2023/file/1feb87871436031bdc0f2beaa62a049b-Bibtex-Conference.bib",
+          "source_type": "NeurIPS official BibTeX",
+          "accessed": "2026-11-16",
+          "observed": "四位作者 Dettmers, Tim and Pagnoni, Artidoro and Holtzman, Ari and Zettlemoyer, Luke；year = 2023；volume = 36；pages = 10088--10115；doi = 10.52202/075280-0441。"
+        }
+      ],
+      "original_citation": "Dettmers T, Pagnoni A, Holtzman A, et al. QLoRA: Efficient finetuning of quantized LLMs[C]//Advances in Neural Information Processing Systems. 2023.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 8,
+      "status": "confirmed",
+      "title": "When Is a Liability Not a Liability? Textual Analysis, Dictionaries, and 10-Ks",
+      "authors": [
+        "Tim Loughran",
+        "Bill McDonald"
+      ],
+      "year": 2011,
+      "venue": "The Journal of Finance",
+      "volume": "66",
+      "issue": "1",
+      "pages": "35-65",
+      "doi": "10.1111/j.1540-6261.2010.01625.x",
+      "source_urls": [
+        "https://api.crossref.org/works/10.1111/j.1540-6261.2010.01625.x"
+      ],
+      "issues": [],
+      "evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1111/j.1540-6261.2010.01625.x",
+          "source_type": "Crossref Wiley-deposited DOI record",
+          "accessed": "2026-11-16",
+          "observed": "author TIM LOUGHRAN, BILL MCDONALD；题名中 10‐Ks 使用 Unicode 连字符，和现有 10-Ks 等价；volume 66, issue 1, page 35-65；published-print 2011-02，published-online 2011-01-06。DOI 字符串中的 2010 不是出版年份。题名搜索还命中 Arnold 撰写的 CFA Digest 摘要，本审计未把该摘要混作原文。"
+        }
+      ],
+      "original_citation": "Loughran T, McDonald B. When is a liability not a liability? Textual analysis, dictionaries, and 10-Ks[J]. The Journal of Finance, 2011, 66(1): 35-65.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 9,
+      "status": "confirmed",
+      "title": "Good debt or bad debt: Detecting semantic orientations in economic texts",
+      "authors": [
+        "Pekka Malo",
+        "Ankur Sinha",
+        "Pekka Korhonen",
+        "Jyrki Wallenius",
+        "Pyry Takala"
+      ],
+      "year": 2014,
+      "venue": "Journal of the Association for Information Science and Technology",
+      "volume": "65",
+      "issue": "4",
+      "pages": "782-796",
+      "doi": "10.1002/asi.23062",
+      "source_urls": [
+        "https://api.crossref.org/works/10.1002/asi.23062"
+      ],
+      "issues": [],
+      "evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1002/asi.23062",
+          "source_type": "Crossref Wiley-deposited DOI record",
+          "accessed": "2026-11-16",
+          "observed": "完整五位作者、题名、刊名一致；volume 65, issue 4, page 782-796；published-print = 2014-04。published-online 和 issued 为 2013-11-26，故已引用正式卷期的现有条目应保留 2014，而非按 online 日期误改为 2013。"
+        }
+      ],
+      "original_citation": "Malo P, Sinha A, Korhonen P, et al. Good debt or bad debt: Detecting semantic orientations in economic texts[J]. Journal of the Association for Information Science and Technology, 2014, 65(4): 782-796.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 10,
+      "status": "confirmed",
+      "title": "Attention is All you Need",
+      "authors": [
+        "Ashish Vaswani",
+        "Noam Shazeer",
+        "Niki Parmar",
+        "Jakob Uszkoreit",
+        "Llion Jones",
+        "Aidan N. Gomez",
+        "Łukasz Kaiser",
+        "Illia Polosukhin"
+      ],
+      "year": 2017,
+      "venue": "Advances in Neural Information Processing Systems",
+      "volume": "30",
+      "issue": null,
+      "pages": "5998-6008",
+      "doi": null,
+      "source_urls": [
+        "https://papers.nips.cc/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html",
+        "https://papers.nips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Metadata.json",
+        "https://papers.nips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Bibtex.bib"
+      ],
+      "issues": [
+        "现有条目页码 5998-6008 正确，可补卷号 30。官方 BibTeX 的 pages 字段为空，但同一官网 Metadata.json 明确给出 page_first/page_last；不能因 BibTeX 缺项否定页码。未采用 Crossref 搜到的同名 2025 posted-content DOI。"
+      ],
+      "evidence": [
+        {
+          "url": "https://papers.nips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Metadata.json",
+          "source_type": "NeurIPS official machine-readable paper metadata",
+          "accessed": "2026-11-16",
+          "observed": "title = Attention is All you Need；page_first = 5998；page_last = 6008；authors 顺序 Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, Polosukhin。官网摘要页和 BibTeX 确认卷号 30、年份 2017；正式论文首页 Gomez 为 Aidan N. Gomez。"
+        }
+      ],
+      "original_citation": "Vaswani A, Shazeer N, Parmar N, et al. Attention is all you need[C]//Advances in Neural Information Processing Systems. 2017: 5998-6008.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 11,
+      "status": "confirmed",
+      "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "authors": [
+        "Jacob Devlin",
+        "Ming-Wei Chang",
+        "Kenton Lee",
+        "Kristina Toutanova"
+      ],
+      "year": 2019,
+      "venue": "Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers)",
+      "volume": "1 (Long and Short Papers)",
+      "issue": null,
+      "pages": "4171-4186",
+      "doi": "10.18653/v1/N19-1423",
+      "source_urls": [
+        "https://aclanthology.org/N19-1423/"
+      ],
+      "issues": [
+        "现有题名、作者、年页正确；Proceedings of NAACL-HLT 为简称，可按官方完整论文集名称展开，并补 DOI。"
+      ],
+      "evidence": [
+        {
+          "url": "https://aclanthology.org/N19-1423/",
+          "source_type": "ACL Anthology official proceedings record",
+          "accessed": "2026-11-16",
+          "observed": "四位作者 Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova；Year 2019；Month June；Pages 4171–4186；Address Minneapolis, Minnesota；Publisher Association for Computational Linguistics；DOI 10.18653/v1/N19-1423；官方 Cite(ACL) 给出完整论文集名。"
+        }
+      ],
+      "original_citation": "Devlin J, Chang M W, Lee K, et al. BERT: Pre-training of deep bidirectional transformers for language understanding[C]//Proceedings of NAACL-HLT. 2019: 4171-4186.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 12,
+      "status": "existence confirmed",
+      "title": "FinBERT: Financial Sentiment Analysis with Pre-trained Language Models",
+      "authors": [
+        "Dogu Araci"
+      ],
+      "year": 2019,
+      "source_urls": [
+        "https://arxiv.org/abs/1908.10063",
+        "https://doi.org/10.48550/arXiv.1908.10063"
+      ],
+      "issues": [],
+      "evidence": [
+        "arXiv:1908.10063, submitted 27 August 2019; title, sole author and ID match.",
+        "Abstract: introduces FinBERT, a BERT-based financial-domain model, and reports improvement on two financial sentiment datasets."
+      ],
+      "original_citation": "Araci D. FinBERT: Financial sentiment analysis with pre-trained language models[EB/OL]. 2019[2026-11-15]. https://arxiv.org/abs/1908.10063.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 13,
+      "status": "existence confirmed",
+      "title": "Scaling Laws for Neural Language Models",
+      "authors": [
+        "Jared Kaplan",
+        "Sam McCandlish",
+        "Tom Henighan",
+        "Tom B. Brown",
+        "Benjamin Chess",
+        "Rewon Child",
+        "Scott Gray",
+        "Alec Radford",
+        "Jeffrey Wu",
+        "Dario Amodei"
+      ],
+      "year": 2020,
+      "source_urls": [
+        "https://arxiv.org/abs/2001.08361",
+        "https://doi.org/10.48550/arXiv.2001.08361"
+      ],
+      "issues": [],
+      "evidence": [
+        "arXiv:2001.08361, submitted 23 January 2020; title, first authors, year and ID match.",
+        "Abstract: cross-entropy loss follows power laws with model size, dataset size and compute; larger models are more sample-efficient."
+      ],
+      "original_citation": "Kaplan J, McCandlish S, Henighan T, et al. Scaling laws for neural language models[EB/OL]. 2020[2026-11-15]. https://arxiv.org/abs/2001.08361.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 14,
+      "status": "existence confirmed",
+      "title": "BloombergGPT: A Large Language Model for Finance",
+      "authors": [
+        "Shijie Wu",
+        "Ozan Irsoy",
+        "Steven Lu",
+        "Vadim Dabravolski",
+        "Mark Dredze",
+        "Sebastian Gehrmann",
+        "Prabhanjan Kambadur",
+        "David Rosenberg",
+        "Gideon Mann"
+      ],
+      "year": 2023,
+      "source_urls": [
+        "https://arxiv.org/abs/2303.17564",
+        "https://doi.org/10.48550/arXiv.2303.17564"
+      ],
+      "issues": [],
+      "evidence": [
+        "arXiv:2303.17564, submitted 30 March 2023; title, author list, year and ID match.",
+        "Abstract: presents a 50-billion-parameter model trained on 363B financial tokens plus 345B general-domain tokens and evaluates it on financial and general benchmarks."
+      ],
+      "original_citation": "Wu S, Irsoy O, Lu S, et al. BloombergGPT: A large language model for finance[EB/OL]. 2023[2026-11-15]. https://arxiv.org/abs/2303.17564.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 15,
+      "status": "existence confirmed",
+      "title": "Instruct-FinGPT: Financial Sentiment Analysis by Instruction Tuning of General-Purpose Large Language Models",
+      "authors": [
+        "Boyu Zhang",
+        "Hongyang Yang",
+        "Xiao-Yang Liu"
+      ],
+      "year": 2023,
+      "source_urls": [
+        "https://arxiv.org/abs/2306.12659",
+        "https://doi.org/10.48550/arXiv.2306.12659"
+      ],
+      "issues": [
+        "The review's specific claim that the experiment fine-tunes LLaMA-7B and obtains 0.88 accuracy is not stated in the official abstract; it needs full-text evidence before being presented as an abstract-supported fact."
+      ],
+      "evidence": [
+        "arXiv:2306.12659, submitted 22 June 2023; title, three authors, year and ID match.",
+        "Abstract: converts a small portion of supervised financial sentiment data into instruction data and fine-tunes a general-purpose LLM; reports gains over supervised models, ChatGPT and LLaMAs, especially for numerical and contextual understanding."
+      ],
+      "original_citation": "Zhang B, Yang H, Liu X Y. Instruct-FinGPT: Financial sentiment analysis by instruction tuning of general-purpose large language models[EB/OL]. 2023[2026-11-15]. https://arxiv.org/abs/2306.12659.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 16,
+      "status": "existence confirmed",
+      "title": "Enhancing Financial Sentiment Analysis via Retrieval Augmented Large Language Models",
+      "authors": [
+        "Boyu Zhang",
+        "Hongyang Yang",
+        "Tianyu Zhou",
+        "Ali Babar",
+        "Xiao-Yang Liu"
+      ],
+      "year": 2023,
+      "source_urls": [
+        "https://arxiv.org/abs/2310.04027",
+        "https://doi.org/10.48550/arXiv.2310.04027"
+      ],
+      "issues": [],
+      "evidence": [
+        "arXiv:2310.04027, submitted 6 October 2023 and revised 4 November 2023; title, authors, year and ID match.",
+        "Abstract: combines an instruction-tuned predictor with retrieval augmentation from reliable external sources and reports 15%–48% gains in accuracy and F1."
+      ],
+      "original_citation": "Zhang B, Yang H, Zhou T, et al. Enhancing financial sentiment analysis via retrieval augmented large language models[EB/OL]. 2023[2026-11-15]. https://arxiv.org/abs/2310.04027.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 17,
+      "status": "existence confirmed",
+      "title": "FinGPT: Instruction Tuning Benchmark for Open-Source Large Language Models in Financial Datasets",
+      "authors": [
+        "Neng Wang",
+        "Hongyang Yang",
+        "Christina Dan Wang"
+      ],
+      "year": 2023,
+      "source_urls": [
+        "https://arxiv.org/abs/2310.04793",
+        "https://doi.org/10.48550/arXiv.2310.04793"
+      ],
+      "issues": [
+        "The review names particular model families (LLaMA2, Falcon, BLOOM, MPT, ChatGLM2 and Qwen); the official abstract confirms the benchmark and task progression but does not enumerate those models. Verify that list against the full paper if it remains in the review."
+      ],
+      "evidence": [
+        "arXiv:2310.04793, submitted 7 October 2023 and revised 11 November 2023; title, authors, year and ID match.",
+        "Abstract: defines an open-source financial instruction-tuning benchmark covering NER, sentiment, multi-task training and zero-shot/unseen-task evaluation."
+      ],
+      "original_citation": "Wang N, Yang H, Wang C D. FinGPT: Instruction tuning benchmark for open-source large language models in financial datasets[EB/OL]. 2023[2026-11-15]. https://arxiv.org/abs/2310.04793.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 18,
+      "status": "existence confirmed",
+      "title": "A Comparative Analysis of Fine-Tuned LLMs and Few-Shot Learning of LLMs for Financial Sentiment Analysis",
+      "authors": [
+        "Sorouralsadat Fatemi",
+        "Yuheng Hu"
+      ],
+      "year": 2023,
+      "source_urls": [
+        "https://arxiv.org/abs/2312.08725",
+        "https://doi.org/10.48550/arXiv.2312.08725"
+      ],
+      "issues": [],
+      "evidence": [
+        "arXiv:2312.08725, submitted 14 December 2023; title, authors, year and ID match.",
+        "Abstract: compares GPT-3.5 in-context learning with fine-tuned 250M–3B models; reports comparable zero/one-shot and fine-tuned performance and no observed gain from more shots."
+      ],
+      "original_citation": "Fatemi S, Hu Y. A comparative analysis of fine-tuned LLMs and few-shot learning of LLMs for financial sentiment analysis[EB/OL]. 2023[2026-11-15]. https://arxiv.org/abs/2312.08725.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 19,
+      "status": "existence confirmed",
+      "title": "Fine-tuning of lightweight large language models for sentiment classification on heterogeneous financial textual data",
+      "authors": [
+        "Alvaro Paredes Amorin",
+        "Andre Python",
+        "Christoph Weisser"
+      ],
+      "year": 2025,
+      "source_urls": [
+        "https://arxiv.org/abs/2512.00946",
+        "https://doi.org/10.48550/arXiv.2512.00946"
+      ],
+      "issues": [
+        "The review's more specific claims that the Chinese dataset is binary and that all models reach F1 about 0.97 are not present in the official abstract; they require full-text or dataset-level evidence. The abstract does confirm five datasets, including Chinese Finance Sentiment, and the Qwen3/Llama3 result direction."
+      ],
+      "evidence": [
+        "arXiv:2512.00946, submitted 30 November 2025; title, three authors, year and ID match.",
+        "Abstract: compares FinBERT, DeepSeek-LLM 7B, Llama3 8B Instruct and Qwen3 8B on five public datasets (FinancialPhraseBank, Financial QA, Gold News, Twitter and Chinese Finance Sentiment), finding Qwen3/Llama3 best in most scenarios, including with 5% training data."
+      ],
+      "original_citation": "Paredes Amorin A, Python A, Weisser C. Fine-tuning of lightweight large language models for sentiment classification on heterogeneous financial textual data[EB/OL]. 2025[2026-11-15]. https://arxiv.org/abs/2512.00946.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 20,
+      "status": "existence confirmed",
+      "title": "Financial Sentiment Analysis with Large Language Models",
+      "authors": [
+        "Xinyu Cheng"
+      ],
+      "year": 2025,
+      "source_urls": [
+        "https://doi.org/10.61173/gvntfv56",
+        "https://api.crossref.org/works/10.61173/gvntfv56",
+        "https://fe.deanfrancis.press/article/view/301"
+      ],
+      "issues": [
+        "Crossref gives article/page 9282, which is omitted from the current citation; add it if the reference style requires complete journal metadata. Crossref's abstract contains apparent transcription errors, naming `Owen-3-8B` and `FiOASA`; the review's Qwen3 and FiQA-SA wording is consistent with the intended study but should be checked against the publisher PDF. DOI resolution redirected to the publisher and could not be followed by the web fetcher; Crossref is the official registry evidence used here."
+      ],
+      "evidence": [
+        "Crossref DOI record for 10.61173/gvntfv56: title, author Xinyu Cheng, journal Finance & Economics, volume 3 issue 6, published online 19 December 2025, page/article 9282.",
+        "Crossref abstract: LoRA/QLoRA fine-tunes Llama-3.1-8B and the text-rendered `Owen-3-8B`, evaluates Financial PhraseBank and FiQA-SA, and reports up to 88.9% PhraseBank accuracy and 81.7% FiQA-SA accuracy with 0.74 macro-F1."
+      ],
+      "original_citation": "Cheng X. Financial sentiment analysis with large language models[J]. Finance & Economics, 2025, 3(6). DOI: 10.61173/gvntfv56.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 21,
+      "status": "confirmed",
+      "title": "Approximate Statistical Tests for Comparing Supervised Classification Learning Algorithms",
+      "authors": [
+        "Thomas G. Dietterich"
+      ],
+      "year": 1998,
+      "venue": "Neural Computation",
+      "volume": "10",
+      "issue": "7",
+      "pages": "1895-1923",
+      "doi": "10.1162/089976698300017197",
+      "source_urls": [
+        "https://api.crossref.org/works/10.1162/089976698300017197"
+      ],
+      "issues": [],
+      "evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1162/089976698300017197",
+          "source_type": "Crossref MIT Press-deposited DOI record",
+          "accessed": "2026-11-16",
+          "observed": "title、author Thomas G. Dietterich、container-title Neural Computation、volume 10、issue 7、page 1895-1923、published-print 1998-10-01 均与现有条目一致。登记记录的 resource.primary 指向 MIT Press 原刊页面。"
+        }
+      ],
+      "original_citation": "Dietterich T G. Approximate statistical tests for comparing supervised classification learning algorithms[J]. Neural Computation, 1998, 10(7): 1895-1923.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 22,
+      "status": "confirmed",
+      "title": "Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages",
+      "authors": [
+        "Quinn McNemar"
+      ],
+      "year": 1947,
+      "venue": "Psychometrika",
+      "volume": "12",
+      "issue": "2",
+      "pages": "153-157",
+      "doi": "10.1007/BF02295996",
+      "source_urls": [
+        "https://api.crossref.org/works/10.1007/BF02295996"
+      ],
+      "issues": [],
+      "evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1007/BF02295996",
+          "source_type": "Crossref publisher-deposited DOI record",
+          "accessed": "2026-11-16",
+          "observed": "title、author Quinn McNemar、container-title Psychometrika、volume 12、issue 2、page 153-157；published-print 1947-06。登记另含 published-online 2025-01-01（现出版社数字上线日期），不改变原刊 1947 年。"
+        }
+      ],
+      "original_citation": "McNemar Q. Note on the sampling error of the difference between correlated proportions or percentages[J]. Psychometrika, 1947, 12(2): 153-157.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 23,
+      "status": "confirmed",
+      "title": "An Introduction to the Bootstrap",
+      "authors": [
+        "Bradley Efron",
+        "Robert J. Tibshirani"
+      ],
+      "year": 1993,
+      "venue": "Chapman & Hall (original print edition)",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.1007/978-1-4899-4541-9",
+      "isbn": [
+        "9780412042317",
+        "9781489945419"
+      ],
+      "source_urls": [
+        "https://api.crossref.org/works/10.1007/978-1-4899-4541-9",
+        "https://www.routledge.com/An-Introduction-to-the-Bootstrap/Efron-Tibshirani/p/book/9780412042317",
+        "https://api.crossref.org/works/10.1201/9780429246593"
+      ],
+      "issues": [
+        "原版 DOI 的 published-print 明确为 1993，现有年份不能仅因新版商品页显示 1994 而改掉。",
+        "版本提示：原版记录现登记 publisher=Springer US、publisher-location=Boston, MA；当前 Routledge 商品页为 Chapman & Hall、Copyright 1994、456 Pages，DOI 10.1201/9780429246593 也登记 1994-05-15。两套登记不能混作单一版本。",
+        "本轮未读取原版版权页，现有出版地 New York 未独立复核；不把数字登记的 Boston, MA 直接当作原始纸书出版地更正。书籍无需虚构卷期或被引页数。"
+      ],
+      "evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1007/978-1-4899-4541-9",
+          "source_type": "Crossref original book DOI record deposited by Springer",
+          "accessed": "2026-11-16",
+          "observed": "title An Introduction to the Bootstrap；author Bradley Efron, Robert J. Tibshirani；published-print [[1993]]；ISBN print 9780412042317；ISBN electronic 9781489945419。该记录正面确认 1993 原版存在。"
+        },
+        {
+          "url": "https://www.routledge.com/An-Introduction-to-the-Bootstrap/Efron-Tibshirani/p/book/9780412042317",
+          "source_type": "Publisher catalogue HTML including visible product data",
+          "accessed": "2026-11-16",
+          "observed": "实际读取商品 HTML：1st Edition；By Bradley Efron, R.J. Tibshirani；Copyright 1994；456 Pages；by Chapman & Hall；books:release_date=1994-05-14；作者简介明确 Robert J. Tibshirani。"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1201/9780429246593",
+          "source_type": "Crossref alternate electronic book DOI record",
+          "accessed": "2026-11-16",
+          "observed": "title 同上；publisher Chapman and Hall/CRC；authors Bradley Efron, R.J. Tibshirani；published-online 1994-05-15；ISBN 9780429246593。记录为不同 DOI 的电子版本。"
+        }
+      ],
+      "original_citation": "Efron B, Tibshirani R J. An introduction to the bootstrap[M]. New York: Chapman & Hall, 1993.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 24,
+      "status": "unverified",
+      "title": "A simple sequentially rejective multiple test procedure",
+      "authors": [
+        "Sture Holm (OpenAlex secondary metadata; readable primary record not obtained)"
+      ],
+      "year": 1979,
+      "venue": "Scandinavian Journal of Statistics (OpenAlex corroboration; primary record unreadable)",
+      "volume": "6 (OpenAlex corroboration; primary record unreadable)",
+      "issue": "2 (current citation; unverified)",
+      "pages": "65-70 (OpenAlex corroboration; primary record unreadable)",
+      "doi": null,
+      "source_urls": [
+        "https://www.jstor.org/stable/4615733",
+        "https://onlinelibrary.wiley.com/toc/14679469/1979/6/2",
+        "https://api.crossref.org/works/10.2307/4615733",
+        "https://api.openalex.org/works/W2121044470",
+        "https://libris.kb.se/xsearch?query=A%20simple%20sequentially%20rejective%20multiple%20test%20procedure&format=json",
+        "https://users.ime.usp.br/~abe/lista/pdf4R8xPVzCnX.pdf"
+      ],
+      "issues": [
+        "原始来源仍未证实：JSTOR 正文页、PDF 与 RIS 入口返回 Client Challenge，Wiley 原刊目录返回 403/Just a moment，未获得可阅读的原刊元数据或原文。",
+        "Crossref 对 10.2307/4615733 返回 Resource not found；OpenAlex 虽列该 DOI，但本轮未从注册记录或原刊落地页确认，不把 stable ID 自动视为已核实 DOI。",
+        "补检 OpenAlex 精确命中该题名，支持 Sture Holm、1979、Scandinavian Journal of Statistics、6:65-70；其 issue=null，故不能补证现有第 2 期。OpenAlex 是二级索引，本轮 primary-source 审计仍标 unverified。LIBRIS 题名查询 records=0。",
+        "OpenAlex 提供圣保罗大学域名的扫描件链接，但原链接及 HTTPS 的 users.ime.usp.br 落地地址均返回 403，未读到扫描件。unverified 是原始证据未完成，不等于认定文献不存在。"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.jstor.org/stable/4615733",
+          "source_type": "Primary archive access attempt",
+          "accessed": "2026-11-16",
+          "observed": "HTTP 200 但内容为 Client Challenge；无可读作者、年份、卷期页码，故不作为正面确认证据。"
+        },
+        {
+          "url": "https://onlinelibrary.wiley.com/toc/14679469/1979/6/2",
+          "source_type": "Publisher issue-table access attempt",
+          "accessed": "2026-11-16",
+          "observed": "HTTP 403，正文 Just a moment...，无法核实目录。"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.2307/4615733",
+          "source_type": "Crossref DOI registration check",
+          "accessed": "2026-11-16",
+          "observed": "HTTP 404，Resource not found.；该查询失败不能证明原论文不存在。"
+        },
+        {
+          "url": "https://api.openalex.org/works?search=A%20simple%20sequentially%20rejective%20multiple%20test%20procedure&per-page=1",
+          "source_type": "Secondary discovery index used to locate original scan",
+          "accessed": "2026-11-16",
+          "observed": "精确首条 W2121044470；title A Simple Sequentially Rejective Multiple Test Procedure；author Sture Holm；year 1979；source Scandinavian Journal of Statistics；biblio volume 6, issue null, first_page 65, last_page 70；列 DOI 10.2307/4615733 和机构扫描件地址。未将二级索引当作原刊证据。"
+        },
+        {
+          "url": "https://libris.kb.se/xsearch?query=A%20simple%20sequentially%20rejective%20multiple%20test%20procedure&format=json",
+          "source_type": "Swedish national library catalogue discovery attempt",
+          "accessed": "2026-11-16",
+          "observed": "HTTP 200；xsearch.records=0。未检出不等于不存在。"
+        },
+        {
+          "url": "https://users.ime.usp.br/~abe/lista/pdf4R8xPVzCnX.pdf",
+          "source_type": "Institution-hosted original-scan access attempt",
+          "accessed": "2026-11-16",
+          "observed": "OpenAlex 的 www.ime.usp.br 原链接重定向至 users.ime.usp.br；原链接和直接 HTTPS 请求均为 403 Forbidden，没有读取或提取到原文。"
+        }
+      ],
+      "original_citation": "Holm S. A simple sequentially rejective multiple test procedure[J]. Scandinavian Journal of Statistics, 1979, 6(2): 65-70.",
+      "existence_confirmed": false,
+      "secondary_record_support": true,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 25,
+      "status": "confirmed",
+      "title": "On Calibration of Modern Neural Networks",
+      "authors": [
+        "Chuan Guo",
+        "Geoff Pleiss",
+        "Yu Sun",
+        "Kilian Q. Weinberger"
+      ],
+      "year": 2017,
+      "venue": "Proceedings of the 34th International Conference on Machine Learning; Proceedings of Machine Learning Research",
+      "volume": "70",
+      "issue": null,
+      "pages": "1321-1330",
+      "doi": null,
+      "source_urls": [
+        "https://proceedings.mlr.press/v70/guo17a.html"
+      ],
+      "issues": [
+        "现有条目身份和页码正确；可展开论文集名并补 PMLR 卷号 70。官网未列 DOI，不能为补全格式猜造 DOI。"
+      ],
+      "evidence": [
+        {
+          "url": "https://proceedings.mlr.press/v70/guo17a.html",
+          "source_type": "PMLR official ICML proceedings record and BibTeX",
+          "accessed": "2026-11-16",
+          "observed": "题名及四位作者一致；Proceedings of the 34th International Conference on Machine Learning, PMLR 70:1321-1330, 2017；BibTeX volume 70、year 2017、pages 1321--1330、publisher PMLR。"
+        }
+      ],
+      "original_citation": "Guo C, Pleiss G, Sun Y, et al. On calibration of modern neural networks[C]//International Conference on Machine Learning. 2017: 1321-1330.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 26,
+      "status": "existence confirmed",
+      "title": "Uncertainty quantification in fine-tuned LLMs using LoRA ensembles",
+      "authors": [
+        "Oleksandr Balabanov",
+        "Hampus Linander"
+      ],
+      "year": 2024,
+      "source_urls": [
+        "https://arxiv.org/abs/2402.12264",
+        "https://doi.org/10.48550/arXiv.2402.12264"
+      ],
+      "issues": [
+        "The cited 2024 year correctly denotes the first arXiv submission (19 February 2024); the current arXiv page says the work was accepted at an ICLR 2025 workshop. The review's wording that confidence rises and calibration error worsens late in training is stronger than the abstract, which specifically reports uncertainty quantification, three Mistral-7B multiple-choice datasets and knowledge retention in overfitting; verify that wording against the full text."
+      ],
+      "evidence": [
+        "arXiv:2402.12264, submitted 19 February 2024 and revised 20 May 2025; title, authors, year-as-submission and ID match.",
+        "Abstract: derives uncertainty quantification using low-rank adaptation ensembles, studies three multiple-choice datasets with Mistral-7B and identifies retention of acquired knowledge in the overfitting regime."
+      ],
+      "original_citation": "Balabanov O, Linander H. Uncertainty quantification in fine-tuned LLMs using LoRA ensembles[EB/OL]. 2024[2026-11-15]. https://arxiv.org/abs/2402.12264.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 27,
+      "status": "confirmed",
+      "title": "On optimum recognition error and reject tradeoff",
+      "authors": [
+        "C. Chow (name as deposited in Crossref)"
+      ],
+      "year": 1970,
+      "venue": "IEEE Transactions on Information Theory",
+      "volume": "16",
+      "issue": "1",
+      "pages": "41-46",
+      "doi": "10.1109/TIT.1970.1054406",
+      "source_urls": [
+        "https://api.crossref.org/works/10.1109/TIT.1970.1054406"
+      ],
+      "issues": [
+        "Crossref 的作者 given 仅为 C.，未给中间名 K；现有 Chow C K 的 K 尚未从本次读取的原始登记单独核实。文献题名、作者姓氏、年份、卷期页码均匹配。"
+      ],
+      "evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1109/TIT.1970.1054406",
+          "source_type": "Crossref IEEE-deposited DOI record",
+          "accessed": "2026-11-16",
+          "observed": "title On optimum recognition error and reject tradeoff；author given C., family Chow；container-title IEEE Transactions on Information Theory；volume 16, issue 1, page 41-46；published-print 1970-01；resource.primary URL 指向 IEEE document 1054406。"
+        }
+      ],
+      "original_citation": "Chow C K. On optimum recognition error and reject tradeoff[J]. IEEE Transactions on Information Theory, 1970, 16(1): 41-46.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 28,
+      "status": "confirmed",
+      "title": "Selective Classification for Deep Neural Networks",
+      "authors": [
+        "Yonatan Geifman",
+        "Ran El-Yaniv"
+      ],
+      "year": 2017,
+      "venue": "Advances in Neural Information Processing Systems",
+      "volume": "30",
+      "issue": null,
+      "pages": "4878-4887",
+      "doi": null,
+      "source_urls": [
+        "https://papers.nips.cc/paper/2017/hash/4a8423d5e91fda00bb7e46540e2b0cf1-Abstract.html",
+        "https://papers.nips.cc/paper_files/paper/2017/file/4a8423d5e91fda00bb7e46540e2b0cf1-Metadata.json"
+      ],
+      "issues": [
+        "现有条目题名、作者、年份正确；可补卷号 30 和页码 4878-4887。"
+      ],
+      "evidence": [
+        {
+          "url": "https://papers.nips.cc/paper_files/paper/2017/file/4a8423d5e91fda00bb7e46540e2b0cf1-Metadata.json",
+          "source_type": "NeurIPS official machine-readable paper metadata",
+          "accessed": "2026-11-16",
+          "observed": "title = Selective Classification for Deep Neural Networks；authors Yonatan Geifman, Ran El-Yaniv；page_first = 4878；page_last = 4887；同官网摘要页确认 Advances in Neural Information Processing Systems 30 (NIPS 2017)。"
+        }
+      ],
+      "original_citation": "Geifman Y, El-Yaniv R. Selective classification for deep neural networks[C]//Advances in Neural Information Processing Systems. 2017.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 29,
+      "status": "existence confirmed",
+      "title": "中国股票网络论坛的信息含量分析",
+      "authors": [
+        "段江娇",
+        "刘红忠",
+        "曾剑平"
+      ],
+      "year": 2017,
+      "source_urls": [
+        "http://www.jryj.org.cn/CN/Y2017/V448/I10/178"
+      ],
+      "issues": [
+        "官方网页题名末多出‘段’，中文作者首字段成为‘江娇’。同页英文作者DUAN Jiangjiao和作者简介‘段江娇’可交叉确认，不能把原引用的正确姓名照网页转录错字改掉。",
+        "原站写Vol.448/Issue10，当前2017(10):178–192与年期页相符；若补DOI，应核对原站全角括号格式，不机械规范化后声称DOI已另验。"
+      ],
+      "evidence": [
+        "出版原站2017, Vol.448, Issue(10):178–192；DOI原样10.12094/1002-7246（2017）10-0178-15。",
+        "英文题名Analysis on the Information Content of China’s Internet Stock Message Boards；英文作者DUAN Jiangjiao, LIU Hongzhong, ZENG Jianping；作者简介列出中文姓名。",
+        "摘要研究东方财富股吧、帖子情绪、股票收益率/波动性/交易量；与正文引用方向吻合。"
+      ],
+      "original_citation": "段江娇, 刘红忠, 曾剑平. 中国股票网络论坛的信息含量分析[J]. 金融研究, 2017(10): 178-192.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 30,
+      "status": "unconfirmed",
+      "title": "基于股评的投资者情绪对股票市场的影响",
+      "source_urls": [],
+      "attempted_source_urls": [
+        "https://cjms.tju.edu.cn/",
+        "https://search.cnki.com.cn/Search/Result?author=%E9%83%A8%E6%85%A7"
+      ],
+      "issues": [
+        "尚未取得出版方/数据库题录以核准2018年21(4):86–101及完整作者表；‘等’是否应留待原文确认。"
+      ],
+      "evidence": [
+        "原刊站连接失败；中文题名搜索返回无关结果/验证码，不能据此认定虚构。",
+        "补检CNKI作者检索入口返回动态空壳/无可用目标题录；Google精确题名查询返回429，均未构成正面证据。"
+      ],
+      "original_citation": "部慧, 解峥, 李佳鸿, 等. 基于股评的投资者情绪对股票市场的影响[J]. 管理科学学报, 2018, 21(4): 86-101.",
+      "existence_confirmed": false,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 31,
+      "status": "unconfirmed",
+      "title": "基于微信文本挖掘的投资者情绪与股票市场表现",
+      "source_urls": [],
+      "attempted_source_urls": [
+        "https://sysengi.cjoe.ac.cn/CN/Y2018/V38/I6/1404",
+        "http://www.sysengi.com/CN/Y2018/V38/I6/1404",
+        "https://search.cnki.com.cn/Search/Result?author=%E7%9F%B3%E5%96%84%E5%86%B2"
+      ],
+      "issues": [
+        "原刊站本轮返回人机验证页面，未读取目标题录/全文，尚不能核准题名作者及2018年38(6):1404–1412。",
+        "按页码推测的DOI只出现解析重定向，Crossref返回404；不把推测DOI加入参考文献或当作已确认题录。"
+      ],
+      "evidence": [
+        "原刊入口重定向至sysengi.cjoe.ac.cn，其HTML为Loading/人机验证；不是目标论文元数据。",
+        "补检CNKI作者检索入口返回动态空壳/无可用目标题录；Google精确题名查询返回429，均未构成正面证据。"
+      ],
+      "original_citation": "石善冲, 朱颖楠, 赵志刚, 等. 基于微信文本挖掘的投资者情绪与股票市场表现[J]. 系统工程理论与实践, 2018, 38(6): 1404-1412.",
+      "existence_confirmed": false,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 32,
+      "status": "confirmed",
+      "title": "Pre-Training With Whole Word Masking for Chinese BERT",
+      "authors": [
+        "Yiming Cui",
+        "Wanxiang Che",
+        "Ting Liu",
+        "Bing Qin",
+        "Ziqing Yang"
+      ],
+      "year": 2021,
+      "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+      "volume": "29",
+      "issue": null,
+      "pages": "3504-3514",
+      "doi": "10.1109/TASLP.2021.3124365",
+      "source_urls": [
+        "https://api.crossref.org/works/10.1109/TASLP.2021.3124365",
+        "https://api.crossref.org/works?query.title=Pre-training+with+whole+word+masking+for+Chinese+BERT&rows=3"
+      ],
+      "issues": [],
+      "evidence": [
+        {
+          "url": "https://api.crossref.org/works?query.title=Pre-training+with+whole+word+masking+for+Chinese+BERT&rows=3",
+          "source_type": "Crossref title search returning IEEE-deposited exact-match DOI record",
+          "accessed": "2026-11-16",
+          "observed": "精确首条 DOI 10.1109/taslp.2021.3124365；title Pre-Training With Whole Word Masking for Chinese BERT；五位作者 Cui, Che, Liu, Qin, Yang；container-title IEEE/ACM Transactions on Audio, Speech, and Language Processing；volume 29；page 3504-3514；published-print [[2021]]；publisher IEEE。未与搜索中的 Chinese Named Entity Recognition Based on BERT with Whole Word Masking 或 2022 ACL Findings 同主题论文混淆。"
+        }
+      ],
+      "original_citation": "Cui Y, Che W, Liu T, et al. Pre-training with whole word masking for Chinese BERT[J]. IEEE/ACM Transactions on Audio, Speech, and Language Processing, 2021, 29: 3504-3514.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 33,
+      "status": "existence confirmed",
+      "title": "FinGPT: Open-Source Financial Large Language Models",
+      "authors": [
+        "Hongyang Yang",
+        "Xiao-Yang Liu",
+        "Christina Dan Wang"
+      ],
+      "year": 2023,
+      "source_urls": [
+        "https://arxiv.org/abs/2306.06031",
+        "https://doi.org/10.48550/arXiv.2306.06031"
+      ],
+      "issues": [],
+      "evidence": [
+        "arXiv:2306.06031, submitted 9 June 2023; title, authors, year and ID match. The page was revised 15 November 2025, but 2023 remains the submission/citation year.",
+        "Abstract: presents open-source FinGPT, automatic data curation and LoRA, with robo-advising, algorithmic trading and low-code applications."
+      ],
+      "original_citation": "Yang H, Liu X Y, Wang C D. FinGPT: Open-source financial large language models[EB/OL]. 2023[2026-11-15]. https://arxiv.org/abs/2306.06031.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 34,
+      "status": "existence confirmed",
+      "title": "BBT-Fin: Comprehensive Construction of Chinese Financial Domain Pre-trained Language Model, Corpus and Benchmark",
+      "authors": [
+        "Dakuan Lu",
+        "Hengkui Wu",
+        "Jiaqing Liang",
+        "Yipei Xu",
+        "Qianyu He",
+        "Yipeng Geng",
+        "Mengkun Han",
+        "Yingsi Xin",
+        "Yanghua Xiao"
+      ],
+      "year": 2023,
+      "source_urls": [
+        "https://arxiv.org/abs/2302.09432",
+        "https://doi.org/10.48550/arXiv.2302.09432"
+      ],
+      "issues": [
+        "The official abstract confirms BBT-FinT5, approximately 300GB of corpus and the six-dataset BBT-CFLEB benchmark, but does not itself state the FinFE name, 8000/1000/1000 split or the GPT2/T5/FinBERT accuracy values quoted in the review. Those details need full-text evidence; no wrong-link issue was found."
+      ],
+      "evidence": [
+        "arXiv:2302.09432, submitted 18 February 2023 and revised 26 February 2023; title, nine authors, year and ID match.",
+        "Abstract: introduces BBT-FinT5, BBT-FinCorpus with approximately 300GB raw text and BBT-CFLEB covering six Chinese financial understanding/generation datasets."
+      ],
+      "original_citation": "Lu D, Wu H, Liang J, et al. BBT-Fin: Comprehensive construction of Chinese financial domain pre-trained language model, corpus and benchmark[EB/OL]. 2023[2026-11-15]. https://arxiv.org/abs/2302.09432.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 35,
+      "status": "confirmed",
+      "title": "LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models",
+      "authors": [
+        "Yaowei Zheng",
+        "Richong Zhang",
+        "Junhao Zhang",
+        "Yanhan Ye",
+        "Zheyan Luo"
+      ],
+      "year": 2024,
+      "venue": "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 3: System Demonstrations)",
+      "volume": "3: System Demonstrations",
+      "issue": null,
+      "pages": "400-410",
+      "doi": "10.18653/v1/2024.acl-demos.38",
+      "source_urls": [
+        "https://aclanthology.org/2024.acl-demos.38/"
+      ],
+      "issues": [],
+      "evidence": [
+        {
+          "url": "https://aclanthology.org/2024.acl-demos.38/",
+          "source_type": "ACL Anthology official proceedings record",
+          "accessed": "2026-11-16",
+          "observed": "题名一致；作者 Yaowei Zheng, Richong Zhang, Junhao Zhang, Yanhan Ye, Zheyan Luo；Year 2024；Month August；Pages 400–410；Address Bangkok, Thailand；Publisher Association for Computational Linguistics；完整论文集名与现有条目一致；DOI 10.18653/v1/2024.acl-demos.38。"
+        }
+      ],
+      "original_citation": "Zheng Y, Zhang R, Zhang J, et al. LlamaFactory: Unified efficient fine-tuning of 100+ language models[C]//Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 3: System Demonstrations). Bangkok: ACL, 2024: 400-410.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 36,
+      "status": "existence confirmed",
+      "title": "Chinese Fine-Grained Financial Sentiment Analysis with Large Language Models",
+      "authors": [
+        "Yinyu Lan",
+        "Yanru Wu",
+        "Wang Xu",
+        "Weiqiang Feng",
+        "Youhao Zhang"
+      ],
+      "year": 2023,
+      "source_urls": [
+        "https://arxiv.org/abs/2306.14096",
+        "https://doi.org/10.48550/arXiv.2306.14096"
+      ],
+      "issues": [
+        "Scope warning: the abstract describes FinChina SA as entity-level fine-grained sentiment analysis for enterprise early warning. It is not the same task as the thesis's FinFE three-class social-media sentiment dataset; use this citation only for the fine-grained Chinese-resource claim."
+      ],
+      "evidence": [
+        "arXiv:2306.14096, submitted 25 June 2023 and revised 15 September 2023; title, authors, year and ID match.",
+        "Abstract: introduces the entity-level fine-grained FinChina SA dataset for enterprise early warning, evaluates open-source LLMs and links the public dataset repository."
+      ],
+      "original_citation": "Lan Y, Wu Y, Xu W, et al. Chinese fine-grained financial sentiment analysis with large language models[EB/OL]. 2023[2026-11-15]. https://arxiv.org/abs/2306.14096.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    },
+    {
+      "id": 37,
+      "status": "existence confirmed",
+      "title": "A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification",
+      "authors": [
+        "Anastasios N. Angelopoulos",
+        "Stephen Bates"
+      ],
+      "year": 2021,
+      "source_urls": [
+        "https://arxiv.org/abs/2107.07511",
+        "https://doi.org/10.48550/arXiv.2107.07511"
+      ],
+      "issues": [],
+      "evidence": [
+        "arXiv:2107.07511, submitted 15 July 2021 and revised 7 December 2022; title, authors, year-as-submission and ID match.",
+        "Abstract: conformal prediction provides distribution-free, non-asymptotic prediction sets/intervals with user-specified marginal coverage such as 90%, including applications to NLP."
+      ],
+      "original_citation": "Angelopoulos A N, Bates S. A gentle introduction to conformal prediction and distribution-free uncertainty quantification[EB/OL]. 2021[2026-11-15]. https://arxiv.org/abs/2107.07511.",
+      "existence_confirmed": true,
+      "secondary_record_support": false,
+      "audit_date": "2026-11-16"
+    }
+  ]
+}

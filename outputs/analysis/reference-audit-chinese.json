@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "status": "unconfirmed",
+    "title": "沉默的螺旋：媒体情绪与资产误定价",
+    "source_urls": [],
+    "attempted_source_urls": [
+      "https://jjyj.ajcass.com/",
+      "https://xueshu.baidu.com/s?wd=%E6%B2%89%E9%BB%98%E7%9A%84%E8%9E%BA%E6%97%8B+%E6%B8%B8%E5%AE%B6%E5%85%B4",
+      "https://search.cnki.com.cn/Search/Result?author=%E6%B8%B8%E5%AE%B6%E5%85%B4",
+      "https://www.cnki.com.cn/Article/CJFDTotal-JJYJ201207009.htm"
+    ],
+    "issues": [
+      "本轮尚未取得能独立复核题名、作者和2012年47(7):141–152的出版方或作者机构题录；不得标成不存在，也不得宣称已核实。"
+    ],
+    "evidence": [
+      "通用搜索出现验证码或无关结果；Crossref和OpenAlex中文题名检索未得到匹配。搜索未命中不构成不存在的证据。",
+      "补检CNKI作者检索入口返回动态空壳/无可用目标题录；Google精确题名查询返回429，均未构成正面证据。",
+      "猜测的CNKI静态号JJYJ201207009实际对应另一篇《电子商务、银行信贷与中小企业融资》；不采用此链接或邻近文章号作为本条证据，亦不据此否定目标存在。"
+    ]
+  },
+  {
+    "id": 3,
+    "status": "existence confirmed",
+    "title": "文本大数据分析在经济学和金融学中的应用：一个文献综述",
+    "source_urls": [
+      "https://www.nsd.pku.edu.cn/szdw/qzjs/1beaf51efd3542568b63525ee8fa3b6c.htm",
+      "https://www.nsd.pku.edu.cn/szdw/qzjs/7f1a24356c6840cf8fc8b33b6710b993.htm"
+    ],
+    "attempted_source_urls": [
+      "https://qje.ccer.pku.edu.cn/",
+      "https://www.nsd.pku.edu.cn/szdw/qzjs/index.htm"
+    ],
+    "issues": [
+      "原刊站未能访问；本条使用两位作者在北京大学国家发展研究院官方主页中的成果清单交叉确认。"
+    ],
+    "evidence": [
+      "沈艳官方主页成果第51项：文本大数据分析在经济学和金融学中的应用:一个文献综述；与陈赟、黄卓合作；《经济学（季刊）》，2019年第18卷第4期:1153–1186。",
+      "黄卓官方主页主要中文发表论文亦列同题名、沈艳/陈赟、2019, Vol.18(4):1153–1186。原始上下文另存reference-audit-chinese-author-probe.json。"
+    ],
+    "authors": [
+      "沈艳",
+      "陈赟",
+      "黄卓"
+    ],
+    "year": 2019
+  },
+  {
+    "id": 29,
+    "status": "existence confirmed",
+    "title": "中国股票网络论坛的信息含量分析",
+    "authors": [
+      "段江娇",
+      "刘红忠",
+      "曾剑平"
+    ],
+    "year": 2017,
+    "source_urls": [
+      "http://www.jryj.org.cn/CN/Y2017/V448/I10/178"
+    ],
+    "issues": [
+      "官方网页题名末多出‘段’，中文作者首字段成为‘江娇’。同页英文作者DUAN Jiangjiao和作者简介‘段江娇’可交叉确认，不能把原引用的正确姓名照网页转录错字改掉。",
+      "原站写Vol.448/Issue10，当前2017(10):178–192与年期页相符；若补DOI，应核对原站全角括号格式，不机械规范化后声称DOI已另验。"
+    ],
+    "evidence": [
+      "出版原站2017, Vol.448, Issue(10):178–192；DOI原样10.12094/1002-7246（2017）10-0178-15。",
+      "英文题名Analysis on the Information Content of China’s Internet Stock Message Boards；英文作者DUAN Jiangjiao, LIU Hongzhong, ZENG Jianping；作者简介列出中文姓名。",
+      "摘要研究东方财富股吧、帖子情绪、股票收益率/波动性/交易量；与正文引用方向吻合。"
+    ]
+  },
+  {
+    "id": 30,
+    "status": "unconfirmed",
+    "title": "基于股评的投资者情绪对股票市场的影响",
+    "source_urls": [],
+    "attempted_source_urls": [
+      "https://cjms.tju.edu.cn/",
+      "https://search.cnki.com.cn/Search/Result?author=%E9%83%A8%E6%85%A7"
+    ],
+    "issues": [
+      "尚未取得出版方/数据库题录以核准2018年21(4):86–101及完整作者表；‘等’是否应留待原文确认。"
+    ],
+    "evidence": [
+      "原刊站连接失败；中文题名搜索返回无关结果/验证码，不能据此认定虚构。",
+      "补检CNKI作者检索入口返回动态空壳/无可用目标题录；Google精确题名查询返回429，均未构成正面证据。"
+    ]
+  },
+  {
+    "id": 31,
+    "status": "unconfirmed",
+    "title": "基于微信文本挖掘的投资者情绪与股票市场表现",
+    "source_urls": [],
+    "attempted_source_urls": [
+      "https://sysengi.cjoe.ac.cn/CN/Y2018/V38/I6/1404",
+      "http://www.sysengi.com/CN/Y2018/V38/I6/1404",
+      "https://search.cnki.com.cn/Search/Result?author=%E7%9F%B3%E5%96%84%E5%86%B2"
+    ],
+    "issues": [
+      "原刊站本轮返回人机验证页面，未读取目标题录/全文，尚不能核准题名作者及2018年38(6):1404–1412。",
+      "按页码推测的DOI只出现解析重定向，Crossref返回404；不把推测DOI加入参考文献或当作已确认题录。"
+    ],
+    "evidence": [
+      "原刊入口重定向至sysengi.cjoe.ac.cn，其HTML为Loading/人机验证；不是目标论文元数据。",
+      "补检CNKI作者检索入口返回动态空壳/无可用目标题录；Google精确题名查询返回429，均未构成正面证据。"
+    ]
+  }
+]
