@@ -1,0 +1,20 @@
+{
+  "document": "论文初稿_模板就地填充_基于LoRA微调的大语言模型中文金融情感分类研究.docx",
+  "pdf_pages": 60,
+  "paragraphs": 566,
+  "tables": 28,
+  "sections": 4,
+  "references": 33,
+  "toc_entries": 88,
+  "figures": 10,
+  "equations": 17,
+  "hyperlinks": 61,
+  "bookmarks": 121,
+  "normal_font_pt": 10.5,
+  "normal_line_spacing": 1.25,
+  "pledge_page_break": true,
+  "hashes": {
+    "论文初稿_模板就地填充_基于LoRA微调的大语言模型中文金融情感分类研究.docx": "01f436002f3fb353a22137f0c76be0dc58529bbc1b4c30928ab90dd54ea4601d",
+    "论文初稿_模板就地填充_基于LoRA微调的大语言模型中文金融情感分类研究.pdf": "a6cba947cb1ebbd86a04b896490af81df3192a7f2213ce19f3878996f8a25ed2"
+  }
+}

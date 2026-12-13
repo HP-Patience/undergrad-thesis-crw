@@ -2,13 +2,13 @@
   "references": 33,
   "links": 61,
   "table_cells": 1047,
-  "pages": 54,
+  "pages": 60,
   "equations": 17,
   "figures": 10,
   "sections": 4,
   "hashes": {
-    "论文初稿_模板就地填充_基于LoRA微调的大语言模型中文金融情感分类研究.docx": "298c380b42f539d5dae8b77249a04ee84ac81214fd068bf09d134b34a5bd65bf",
-    "论文初稿_模板就地填充_基于LoRA微调的大语言模型中文金融情感分类研究.pdf": "afd8db170fd6faedd3171225d441502d2f744695b3a0e93cb87816b47f4bb6c9",
+    "论文初稿_模板就地填充_基于LoRA微调的大语言模型中文金融情感分类研究.docx": "01f436002f3fb353a22137f0c76be0dc58529bbc1b4c30928ab90dd54ea4601d",
+    "论文初稿_模板就地填充_基于LoRA微调的大语言模型中文金融情感分类研究.pdf": "a6cba947cb1ebbd86a04b896490af81df3192a7f2213ce19f3878996f8a25ed2",
     "main.pdf": "b284ec468b68f1fc697dce80d4452a3809aafd3f3546901ea8e9546caa39447e"
   },
   "source_checked_rows": {
@@ -18,5 +18,21 @@
     "18": 4,
     "20": 7,
     "21": 3
+  },
+  "template_compliance": {
+    "status": "passed",
+    "cover_single_page": true,
+    "pledge_single_page": true,
+    "body_font": "宋体 10.5 pt / Times New Roman",
+    "body_line_spacing": 1.25,
+    "first_line_indent_twips": 420,
+    "toc_decimal_page_numbers": true,
+    "header_rule": true,
+    "three_line_tables": true,
+    "table_headers_repeat": true,
+    "references": 33,
+    "tables": 28,
+    "figures": 10,
+    "equations": 17
   }
 }
